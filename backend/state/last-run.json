@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-29T07:51:41+09:00",
+  "startedAt": "2026-11-30T08:12:09+09:00",
   "mode": "update",
   "sourceErrors": {},
   "entries": 2729,
@@ -14,5 +14,11 @@
   "guideChanges": [],
   "styleNotes": {},
   "techLinks": [],
-  "retired": []
+  "retired": [
+    {
+      "id": "claude-opus-4-8-fast-mode-deprecation",
+      "title": "Claude Opus 4.8 fast mode",
+      "shutdown": "2026-11-30"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "id": "claude-opus-4-8-fast-mode-deprecation",
   "company": "anthropic",
   "date": "2026-10-30",
-  "kind": "지원 종료 예정",
+  "kind": "지원 종료",
   "shutdown": "2026-11-30",
   "title": "Claude Opus 4.8 fast mode",
   "headline": "2026년 11월 30일부터 claude-opus-4-8의 speed: \"fast\" 요청은 오류를 반환합니다",
