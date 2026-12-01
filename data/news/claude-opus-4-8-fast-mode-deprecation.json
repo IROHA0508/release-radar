@@ -42,13 +42,18 @@
     "제거 후 claude-opus-4-8에 speed: \"fast\"를 지정한 요청은 오류를 반환합니다.",
     "fast mode를 계속 쓰려면 Claude Opus 5.5로 옮기라고 안내합니다.",
     "fast mode는 같은 모델을 더 빠른 추론 설정으로 돌리는 방식이라 지능과 기능은 그대로입니다. 표준 속도보다 초당 출력 토큰이 최대 2.5배 높습니다.",
-    "fast mode 가격은 Opus 5.5가 입력 $8, 출력 $40(100만 토큰당)이고 Opus 5와 Opus 4.8은 입력 $10, 출력 $50입니다."
+    "fast mode 가격은 Opus 5.5가 입력 $8, 출력 $40(100만 토큰당)이고 Opus 5와 Opus 4.8은 입력 $10, 출력 $50입니다.",
+    "2026-11-30에 Claude Opus 4.8의 fast mode가 제거됐습니다. claude-opus-4-8에 speed: \"fast\"를 넣어 보내면 이제 오류가 반환됩니다.",
+    "Claude Opus 4.8 모델 자체는 계속 쓸 수 있습니다. 계속 쓰려면 해당 모델로 보내는 요청에서 speed를 빼면 됩니다.",
+    "fast mode를 계속 쓰려면 Claude Opus 5.5로 옮기고 speed: \"fast\"를 그대로 두면 됩니다. fast mode 문서 기준으로 Opus 5.5의 fast mode 가격은 입력 $8, 출력 $40(100만 토큰당)입니다."
   ],
   "availability": [
     "영향 대상: claude-opus-4-8에 speed: \"fast\"를 쓰는 Messages API와 Managed Agents 요청 (현재 Opus 4.8은 리서치 프리뷰)",
     "이전 대상: Claude Opus 5.5. Claude API, Claude Models on Google Cloud(Anthropic managed), Microsoft Foundry에서 쓸 수 있습니다.",
     "Opus 5.5는 Start, Build, Scale 사용 등급에 기본 fast mode 속도 제한이 있어 따로 접근을 요청할 필요가 없습니다.",
-    "Batch API와 Priority Tier 약정에서는 fast mode를 쓸 수 없습니다."
+    "Batch API와 Priority Tier 약정에서는 fast mode를 쓸 수 없습니다.",
+    "fast mode 지원 모델은 Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5입니다. Claude Opus 5는 research preview이며 fast-mode-2026-02-01 베타 헤더가 필요합니다.",
+    "Microsoft Foundry에서는 fast mode 전용 모델 ID를 씁니다(예: claude-opus-5-5-fast). 이때는 요청에서 speed를 빼고 fast 모델 배포로 보냅니다."
   ],
   "tips": [
     {
@@ -95,6 +100,10 @@
     {
       "title": "Opus 5.5 migration guide: Migrating from Claude Opus 4.8",
       "url": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide#migrating-from-claude-opus-4-8"
+    },
+    {
+      "title": "Claude Platform 릴리스 노트 2026-11-30 (Anthropic)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30"
     }
   ]
 }

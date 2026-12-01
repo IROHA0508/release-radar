@@ -1,0 +1,210 @@
+{
+  "id": "claude-projects-team-enterprise-beta",
+  "company": "anthropic",
+  "date": "2026-11-30",
+  "kind": "제품·기능 출시",
+  "title": "Claude projects (Team·Enterprise 베타)",
+  "headline": "작업 하나를 대화 하나로 이어 가는 새 프로젝트가 Team·Enterprise에 열렸습니다",
+  "tldr": "다시 설계한 Claude projects가 Team과 Enterprise 요금제에 베타로 들어왔습니다. 프로젝트마다 메인 채팅(coordinator)이 있어 요청을 받으면 스레드를 나눠 병렬로 처리하고 프로젝트가 아는 내용 위에 새 작업을 쌓습니다. Team은 12월 9일부터 조건에 맞는 조직에 기본으로 켜지고 Enterprise는 Owner가 켜야 합니다.",
+  "fit": {
+    "summary": "조사, 문서, 코드처럼 채팅 여러 개로 쪼개야 하던 일을 한 프로젝트에서 이어 가려는 팀에 맞습니다.",
+    "good": [
+      "출시 준비처럼 페이지, FAQ, 안내 메일을 따로 만들어야 하는 일",
+      "지원 티켓 내보내기 파일에서 자주 나오는 통합 실수를 정리하는 일",
+      "저장소 여러 개에 같은 lint 설정을 적용하는 일",
+      "지원 종료된 라이브러리에서 벗어나는 마이그레이션"
+    ],
+    "notFor": [
+      "HIPAA-ready 구성, 제로 데이터 보존, 고객 관리 암호화 키를 쓰는 조직(프로젝트를 쓸 수 없음)",
+      "Amazon Bedrock 같은 서드파티 제공자를 거쳐 접속하는 경우",
+      "출시 시점에 맞춤 데이터 보존 설정을 쓰는 조직의 classic 프로젝트 업그레이드"
+    ],
+    "start": "Owner가 프로젝트를 켠 뒤 사이드바의 Projects에서 New project를 선택해 메인 채팅에 할 일을 적으세요."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "Team 기본 활성화 시작",
+      "value": "12월 9일",
+      "note": "해당되는 Team 조직에서 Owner가 Keep disabled를 고르지 않은 경우"
+    },
+    {
+      "label": "태그 유지 기준일",
+      "value": "11월 30일",
+      "note": "이후 업그레이드한 프로젝트는 Enterprise 프로젝트 태그(베타)를 유지"
+    },
+    {
+      "label": "새 프로젝트가 열리는 탭",
+      "value": "Chat·Code",
+      "note": "새 프로젝트는 두 탭에서 모두 열림"
+    }
+  ],
+  "figures": [
+    {
+      "type": "compare",
+      "title": "새 프로젝트와 classic 프로젝트",
+      "caption": "Team·Enterprise 멤버 기준으로 달라진 점입니다.",
+      "columns": [
+        "구성",
+        "업그레이드"
+      ],
+      "rows": [
+        {
+          "label": "새 프로젝트",
+          "cells": [
+            "메인 채팅(coordinator)이 스레드를 만들어 병렬 처리",
+            "다른 멤버와 공유되지 않음"
+          ],
+          "highlight": true
+        },
+        {
+          "label": "classic 프로젝트",
+          "cells": [
+            "파일과 지침으로 채팅을 묶은 기존 방식",
+            "만든 멤버만 선택해 업그레이드"
+          ]
+        }
+      ],
+      "source": {
+        "title": "Claude projects now in beta on Team and Enterprise plans (Claude)",
+        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+      }
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 성능 비교 수치가 없어 그래프는 만들지 않았습니다.",
+  "changes": [
+    "새 프로젝트마다 메인 채팅인 coordinator가 있고 여기에 할 일을 설명하면 Claude가 스레드를 만들어 작업을 이끕니다.",
+    "요청을 보내면 Claude가 각각 별도 스레드로 나눠 병렬로 실행하고 끝난 일과 내 확인이 필요한 일을 한곳에서 볼 수 있습니다.",
+    "새 스레드는 프로젝트 지침을 바탕으로 시작합니다. 클라우드 스레드는 프로젝트 메모리도 참고하므로 노트북을 닫아도 작업이 이어집니다.",
+    "기존 프로젝트는 classic 프로젝트로 이름이 바뀌고 지금처럼 동작합니다. 멤버는 두 종류를 한 목록에서 보고 classic도 새로 만듭니다.",
+    "classic 프로젝트 업그레이드는 선택 사항이고 만든 멤버만 할 수 있습니다. 업그레이드하면 원본은 보관되어 나중에 복원하지만 새 프로젝트의 작업은 원본으로 돌아가지 않습니다.",
+    "2026-11-30 API 변경 기록: Claude Enterprise Analytics API가 새 projects 경험의 일별 사용량을 GET /v1/organizations/analytics/projects로 보고합니다(Claude Enterprise 조직 대상 베타).",
+    "기존 classic project 사용량 엔드포인트(/v1/organizations/analytics/apps/chat/projects)는 classic project만 보고합니다. 두 엔드포인트에 같은 project ID가 나타나지 않으므로 조직의 전체 project 사용량은 둘을 모두 호출해야 합니다.",
+    "새 엔드포인트의 응답에서는 project_id가 claude_proj_ 대신 chan_로 시작하고 distinct_conversation_count 대신 distinct_session_count를 씁니다. 각 행에는 project_status(active 또는 archived)가 있고 삭제된 project는 null입니다.",
+    "project_name은 비공개 project, 삭제된 project, 이름이 없는 project에서 null입니다. 쿼리 파라미터는 classic 엔드포인트와 같고 project_id 필터는 chan_ ID만 받습니다.",
+    "2026-11-30: Compliance API가 새 projects 경험을 지원합니다(베타). project 엔드포인트가 이 projects를 is_coordinated true와 chan_으로 시작하는 ID로 반환하고 remote session 엔드포인트가 그 세션을 반환합니다.",
+    "remote session 목록에 project_ids[] 필터가 새로 생겼습니다. 지정한 project의 세션만 돌려주며 이 projects의 ID만 받습니다.",
+    "새 projects 경험의 세션은 실행 위치와 관계없이 remote session으로 분류됩니다."
+  ],
+  "availability": [
+    "Team과 Enterprise 요금제, 웹과 데스크톱·모바일 앱",
+    "새 프로젝트는 Chat 탭과 Code 탭 양쪽에서 열리고 다른 멤버와 공유되지 않습니다.",
+    "Team은 해당되는 조직에서 12월 9일부터 기본으로 켜집니다. Owner가 Keep disabled를 고르면 켜지지 않습니다.",
+    "Enterprise는 Owner가 켜기 전까지 꺼져 있습니다. 설정 위치는 Organization settings > Projects입니다.",
+    "HIPAA-ready 구성, 제로 데이터 보존(Claude Code 포함), 고객 관리 암호화 키, 일부 맞춤 데이터 보존 설정, 서드파티 제공자(예: Amazon Bedrock)를 쓰는 조직은 프로젝트를 쓸 수 없습니다.",
+    "Claude Enterprise 조직(베타). Analytics API 키(read:analytics 범위)가 필요하며 키는 claude.ai의 Organization settings > API에서 조직의 primary owner가 만듭니다.",
+    "Compliance API의 새 projects 경험 지원은 Claude Enterprise 조직 대상 베타입니다."
+  ],
+  "usage": [
+    {
+      "title": "출시 준비를 한 프로젝트에서 처리하기",
+      "when": "페이지, FAQ, 안내 메일을 따로 챙겨야 할 때",
+      "steps": [
+        "사이드바 Projects에서 New project를 선택합니다.",
+        "메인 채팅에 출시 준비를 부탁합니다.",
+        "Claude가 만든 스레드를 열어 각 결과물을 확인하고 필요한 부분만 지시합니다."
+      ],
+      "note": "원문 예시에서는 출시 페이지, 지원 FAQ, 안내 이메일 초안이 각각 다른 스레드로 만들어집니다.",
+      "example": {
+        "type": "prompt",
+        "text": "[제품명] 출시를 준비해 줘. 출시 페이지, 지원 FAQ, 안내 메일 초안을 각각 따로 진행해 줘."
+      },
+      "source": {
+        "title": "Claude projects now in beta on Team and Enterprise plans (Claude)",
+        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+      }
+    },
+    {
+      "title": "여러 저장소에 같은 변경 적용하기",
+      "when": "서비스 전체를 새 lint 설정에 맞춰야 할 때",
+      "steps": [
+        "Code 탭에서 새 프로젝트를 엽니다.",
+        "모든 서비스를 새 lint 설정에 맞추라고 요청합니다.",
+        "저장소별 스레드와 각각의 pull request를 확인합니다."
+      ],
+      "note": "원문에 따르면 저장소마다 스레드가 하나씩 돌고 pull request도 따로 만들어집니다.",
+      "example": {
+        "type": "prompt",
+        "text": "모든 서비스를 [새 lint 설정]에 맞춰 줘. 저장소마다 스레드를 따로 만들고 각각 pull request를 올려 줘."
+      },
+      "source": {
+        "title": "Claude projects now in beta on Team and Enterprise plans (Claude)",
+        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+      }
+    },
+    {
+      "title": "티켓에서 반복 패턴 찾기",
+      "when": "지원 티켓 내보내기 파일을 분석해 팀에 공유할 때",
+      "steps": [
+        "티켓 내보내기 파일을 프로젝트에 올립니다.",
+        "가장 흔한 통합 실수 10가지를 정리해 달라고 요청합니다.",
+        "정리된 내용을 바탕으로 이후 스레드에서 문서나 수정 작업을 이어 갑니다."
+      ],
+      "note": "Claude가 정리 결과를 프로젝트에 남기므로 나중 스레드가 그 내용을 이어받습니다.",
+      "example": {
+        "type": "prompt",
+        "text": "올린 티켓 내보내기 파일에서 가장 흔한 통합 실수 10가지를 정리해 프로젝트에 남겨 줘."
+      },
+      "source": {
+        "title": "Claude projects now in beta on Team and Enterprise plans (Claude)",
+        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "지침을 먼저 적기",
+      "body": "새 스레드는 프로젝트 지침을 바탕으로 시작합니다. 작업 규칙을 지침에 적어 두면 스레드마다 반복해서 설명하지 않아도 됩니다."
+    },
+    {
+      "title": "새 버그도 같은 대화에",
+      "body": "마이그레이션 중 새로 나온 버그를 같은 메인 채팅에 넣으면 프로젝트가 아는 결정 위에서 이어 처리합니다."
+    },
+    {
+      "title": "사용량은 따로 지켜보기",
+      "body": "프로젝트는 단일 채팅보다 플랜 한도를 빠르게 씁니다. 시작할 때 한도 소모 속도를 확인하세요."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "프로젝트 시작 요청",
+      "when": "새 프로젝트의 메인 채팅에서 일을 맡길 때",
+      "type": "prompt",
+      "text": "[목표]를 끝내려고 해. 필요한 작업을 스레드로 나눠 병렬로 진행하고, 끝난 일과 내 확인이 필요한 일을 구분해서 알려 줘."
+    },
+    {
+      "title": "마이그레이션 요청",
+      "when": "지원 종료된 라이브러리에서 옮겨야 할 때",
+      "type": "prompt",
+      "text": "[앱 이름]을 [지원 종료된 라이브러리]에서 벗어나게 해 줘. 프로젝트 지침을 따르는 스레드로 나눠 진행하고, 새로 발견한 버그는 같은 대화에 올려 줘."
+    }
+  ],
+  "cautions": [
+    "프로젝트는 단일 채팅보다 플랜 한도를 빠르게 씁니다. 사용량은 프로젝트를 만든 곳에 따라 청구되며(Chat 탭은 Cowork, Code 탭은 Claude Code) 두 요금제 모두 가격은 바뀌지 않습니다.",
+    "shared 프로젝트 등 일부 classic 프로젝트는 업그레이드할 수 없고 맞춤 데이터 보존을 쓰는 조직은 출시 시점에 업그레이드할 수 없습니다.",
+    "Enterprise 프로젝트 태그(베타)는 새 프로젝트를 만든 멤버가 비용 코드처럼 붙이며 일부 제한이 있습니다."
+  ],
+  "sources": [
+    {
+      "title": "Claude projects now in beta on Team and Enterprise plans (Claude)",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+    },
+    {
+      "title": "Claude projects 문서",
+      "url": "https://code.claude.com/docs/en/claude-projects"
+    },
+    {
+      "title": "Claude Platform release notes, 2026-11-30 (Anthropic)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30"
+    },
+    {
+      "title": "Analytics APIs (Claude Docs)",
+      "url": "https://platform.claude.com/docs/en/manage-claude/analytics-api"
+    },
+    {
+      "title": "Compliance API (Anthropic)",
+      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-api"
+    }
+  ]
+}

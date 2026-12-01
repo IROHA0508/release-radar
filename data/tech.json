@@ -2176,7 +2176,9 @@
           "url": "https://www.anthropic.com/research/multi-agent-research-system"
         }
       ],
-      "news": [],
+      "news": [
+        "claude-projects-team-enterprise-beta"
+      ],
       "verifiedAt": "2026-10-21"
     },
     {

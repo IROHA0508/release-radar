@@ -1,0 +1,101 @@
+{
+  "id": "claude-sonnet-4-5-retirement",
+  "company": "anthropic",
+  "date": "2026-11-30",
+  "kind": "지원 종료",
+  "shutdown": "2026-11-30",
+  "title": "Claude Sonnet 4.5",
+  "headline": "Claude API에서 Sonnet 4.5 요청이 모두 오류를 돌려줍니다",
+  "tldr": "Anthropic이 Claude API에서 Claude Sonnet 4.5(claude-sonnet-4-5-20250929, claude-sonnet-4-5)를 종료했습니다. 이 모델로 보내는 요청은 이제 모두 오류를 반환합니다. Anthropic은 Claude Sonnet 5.5로 옮기라고 권합니다.",
+  "models": [
+    {
+      "name": "Claude Sonnet 4.5",
+      "apiId": "claude-sonnet-4-5",
+      "input": null,
+      "output": null,
+      "cached": null
+    }
+  ],
+  "numbers": [
+    {
+      "label": "종료일",
+      "value": "2026-11-30",
+      "note": "Claude API 기준. 다른 플랫폼의 날짜는 모델 지원 종료 페이지에서 확인"
+    },
+    {
+      "label": "권장 대체 모델",
+      "value": "Claude Sonnet 5.5",
+      "note": "모델 ID는 claude-sonnet-5-5"
+    },
+    {
+      "label": "토큰 수 증가",
+      "value": "약 30%",
+      "note": "Sonnet 4.5와 같은 텍스트를 Sonnet 5.5의 토크나이저로 셀 때"
+    },
+    {
+      "label": "캐시 읽기 가격",
+      "value": "$0.10",
+      "note": "Sonnet 5.5, 100만 토큰당. Sonnet 5의 절반"
+    }
+  ],
+  "charts": [],
+  "chartNote": "이 소식에는 성능 비교 수치가 없어 그래프를 만들지 않았습니다.",
+  "changes": [
+    "Claude API에서 claude-sonnet-4-5-20250929와 claude-sonnet-4-5 모델이 종료됐습니다.",
+    "이 모델로 보내는 모든 요청이 오류를 반환합니다.",
+    "Anthropic은 Claude Sonnet 5.5로 업그레이드하라고 권합니다. 이전 방법은 Sonnet 5.5 마이그레이션 가이드의 'Migrating from Claude Sonnet 4.5 or earlier'에 있습니다.",
+    "Sonnet 4.5 이하에서 옮길 때는 assistant prefill 교체, output_config.effort 명시, output_format을 output_config.format으로 이동 같은 변경이 필요합니다.",
+    "Sonnet 5.5에서는 thinking 필드 없이 요청해도 adaptive thinking이 기본으로 동작합니다. 같은 텍스트가 Sonnet 4.5보다 약 30% 많은 토큰이 됩니다."
+  ],
+  "availability": [
+    "종료 대상은 Claude API입니다.",
+    "다른 플랫폼의 종료일은 공식 Model deprecations 페이지에서 확인해야 합니다."
+  ],
+  "tips": [
+    {
+      "title": "모델 ID부터 바꾸기",
+      "body": "claude-sonnet-4-5 계열 ID를 날짜 접미사가 없는 claude-sonnet-5-5로 바꿉니다. 모든 시작 모델에 공통으로 필요한 첫 단계입니다."
+    },
+    {
+      "title": "thinking 설정 점검",
+      "body": "Sonnet 5.5는 thinking 필드가 없어도 생각하고 max_tokens에 그 토큰이 포함됩니다. 응답은 content[0].text로 읽지 말고 블록 type별로 읽으세요."
+    },
+    {
+      "title": "Claude Code로 이전 맡기기",
+      "body": "공식 가이드는 Claude Code에서 /claude-api 명령으로 'migrate this project to claude-sonnet-5-5'를 실행하는 방법을 안내합니다."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "Sonnet 5.5 요청 예시 (Python)",
+      "when": "Sonnet 4.5 호출을 Sonnet 5.5로 바꿀 때",
+      "type": "code",
+      "text": "import anthropic\n\nclient = anthropic.Anthropic()\n\nresponse = client.messages.create(\n    model=\"claude-sonnet-5-5\",\n    max_tokens=4096,\n    output_config={\"effort\": \"medium\"},\n    messages=[{\"role\": \"user\", \"content\": \"[요청]\"}],\n)\n\nfor block in response.content:\n    if block.type == \"text\":\n        print(block.text)"
+    },
+    {
+      "title": "Claude Code 이전 요청",
+      "when": "프로젝트 코드를 한 번에 점검하고 싶을 때",
+      "type": "prompt",
+      "text": "/claude-api\nmigrate this project to claude-sonnet-5-5"
+    }
+  ],
+  "cautions": [
+    "Sonnet 5.5는 thinking budgets, 샘플링 파라미터(temperature, top_p, top_k), assistant prefill, 강제 tool choice, thinking: {\"type\": \"disabled\"}를 쓰면 400 오류를 반환합니다.",
+    "thinking 없이 쓰던 코드는 thinking: {\"type\": \"between_tools\"}로 바꿔야 하며 이 설정은 low, medium, high effort에서만 허용됩니다.",
+    "Sonnet 4.5의 기본 설정이 Sonnet 5.5에서 같은 결과를 내는 것은 아닙니다. effort를 다시 시험하고 비용을 새로 측정하세요."
+  ],
+  "sources": [
+    {
+      "title": "Claude API release notes (Anthropic)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30"
+    },
+    {
+      "title": "Claude Sonnet 5.5 migration guide",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#migrating-from-sonnet-45"
+    },
+    {
+      "title": "Model deprecations",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    }
+  ]
+}

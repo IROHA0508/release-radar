@@ -798,6 +798,14 @@
       "status": "added",
       "title": "Build and manage Connected Apps in one place"
     },
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": {
+      "checkedAt": "2026-12-01",
+      "company": "google",
+      "date": "2026-11-30",
+      "reason": "인터뷰 기사 형식으로 새로운 모델·기능 발표가 아님",
+      "status": "skipped",
+      "title": "How agents are reshaping software engineering"
+    },
     "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash": {
       "checkedAt": "2026-11-06",
       "company": "google",
@@ -1096,6 +1104,14 @@
       "status": "skipped",
       "title": "The full Claude Platform, available on Google Cloud"
     },
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
+      "checkedAt": "2026-12-01",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "reason": "U.S. public sector 특수 고객군 대상으로, 정부·기업 특수 요금제 출시와 유사한 범위 외 공지",
+      "status": "skipped",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud"
+    },
     "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides": {
       "checkedAt": "2026-10-07",
       "company": "anthropic",
@@ -1103,6 +1119,14 @@
       "reason": "기존 Claude에 Google 도구 통합이 추가되는 단순 기능 공지. 실전 조언이 거의 없는 기능 소개에 해당.",
       "status": "skipped",
       "title": "Claude now works with Google Docs, Sheets, and Slides"
+    },
+    "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise": {
+      "checkedAt": "2026-12-01",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "id": "claude-projects-team-enterprise-beta",
+      "status": "added",
+      "title": "Claude projects are now in beta on Team and Enterprise plans"
     },
     "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes": {
       "checkedAt": "2026-10-22",
@@ -1560,6 +1584,14 @@
       "status": "skipped",
       "title": "Best practices guide for customizing Gemini models via Reinforcement Learning (RL)"
     },
+    "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents": {
+      "checkedAt": "2026-12-01",
+      "company": "google",
+      "date": "2026-12-01",
+      "reason": "개발 프레임워크(ADK) 가이드로, AI 모델 사용과 무관한 개발 도구 콘텐츠",
+      "status": "skipped",
+      "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents"
+    },
     "https://cloud.google.com/blog/topics/developers-practitioners/four-eval-engineering-lessons": {
       "checkedAt": "2026-10-17",
       "company": "google",
@@ -1851,6 +1883,14 @@
       "date": "2026-09-11",
       "status": "old",
       "title": "Autonomous LLM post-training with Tunix on TPUs- Google Developers Blog"
+    },
+    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips": {
+      "checkedAt": "2026-12-01",
+      "company": "google",
+      "date": "2026-11-30",
+      "reason": "Google Ironwood 칩 하드웨어 벤치마킹 가이드로, AI 모델 사용과 무관한 인프라 콘텐츠",
+      "status": "skipped",
+      "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips"
     },
     "https://developers.googleblog.com/bringing-visual-graph-debugging-to-custom-edge-compilers-with-model-explorer": {
       "checkedAt": "2026-10-21",
@@ -3850,6 +3890,54 @@
       "id": "claude-enterprise-frontier-safeguards",
       "status": "added",
       "title": "We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed)."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30-00c906a6": {
+      "checkedAt": "2026-12-01",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "reason": "인덱스 7의 fast mode 제거 관련 세부 정보일 뿐 별도 뉴스 아님",
+      "status": "skipped",
+      "title": "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30-218f6e4e": {
+      "checkedAt": "2026-12-01",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "id": "claude-sonnet-4-5-retirement",
+      "status": "added",
+      "title": "We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30-3170be36": {
+      "checkedAt": "2026-12-01",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "reason": "인덱스 7의 fast mode 제거 관련 세부 가이드일 뿐 별도 뉴스 아님",
+      "status": "skipped",
+      "title": "In Claude Managed Agents, update each agent that sets speed: \"fast\" on Claude Opus 4.8 (see Update semantics)."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30-34e6b1a8": {
+      "checkedAt": "2026-12-01",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "id": "claude-opus-4-8-fast-mode-deprecation",
+      "status": "updated",
+      "title": "We’ve removed fast mode for Claude Opus 4.8."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30-35974e67": {
+      "checkedAt": "2026-12-01",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "id": "claude-projects-team-enterprise-beta",
+      "status": "updated",
+      "title": "The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-11-30-5cd23e08": {
+      "checkedAt": "2026-12-01",
+      "company": "anthropic",
+      "date": "2026-11-30",
+      "id": "claude-projects-team-enterprise-beta",
+      "status": "updated",
+      "title": "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects."
     }
   }
 }

@@ -2,7 +2,7 @@
   "id": "gemini-2-5-flash-deprecation",
   "company": "google",
   "date": "2026-11-02",
-  "kind": "지원 종료 예정",
+  "kind": "지원 종료",
   "shutdown": "2026-12-01",
   "title": "Gemini 2.5 Flash",
   "headline": "2026년 12월 1일부터 gemini-2.5-flash 요청이 Gemini 3.5 Flash-Lite로 자동 전환됩니다",
