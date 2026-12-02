@@ -1,0 +1,178 @@
+{
+  "id": "claude-managed-agents-amazon-bedrock",
+  "company": "anthropic",
+  "date": "2026-12-02",
+  "kind": "제품·기능 출시",
+  "title": "Claude Managed Agents for Amazon Bedrock",
+  "headline": "AWS가 운영하는 Claude 에이전트 서비스가 Bedrock에서 공개 프리뷰로 나왔습니다",
+  "tldr": "Claude Managed Agents for Amazon Bedrock이 공개 프리뷰로 나왔습니다. 에이전트 인프라와 데이터 처리를 AWS가 맡고 프롬프트·출력·에이전트 메모리·세션 기록은 AWS 안에 남습니다. Claude Managed Agents 자체에는 추가 요금이 없고 Amazon Bedrock 가격으로 청구됩니다.",
+  "fit": {
+    "summary": "AWS를 데이터 처리 주체로 두어야 하거나 추론을 지원되는 지역 안에 두려는 기업이 기존 Bedrock 거버넌스 아래에서 장시간 에이전트를 돌릴 때 맞습니다.",
+    "good": [
+      "오래 걸리고 여러 시스템에 걸친 작업을 맡기는 에이전트 만들기",
+      "레거시 코드베이스의 언어 전환, 로직 리팩터링, 오래된 API 교체",
+      "인시던트 대응, 취약점 패치, 탐지 규칙 작성",
+      "감사 증거 수집과 통제 점검, 수정 필요 항목 보고"
+    ],
+    "notFor": [
+      "새 기능을 출시 당일부터 쓰고 싶은 팀은 Claude Platform on AWS가 더 맞습니다(원문 기준).",
+      "Anthropic이 서비스를 운영하고 데이터를 처리하는 방식을 원하면 Claude Platform on AWS나 기본 Claude Platform을 고르세요.",
+      "자체 환경에서 에이전트를 돌리려면 비공개 베타인 self-hosted Claude Managed Agents를 확인하세요."
+    ],
+    "start": "Claude Managed Agents 문서나 Amazon Bedrock 문서를 보고 첫 에이전트를 배포해 보세요."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "공개 상태",
+      "value": "공개 프리뷰",
+      "note": "Amazon Bedrock 고객 대상"
+    },
+    {
+      "label": "추가 요금",
+      "value": "없음",
+      "note": "Claude 모델 사용량은 기존 Amazon Bedrock 가격으로 청구"
+    },
+    {
+      "label": "세션당 컨테이너",
+      "value": "1개",
+      "note": "에이전트 도구는 AgentCore Runtime 샌드박스에서 실행"
+    },
+    {
+      "label": "Above Security 사례",
+      "value": "모델 비용 41% 절감",
+      "note": "고객 사례로, 같은 정확도를 유지했다고 소개"
+    }
+  ],
+  "figures": [
+    {
+      "type": "compare",
+      "title": "AWS에서 Claude Managed Agents를 쓰는 두 방식",
+      "caption": "차이는 서비스를 누가 운영하고 데이터를 누가 처리하느냐입니다.",
+      "columns": [
+        "운영 주체",
+        "데이터 처리",
+        "잘 맞는 팀"
+      ],
+      "rows": [
+        {
+          "label": "Claude Managed Agents for Amazon Bedrock",
+          "cells": [
+            "AWS",
+            "AWS",
+            "AWS를 데이터 처리 주체로 두거나 추론을 지원 지역 안에 두려는 기업"
+          ],
+          "highlight": true
+        },
+        {
+          "label": "Claude Managed Agents on Claude Platform on AWS",
+          "cells": [
+            "Anthropic",
+            "Anthropic",
+            "전체 Claude Platform을 쓰고 새 기능을 보통 출시 당일 받으려는 팀"
+          ]
+        }
+      ],
+      "source": {
+        "title": "Claude Managed Agents for Amazon Bedrock (Anthropic)",
+        "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+      }
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 모델 간 성능 비교 수치가 없어 그래프를 만들지 않았습니다.",
+  "changes": [
+    "Claude Managed Agents를 Amazon Bedrock에서 공개 프리뷰로 쓸 수 있습니다. 인프라와 데이터 처리는 AWS가 관리합니다.",
+    "프롬프트, 출력, 에이전트 메모리, 세션 기록은 AWS 안에 남고 에이전트가 코드를 실행하는 도구와 환경은 사용자의 AWS 계정에 있습니다.",
+    "저장 데이터 암호화, IAM 정책, CloudTrail이 포함됩니다.",
+    "에이전트 도구는 사용자 계정의 AgentCore Runtime 샌드박스에서 세션당 컨테이너 하나로 실행됩니다.",
+    "Amazon S3 버킷의 파일을 마운트해 쓰고 AgentCore Gateway로 MCP 도구와 내부 시스템에 접근합니다. 게이트웨이가 자격 증명을 보관하고 사용자가 정한 IAM 역할을 적용합니다."
+  ],
+  "availability": [
+    "Amazon Bedrock 고객 대상 공개 프리뷰",
+    "Claude Managed Agents 자체에는 추가 요금이 없습니다. Claude 모델 사용량(에이전트 사용 포함)은 기존 Amazon Bedrock 가격, 에이전트가 쓰는 AWS 리소스는 기존 가격으로 AWS 계정에 청구됩니다.",
+    "Claude Platform on AWS와 기본 Claude Platform에서도 Claude Managed Agents를 쓸 수 있습니다. self-hosted 방식은 비공개 베타입니다."
+  ],
+  "usage": [
+    {
+      "title": "Bedrock 거버넌스 아래에서 첫 에이전트 배포하기",
+      "when": "보안·컴플라이언스 검토를 기존 Bedrock 정책으로 처리해야 할 때",
+      "steps": [
+        "Claude Managed Agents 문서와 Amazon Bedrock 문서를 읽습니다.",
+        "IAM 정책과 역할로 에이전트가 쓸 권한을 정합니다.",
+        "S3 파일 마운트와 AgentCore Gateway로 필요한 도구와 내부 시스템을 연결합니다.",
+        "첫 에이전트를 배포하고 CloudTrail에서 세션 기록을 확인합니다."
+      ],
+      "note": "공개 프리뷰이므로 세부 설정은 공식 문서를 따르세요.",
+      "source": {
+        "title": "Claude Managed Agents for Amazon Bedrock (Anthropic)",
+        "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+      }
+    },
+    {
+      "title": "승인 단계가 있는 장시간 작업 맡기기",
+      "when": "사람의 승인이 중간에 필요한 업무 흐름을 에이전트로 돌릴 때",
+      "steps": [
+        "작업을 단계로 나누고 승인이 필요한 지점을 정합니다.",
+        "에이전트에 필요한 도구만 사용자 계정의 샌드박스에서 쓰게 설정합니다.",
+        "승인 대기 후에도 이어지는지 소규모로 먼저 시험합니다."
+      ],
+      "note": "원문의 얼리 액세스 고객(Nomura Research Institute)은 사람 승인이 있는 비동기 업무 흐름이 밤새 대기한 뒤에도 정상 재개됐다고 밝혔습니다.",
+      "example": {
+        "type": "prompt",
+        "text": "[작업 목표]를 단계별로 진행해 줘. [승인이 필요한 단계]에서는 멈추고 내 승인을 기다려 줘. 각 단계의 결과와 근거를 기록으로 남겨 줘."
+      },
+      "source": {
+        "title": "Claude Managed Agents for Amazon Bedrock (Anthropic)",
+        "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "배포 방식은 데이터 처리 주체로 고르기",
+      "body": "AWS가 데이터 처리 주체여야 하거나 추론 지역을 지정해야 하면 Bedrock 쪽을 고르세요. 새 기능을 빨리 받고 싶으면 Claude Platform on AWS가 맞습니다."
+    },
+    {
+      "title": "권한은 IAM 역할로 좁게 시작",
+      "body": "에이전트가 AgentCore Gateway를 거쳐 쓰는 시스템과 자격 증명은 사용자가 정한 IAM 역할에 따라 제한됩니다. 처음에는 필요한 도구만 연결하세요."
+    },
+    {
+      "title": "기존 도구를 그대로 가져오기",
+      "body": "Above Security는 AWS에 이미 만든 도구를 그대로 두고 에이전트를 옮겼다고 밝혔습니다. 새 오케스트레이션을 짜기 전에 기존 도구를 연결해 보세요."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "레거시 코드 현대화 에이전트",
+      "when": "오래된 API나 언어로 된 코드를 옮길 때",
+      "type": "prompt",
+      "text": "[저장소 경로]의 코드를 [대상 언어]로 다시 작성해 줘.\n- 동작은 바꾸지 말고 기존 테스트를 통과시켜\n- 오래된 API는 [대체 API]로 교체해\n- 변경한 파일과 이유를 마지막에 요약해 줘"
+    },
+    {
+      "title": "취약점 패치와 보고",
+      "when": "보안 점검 결과를 에이전트에 넘길 때",
+      "type": "prompt",
+      "text": "[취약점 목록]을 하나씩 확인해 줘.\n- 각 항목의 영향 범위를 조사해\n- 패치를 제안하고 검증 방법을 적어\n- 사람이 승인해야 할 항목은 따로 표시해 줘"
+    }
+  ],
+  "cautions": [
+    "공개 프리뷰 단계입니다. 세부 기능과 제한은 공식 문서에서 확인하세요.",
+    "Bedrock 방식과 Claude Platform on AWS 방식은 서비스 운영 주체와 데이터 처리 주체가 다릅니다. 보안 검토 전에 어느 쪽인지 확인하세요.",
+    "원문의 비용 절감 수치는 고객 한 곳의 사례이며 모든 환경에 적용되는 값이 아닙니다."
+  ],
+  "sources": [
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock (Anthropic)",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+    },
+    {
+      "title": "Claude Managed Agents on Amazon Bedrock (Claude Docs)",
+      "url": "https://platform.claude.com/docs/en/managed-agents/amazon-bedrock"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock (AWS Docs)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html"
+    }
+  ]
+}

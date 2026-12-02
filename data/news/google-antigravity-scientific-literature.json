@@ -1,0 +1,242 @@
+{
+  "id": "google-antigravity-scientific-literature",
+  "company": "google",
+  "date": "2026-12-01",
+  "kind": "제품·기능 출시",
+  "title": "Dataset Curator와 Citation Checker",
+  "headline": "논문에서 데이터를 뽑고 인용을 검증하는 Antigravity의 Scientific Literature 스킬",
+  "tldr": "Google Antigravity의 Scientific Literature 플러그인에 Dataset Curator와 Citation Checker가 추가됐습니다. 논문 PDF·그림·보충 자료에서 데이터를 추출하고 참고문헌과 본문 주장을 검증하며 모든 결과를 원문 위치와 연결해 보여 줍니다. 오픈 액세스 논문을 가져오는 Paper Finder 스킬도 함께 나왔습니다.",
+  "fit": {
+    "summary": "논문 수십~수백 편에서 수치를 모으거나 원고의 참고문헌과 주장이 맞는지 점검해야 하는 연구자에게 맞습니다.",
+    "good": [
+      "여러 논문의 측정값을 하나의 JSON 스키마로 정리하는 메타분석·데이터베이스 확장",
+      "투고 전 원고의 참고문헌 존재 여부와 인용 근거 점검",
+      "학위논문이나 학생 과제의 인용 심사"
+    ],
+    "notFor": [
+      "유료 결제나 로그인이 필요한 논문은 에이전트가 접근하지 않고 사용자에게 알리므로 직접 PDF를 올려야 합니다",
+      "주장이 인용 문헌에 맞는지는 도메인 판단이 필요한 일이라 Inconclusive 결과는 사람이 다시 검토해야 합니다"
+    ],
+    "start": "Antigravity 앱에서 Customizations Marketplace의 Science Shelf를 열어 Scientific Literature 플러그인을 설치합니다."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "Dataset Curator 정확도 (Gemini 4 Carbon)",
+      "value": "0.65 F1",
+      "note": "논문당 평균 약 $1.05"
+    },
+    {
+      "label": "Dataset Curator 정확도 (Gemini 4 Neon)",
+      "value": "0.63 F1",
+      "note": "논문당 평균 약 $0.38"
+    },
+    {
+      "label": "평가 규모",
+      "value": "12개 벤치마크",
+      "note": "전문가가 직접 만든 데이터셋, 논문 1,036편"
+    },
+    {
+      "label": "참고문헌 존재 확인 (Gemini 4 Argon)",
+      "value": "정밀도 90.2%",
+      "note": "재현율 70.1%, 참고문헌 969개 기준"
+    }
+  ],
+  "figures": [
+    {
+      "type": "flow",
+      "title": "Dataset Curator 작업 순서",
+      "caption": "사용자와 에이전트가 함께 스키마를 정하고 병렬로 추출합니다.",
+      "steps": [
+        {
+          "label": "스키마 설계",
+          "desc": "측정값·단위·실험 조건·온톨로지 매핑을 JSON 스키마로 합의합니다."
+        },
+        {
+          "label": "원문 수집",
+          "desc": "오케스트레이터가 오픈 액세스 또는 업로드된 전문과 보충 자료를 가져옵니다."
+        },
+        {
+          "label": "병렬 추출",
+          "desc": "서브에이전트가 논문 묶음을 나눠 맡아 값과 원문 문자열·쪽·셀 좌표를 함께 뽑습니다.",
+          "highlight": true
+        },
+        {
+          "label": "출처 검증",
+          "desc": "Curated Dataset Viewer에서 셀을 눌러 원문 위치를 확인합니다."
+        }
+      ],
+      "loop": "추출한 값은 뷰어에서 채팅으로 다듬거나 CSV·Excel로 내보냅니다.",
+      "source": {
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity (Google DeepMind)",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      }
+    },
+    {
+      "type": "flow",
+      "title": "Citation Checker 두 단계 검증",
+      "caption": "원고의 참고문헌과 본문 주장을 모두 추출해 두 단계로 점검합니다.",
+      "steps": [
+        {
+          "label": "항목 추출",
+          "desc": "참고문헌 항목과 본문 주장을 모두 뽑습니다."
+        },
+        {
+          "label": "Reference Existence Check",
+          "desc": "CrossRef·OpenAlex·웹 검색 결과와 비교해 불일치를 표시합니다.",
+          "tag": "1단계",
+          "highlight": true
+        },
+        {
+          "label": "Claim Entailment Check",
+          "desc": "공개 전문을 가져와 인용 논문이 주장을 뒷받침하는지 확인합니다.",
+          "tag": "2단계",
+          "highlight": true
+        },
+        {
+          "label": "뷰어에서 검토",
+          "desc": "Major·Minor inconsistency와 Inconclusive 항목을 사람이 다시 봅니다."
+        }
+      ],
+      "loop": "결과는 Citation Check Viewer에서 원고 PDF 위에 표시됩니다.",
+      "source": {
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity (Google DeepMind)",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      }
+    }
+  ],
+  "chartSource": "Google DeepMind 발표문의 본문 문장과 그래프 대체 텍스트 기준입니다. Gemini 4 Neon의 0.63은 본문, 나머지 값은 그래프 대체 텍스트에 있는 값입니다.",
+  "charts": [
+    {
+      "title": "여러 논문 일괄 추출 정확도 (평균 F1)",
+      "desc": "전문가가 만든 12개 과학 벤치마크(논문 1,036편), 스킬 사용 기준",
+      "type": "bar",
+      "unit": "",
+      "lowerIsBetter": false,
+      "source": "Google DeepMind",
+      "note": "Claude Fable 5.2와 Gemini 3.5 Flash는 그래프 대체 텍스트의 값이고 Neon은 본문 값입니다.",
+      "rows": [
+        {
+          "label": "Gemini 4 Carbon",
+          "value": 0.65,
+          "highlight": true
+        },
+        {
+          "label": "Claude Fable 5.2",
+          "value": 0.65
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "value": 0.63,
+          "highlight": true
+        },
+        {
+          "label": "Gemini 3.5 Flash",
+          "value": 0.12
+        }
+      ]
+    }
+  ],
+  "chartNote": "비용 대비 정확도 그래프는 이미지로만 있어 수치를 옮기지 않았습니다. 비용은 Carbon 약 $1.05, Neon 약 $0.38(논문당)이며 Antigravity·Claude Code·OpenAI Codex의 하네스 가격은 제외한 값입니다.",
+  "changes": [
+    "Dataset Curator가 PDF·그림·보충 자료의 정량·정성 데이터를 추출해 합치고 각 값을 논문 속 출처와 연결합니다. 몇 주 걸리던 수작업 스프레드시트 정리를 몇 시간으로 줄이는 것이 목표입니다.",
+    "Curated Dataset Viewer에서 행이 쏟아지는 동안 결과를 보며 진행 단계도 확인 가능합니다. 셀을 누르면 원문 논문의 강조 상자로 이동하며 채팅으로 다듬거나 CSV·Excel(.xlsx)로 내보냅니다.",
+    "Citation Checker가 참고문헌을 CrossRef·OpenAlex·웹 검색과 대조하고 인용 논문 본문이 주장을 논리적으로 뒷받침하는지 검사합니다. 존재하지 않거나 맞지 않는 참고문헌과 근거 없는 인용을 잡는 용도입니다.",
+    "Citation Check Viewer가 원고 PDF 위에 주장과 참고문헌을 표시하고 분류의 근거가 된 원문 구절을 함께 보여 줍니다.",
+    "Paper Finder 스킬이 DOI·PMID·PMCID·arXiv ID·제목으로 오픈 액세스 PDF·XML·그림·보충 자료를 가져옵니다. 스크립트 기반 파이프라인이라 필요할 때만 에이전트를 호출해 토큰을 아낍니다.",
+    "Gemini 4 모델은 전문과 보충 자료를 더 꼼꼼히 읽고 대상이 아닌 기록을 걸러 냅니다. 이전 모델이 자주 빠뜨리던 .cif·.xlsx 파일 누락도 해결했다고 합니다."
+  ],
+  "availability": [
+    "Google Antigravity에서 오늘부터 이용 가능합니다.",
+    "Antigravity 앱을 내려받고 Customizations Marketplace의 Science Shelf에서 Scientific Literature 플러그인을 설치합니다.",
+    "Enterprise 사용자는 앱에서 'Use Business Account'를 골라 Google Cloud 계정으로 로그인하면 Dataset Curator와 Citation Checker를 쓸 수 있습니다.",
+    "Paper Finder는 Antigravity에서 일반 에이전트 작업에도 쓸 수 있고 두 스킬에도 연결돼 있습니다."
+  ],
+  "usage": [
+    {
+      "title": "여러 논문에서 측정값을 모아 데이터셋 만들기",
+      "when": "논문 수십 편 이상에서 같은 항목의 수치를 표로 정리해야 할 때",
+      "steps": [
+        "Scientific Literature 플러그인을 설치하고 Antigravity에서 찾을 논문과 필드를 설명합니다.",
+        "에이전트와 함께 JSON 스키마의 측정값·단위·실험 조건을 확정합니다.",
+        "병렬 추출이 끝나면 Curated Dataset Viewer에서 셀을 눌러 원문 위치를 확인합니다.",
+        "채팅으로 수정을 요청한 뒤 CSV나 Excel로 내보냅니다."
+      ],
+      "note": "유료 논문은 직접 업로드해야 합니다.",
+      "example": {
+        "type": "prompt",
+        "text": "Find published field measurements of aboveground carbon in single-species plantations from the forestry literature."
+      },
+      "source": {
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity (Google DeepMind)",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      }
+    },
+    {
+      "title": "원고의 참고문헌과 주장 검증하기",
+      "when": "투고 전이나 심사 중에 참고문헌 오류와 근거 없는 인용을 확인할 때",
+      "steps": [
+        "원고 PDF를 Antigravity에 올립니다.",
+        "Citation Checker로 참고문헌 존재 확인과 주장 근거 확인을 실행합니다.",
+        "Citation Check Viewer에서 Major·Minor inconsistency를 거릅니다.",
+        "Inconclusive 주장은 인용 논문 원문을 직접 읽고 판단합니다."
+      ],
+      "note": "인용 논문 전문은 오픈 액세스이거나 사용자가 올린 것이어야 확인됩니다.",
+      "example": {
+        "type": "prompt",
+        "text": "Check claims and references in paper_submission.pdf"
+      },
+      "source": {
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity (Google DeepMind)",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "처음에는 스키마부터 같이 정하기",
+      "body": "열린 질문 하나로 시작하면 모델이 스키마를 임의로 가정할 수도 있습니다. 측정값·단위·조건을 먼저 합의하면 추출이 안정됩니다."
+    },
+    {
+      "title": "정확도와 비용 중 고르기",
+      "body": "Gemini 4 Carbon은 정확도가 가장 높고 Neon은 F1이 0.02 낮은 대신 논문당 비용이 약 $0.38로 낮습니다. 대량 작업은 Neon으로 시작해 볼 만합니다."
+    },
+    {
+      "title": "추출값은 뷰어로 표본 확인",
+      "body": "셀을 눌러 원문 위치를 열면 값이 맞는지 바로 확인됩니다. 중요한 값은 직접 열어 보세요."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "문헌에서 데이터셋 만들기",
+      "when": "Dataset Curator로 여러 논문의 측정값을 모을 때",
+      "type": "prompt",
+      "text": "[주제]와 관련된 논문에서 [측정 항목]을 찾아 데이터셋으로 만들어줘.\n먼저 JSON 스키마에 넣을 필드, 단위, 실험 조건을 제안해서 나와 확정하자.\n각 값은 원문 문자열과 쪽 번호, 표나 그림 위치를 함께 남겨줘."
+    },
+    {
+      "title": "원고의 인용 점검",
+      "when": "Citation Checker로 투고 전 원고를 검사할 때",
+      "type": "prompt",
+      "text": "Check claims and references in [원고 파일명].pdf"
+    }
+  ],
+  "cautions": [
+    "Citation Checker가 참고문헌 존재 확인에서 재현율 70.1%(±1.8%)라서 문제 있는 참고문헌을 일부 놓칠 여지가 있습니다. 판정은 사람이 최종 확인해야 합니다.",
+    "성능 수치는 Google이 직접 만든 벤치마크와 샘플(논문 17편, 참고문헌 969개) 결과입니다. 비용에는 Antigravity 같은 하네스 가격이 빠져 있습니다.",
+    "유료 결제나 로그인 뒤에 있는 논문은 에이전트가 접근하지 않고 사용자에게 알립니다."
+  ],
+  "sources": [
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity (Google DeepMind)",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+      "title": "Accurate scientific dataset curation with Gemini (whitepaper)",
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_accurate_scientific_dataset_curation_with_gemini.pdf"
+    },
+    {
+      "title": "Checking scientific citations with Antigravity (whitepaper)",
+      "url": "https://storage.googleapis.com/deepmind-media/papers/google_deepmind_science_checking_scientific_citations_with_antigravity.pdf"
+    }
+  ]
+}

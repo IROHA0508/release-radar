@@ -47,12 +47,15 @@
     "2026년 12월 1일부터 gemini-2.5-pro로 가는 모든 API 요청이 gemini-3.8-flash로 자동 전환됩니다.",
     "자동 전환된 요청은 Gemini 3.8 Flash 요금으로 청구됩니다.",
     "마이그레이션 시 깨질 수 있는 API 변경으로 함수 호출과 thought_signature 검증이 있습니다.",
-    "thinking_budget 대신 thinking_level을 쓰며 샘플링 파라미터와 미리 채운 모델 턴(prefilled model turns)은 제거됐습니다."
+    "thinking_budget 대신 thinking_level을 쓰며 샘플링 파라미터와 미리 채운 모델 턴(prefilled model turns)은 제거됐습니다.",
+    "2026-12-01부터 gemini-2.5-pro로 보낸 API 요청이 gemini-3.8-flash로 자동 전환됩니다. 요금은 Gemini 3.8 Flash 기준으로 적용됩니다.",
+    "Google은 모델 문자열을 gemini-3.8-flash로 바꾸고 Gemini 3.8 Flash 마이그레이션 가이드에서 호환성이 깨지는 API 변경을 확인하라고 안내합니다."
   ],
   "availability": [
     "Google AI Studio: gemini-2.5-pro 선택 불가",
     "Gemini API: 2026년 12월 1일부터 gemini-2.5-pro 요청이 gemini-3.8-flash로 자동 라우팅",
-    "대체 모델 API 모델명: gemini-3.8-flash"
+    "대체 모델 API 모델명: gemini-3.8-flash",
+    "Gemini API에서 gemini-2.5-pro를 호출하는 모든 요청이 대상이며 gemini-3.8-flash로 처리됩니다."
   ],
   "tips": [
     {
@@ -103,6 +106,10 @@
     {
       "title": "Gemini 3.8 Flash 가격 (Google AI Studio)",
       "url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash"
+    },
+    {
+      "title": "Gemini API 변경 기록 2026-12-01 (Google)",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01"
     }
   ]
 }

@@ -47,13 +47,18 @@
     "2026년 12월 1일부터 gemini-2.5-flash로 가는 모든 API 요청이 gemini-3.5-flash-lite로 자동 연결됩니다.",
     "자동 전환된 요청은 Gemini 3.5 Flash-Lite 요금으로 청구됩니다.",
     "12월 1일 전에 모델 문자열을 gemini-3.5-flash-lite로 바꾸고 Gemini 3.5 Flash-Lite 마이그레이션 가이드를 확인하라고 안내합니다.",
-    "호환성이 깨지는 API 변경이 있습니다. function calling과 thought_signature 검증, thinking_budget을 대체하는 thinking_level, 제거된 샘플링 매개변수, 미리 채운 모델 턴(prefilled model turns)의 제거가 해당됩니다."
+    "호환성이 깨지는 API 변경이 있습니다. function calling과 thought_signature 검증, thinking_budget을 대체하는 thinking_level, 제거된 샘플링 매개변수, 미리 채운 모델 턴(prefilled model turns)의 제거가 해당됩니다.",
+    "2026-12-01부터 gemini-2.5-flash로 보낸 API 요청이 gemini-3.5-flash-lite로 자동 전환되고 Gemini 3.5 Flash-Lite 요금이 적용됩니다.",
+    "Google은 모델 문자열을 gemini-3.5-flash-lite로 바꾸고 Gemini 3.5 Flash-Lite 마이그레이션 가이드에서 API의 호환되지 않는 변경 사항을 확인하라고 안내합니다.",
+    "gemini-2.5-flash-lite는 지원 종료 대상이 아니며 API에서 계속 쓸 수 있습니다."
   ],
   "availability": [
     "적용 대상: gemini-2.5-flash를 호출하는 Gemini API 요청",
     "Google AI Studio: 2026-11-02 기준 선택 불가",
     "자동 전환 시작: 2026-12-01",
-    "전환 대상 모델 ID: gemini-3.5-flash-lite"
+    "전환 대상 모델 ID: gemini-3.5-flash-lite",
+    "Gemini API: 2026-12-01부터 gemini-2.5-flash 요청이 gemini-3.5-flash-lite로 자동 전환됩니다.",
+    "gemini-2.5-flash-lite는 API에서 계속 제공됩니다."
   ],
   "tips": [
     {
@@ -103,6 +108,10 @@
     {
       "title": "Gemini 3.5 Flash-Lite 가격 (Google AI Studio)",
       "url": "https://aistudio.google.com/docs/pricing#gemini-3.5-flash-lite"
+    },
+    {
+      "title": "Gemini API 변경 기록 2026-12-01 (Google)",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01"
     }
   ]
 }

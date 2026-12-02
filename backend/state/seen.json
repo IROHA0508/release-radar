@@ -131,6 +131,22 @@
       "status": "added",
       "title": "Tool retrieval (Preview): The Interactions API can now search your tool library and load function schemas on demand, so large tool sets no longer have to be sent in full on every request."
     },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01-6b486c46": {
+      "checkedAt": "2026-12-02",
+      "company": "google",
+      "date": "2026-12-01",
+      "id": "gemini-2-5-pro-deprecation",
+      "status": "updated",
+      "title": "Gemini 2.5 Pro deprecation and automatic routing:gemini-2.5-pro isdeprecated."
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01-ec260a93": {
+      "checkedAt": "2026-12-02",
+      "company": "google",
+      "date": "2026-12-01",
+      "id": "gemini-2-5-flash-deprecation",
+      "status": "updated",
+      "title": "Gemini 2.5 Flash deprecation and automatic routing:gemini-2.5-flash isdeprecated."
+    },
     "https://anthropic.com/claude-corps": {
       "checkedAt": "2026-10-03",
       "company": "anthropic",
@@ -339,6 +355,13 @@
       "date": "2025-06-06",
       "status": "old",
       "title": "Claude Gov models for US national security"
+    },
+    "https://anthropic.com/news/claude-haiku-4-5": {
+      "checkedAt": "2026-12-02",
+      "company": "anthropic",
+      "date": "2025-10-15",
+      "status": "old",
+      "title": "Introducing Claude Haiku 4.5"
     },
     "https://anthropic.com/news/claude-in-amazon-bedrock-fedramp-high": {
       "checkedAt": "2026-10-21",
@@ -1088,6 +1111,14 @@
       "status": "skipped",
       "title": "Introducing Claude for Manufacturing"
     },
+    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+      "checkedAt": "2026-12-02",
+      "company": "anthropic",
+      "date": "2026-12-02",
+      "id": "claude-managed-agents-amazon-bedrock",
+      "status": "added",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview"
+    },
     "https://claude.com/resources/articles/claude-meetings": {
       "checkedAt": "2026-11-13",
       "company": "anthropic",
@@ -1311,6 +1342,14 @@
       "reason": "Claude Marketplace에 파트너사 에이전트·제품이 추가됐다는 소식입니다. 기업 파트너십과 엔터프라이즈 약정 지출 활용에 관한 영업·사업 공지라서 제외합니다.",
       "status": "skipped",
       "title": "New agents and products for security, productivity, and creative work on Claude Marketplace"
+    },
+    "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+      "checkedAt": "2026-12-02",
+      "company": "anthropic",
+      "date": "2026-12-02",
+      "reason": "기업 파트너십(AWS와의 협력) 발표로 보이며, 명확한 새 기능·제품·가격 변경·지원 종료가 아님",
+      "status": "skipped",
+      "title": "New ways to build with Claude on AWS"
     },
     "https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
       "checkedAt": "2026-11-13",
@@ -1664,6 +1703,14 @@
       "status": "skipped",
       "title": "Agentic cheminformatics with Google Antigravity"
     },
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
+      "checkedAt": "2026-12-02",
+      "company": "google",
+      "date": "2026-12-01",
+      "reason": "CellGemma는 모델 출시와 무관한 의료 연구 프로젝트이며, Gemini 같은 공식 AI 제품·기능이 아님",
+      "status": "skipped",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+    },
     "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely": {
       "checkedAt": "2026-10-14",
       "company": "google",
@@ -1783,6 +1830,14 @@
       "reason": "AI 모델 활용과 무관한 데이터셋·인프라 공개. 모델 출시나 업데이트가 아님",
       "status": "skipped",
       "title": "Opening the datasets behind our AI weather models"
+    },
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
+      "checkedAt": "2026-12-02",
+      "company": "google",
+      "date": "2026-12-01",
+      "id": "google-antigravity-scientific-literature",
+      "status": "added",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity"
     },
     "https://developers.googleblog.com/4-engineering-patterns-behind-the-strongest-ai-agents-challenge-submissions": {
       "checkedAt": "2026-10-03",
@@ -3938,6 +3993,14 @@
       "id": "claude-projects-team-enterprise-beta",
       "status": "updated",
       "title": "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-01-2eb39f30": {
+      "checkedAt": "2026-12-02",
+      "company": "anthropic",
+      "date": "2026-12-01",
+      "reason": "Amazon Bedrock의 Claude Managed Agents 베타 소식은 사이트에 이미 claude-managed-agents-amazon-bedrock으로 올라와 있습니다. 이번 원문에는 덧붙일 새 내용이 없어 중복으로 건너뜁니다.",
+      "status": "skipped",
+      "title": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock."
     }
   }
 }

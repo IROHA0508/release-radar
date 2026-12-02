@@ -465,7 +465,8 @@
         "openai-agents-time-awareness-async-input",
         "google-semantic-governance-policies",
         "claude-securing-coding-agents-guide",
-        "openai-healthcare-model-configurations"
+        "openai-healthcare-model-configurations",
+        "claude-managed-agents-amazon-bedrock"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -583,7 +584,8 @@
         "claude-code-session-value-tips",
         "claude-opus-4-7",
         "google-connected-apps-platform",
-        "claude-mcp-skills-tasks-elicitation"
+        "claude-mcp-skills-tasks-elicitation",
+        "claude-managed-agents-amazon-bedrock"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -1499,7 +1501,8 @@
       "level": "기초",
       "status": "관찰",
       "companies": [
-        "anthropic"
+        "anthropic",
+        "google"
       ],
       "prerequisites": [
         "llm-api"
@@ -1535,7 +1538,9 @@
           "url": "https://claude.com/resources/articles/introducing-citations-api"
         }
       ],
-      "news": [],
+      "news": [
+        "google-antigravity-scientific-literature"
+      ],
       "dateNote": "공식 글 페이지에는 2025-06-23(재게시)로 표시되며, 처음 공개는 2025년 1월 23일입니다.",
       "verifiedAt": "2026-10-21"
     },
@@ -1597,7 +1602,8 @@
       ],
       "news": [
         "gemini-4-hydrogen-google-search",
-        "openai-healthcare-model-configurations"
+        "openai-healthcare-model-configurations",
+        "google-antigravity-scientific-literature"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -2819,7 +2825,8 @@
       "news": [
         "claude-self-hosted-managed-agents",
         "openai-securing-persistent-agents-openclaw",
-        "claude-securing-coding-agents-guide"
+        "claude-securing-coding-agents-guide",
+        "claude-managed-agents-amazon-bedrock"
       ],
       "verifiedAt": "2026-10-21"
     },
