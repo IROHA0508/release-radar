@@ -2,7 +2,7 @@
   "id": "gemini-omni-1-1-flash-deprecation",
   "company": "google",
   "date": "2026-11-05",
-  "kind": "지원 종료 예정",
+  "kind": "지원 종료",
   "shutdown": "2026-12-03",
   "title": "Gemini Omni 1.1 Flash",
   "headline": "2026년 12월 3일부터 API 요청이 Gemini Omni 1.2 Flash로 자동 전환됩니다",

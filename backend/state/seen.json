@@ -147,6 +147,14 @@
       "status": "updated",
       "title": "Gemini 2.5 Flash deprecation and automatic routing:gemini-2.5-flash isdeprecated."
     },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03-c90ad425": {
+      "checkedAt": "2026-12-04",
+      "company": "google",
+      "date": "2026-12-03",
+      "id": "gemini-api-mid-conversation-system-instructions",
+      "status": "added",
+      "title": "Mid-conversation system instructions (Public Preview): The Interactions API now supports system_input steps (v1beta)."
+    },
     "https://anthropic.com/claude-corps": {
       "checkedAt": "2026-10-03",
       "company": "anthropic",
@@ -604,6 +612,14 @@
       "reason": "개발자 쇼케이스",
       "status": "skipped",
       "title": "See what 4 builders are making with Gemini 3.8 Flash"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects": {
+      "checkedAt": "2026-12-04",
+      "company": "google",
+      "date": "2026-12-02",
+      "reason": "14명의 개발자가 Gemini 4로 만든 프로젝트를 소개하는 고객 사례/마케팅 글입니다.",
+      "status": "skipped",
+      "title": "See what 14 builders are making with Gemini 4 models"
     },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available": {
       "checkedAt": "2026-11-11",
@@ -1383,6 +1399,14 @@
       "status": "added",
       "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise"
     },
+    "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
+      "checkedAt": "2026-12-04",
+      "company": "anthropic",
+      "date": "2026-12-03",
+      "reason": "Anthropic이 후원한 IDC 비즈니스 가치 연구 소개 글입니다. 새 모델·기능 출시나 바로 따라 할 수 있는 활용 팁이 아니라 도입 효과를 알리는 사례·마케팅 성격이라 제외합니다.",
+      "status": "skipped",
+      "title": "Understanding the business value of Claude Code"
+    },
     "https://claude.com/resources/articles/unified-claude-enterprise": {
       "checkedAt": "2026-10-24",
       "company": "anthropic",
@@ -1567,6 +1591,14 @@
       "status": "skipped",
       "title": "Data + AI Anywhere: AlloyDB Omni integration with local models"
     },
+    "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud": {
+      "checkedAt": "2026-12-04",
+      "company": "google",
+      "date": "2026-12-02",
+      "reason": "Google Cloud의 데이터베이스 서비스(Bigtable, Firestore)에 AI 기능을 추가한 글로, ChatGPT·Claude·Gemini 공식 AI 제품과 무관한 인프라 서비스입니다.",
+      "status": "skipped",
+      "title": "Announcing Conversational Analytics for Bigtable and Firestore"
+    },
     "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise": {
       "checkedAt": "2026-11-25",
       "company": "google",
@@ -1662,6 +1694,14 @@
       "reason": "파트너 대상 Gemini 기반 공동마케팅 솔루션 소개. 기업 파트너십·영업 공지에 해당",
       "status": "skipped",
       "title": "Helping our partners market smarter, together, with Gemini"
+    },
+    "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework": {
+      "checkedAt": "2026-12-04",
+      "company": "google",
+      "date": "2026-12-03",
+      "reason": "Myralis 회사의 Cortex Framework 도입 사례로, 고객 사례에 해당하며 AI 모델 출시나 기능 추가와 무관합니다.",
+      "status": "skipped",
+      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework"
     },
     "https://cloud.google.com/blog/topics/startups/what-the-gemini-agent-means-for-startups": {
       "checkedAt": "2026-10-16",
@@ -2142,6 +2182,14 @@
       "status": "skipped",
       "title": "How Agent Anomaly Detection scores on benchmarks we didn't write"
     },
+    "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button": {
+      "checkedAt": "2026-12-04",
+      "company": "google",
+      "date": "2026-12-02",
+      "reason": "Google Pay 버튼의 PayerMax 사용 사례로, ChatGPT·Claude·Gemini 등 공식 AI 모델과 무관한 결제 서비스 글입니다.",
+      "status": "skipped",
+      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button"
+    },
     "https://developers.googleblog.com/how-to-evaluate-live-voice-agents-in-adk": {
       "checkedAt": "2026-10-03",
       "company": "google",
@@ -2447,6 +2495,14 @@
       "status": "added",
       "title": "Update · Model: chat-latest"
     },
+    "https://developers.openai.com/api/docs/changelog#2026-12-03-691a1a95": {
+      "checkedAt": "2026-12-04",
+      "company": "openai",
+      "date": "2026-12-03",
+      "id": "openai-health-alerts",
+      "status": "added",
+      "title": "Released Health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service tier spillover."
+    },
     "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps": {
       "checkedAt": "2026-10-03",
       "company": "openai",
@@ -2746,6 +2802,22 @@
       "status": "skipped",
       "title": "How iFood scales coding agents across 15,000 repositories"
     },
+    "https://openai.com/business/customer-stories/intuit": {
+      "checkedAt": "2026-12-04",
+      "company": "openai",
+      "date": "2026-12-03",
+      "reason": "고객 사례(customer story)로, 기업 파트너십을 다룬 글입니다. 판단 기준의 제외 항목에 해당합니다.",
+      "status": "skipped",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+    },
+    "https://openai.com/business/customer-stories/momentic": {
+      "checkedAt": "2026-12-04",
+      "company": "openai",
+      "date": "2026-12-02",
+      "reason": "Momentic이 OpenAI 모델(GPT-6.2 Sol, GPT-6 Luna)을 사용하는 고객 사례로, 판단 기준의 제외 항목에 해당합니다.",
+      "status": "skipped",
+      "title": "Momentic builds software tests that adapt as products change"
+    },
     "https://openai.com/business/customer-stories/revolut": {
       "checkedAt": "2026-11-17",
       "company": "openai",
@@ -2921,6 +2993,14 @@
       "reason": "고객 사례. 제외 기준(기업 파트너십, 고객 사례)에 해당. 새 모델 출시·업데이트·가격 변경 없고, 실전 조언 없는 단순 도구 활용 사례.",
       "status": "skipped",
       "title": "Benefit Street Partners answers questions faster with Codex"
+    },
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+      "checkedAt": "2026-12-04",
+      "company": "openai",
+      "date": "2026-12-02",
+      "id": "chatgpt-dots-plus-worldwide",
+      "status": "added",
+      "title": "Bringing dots to more people in ChatGPT"
     },
     "https://openai.com/index/building-chatgpt-ad-stack": {
       "checkedAt": "2026-10-21",
@@ -3105,6 +3185,14 @@
       "reason": "학계 프로그램 확대로 모델 출시나 새로운 기능과 무관한 요금제 사업 공지",
       "status": "skipped",
       "title": "Broadening access to AI for scientists"
+    },
+    "https://openai.com/index/expanding-our-salesforce-partnership": {
+      "checkedAt": "2026-12-04",
+      "company": "openai",
+      "date": "2026-12-02",
+      "reason": "기업 파트너십 발표가 중심인 글이라 제외합니다. Salesforce 플러그인 베타와 dots 소식이 들어 있지만, 나머지는 Salesforce의 ChatGPT Enterprise·Codex 도입, Slack Voice, Daybreak 참여 같은 협력 사례입니다.",
+      "status": "skipped",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
     },
     "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security": {
       "checkedAt": "2026-10-27",
@@ -3617,6 +3705,14 @@
       "reason": "고객 사례: Terminal X의 투자 평가 시스템 사례로, 모델 출시·업데이트나 실전 조언이 아닌 특정 고객의 활용 사례",
       "status": "skipped",
       "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1"
+    },
+    "https://openai.com/index/the-demand-for-frontier-intelligence": {
+      "checkedAt": "2026-12-04",
+      "company": "openai",
+      "date": "2026-12-02",
+      "reason": "OpenAI 경제 연구 보고서로, 모델 사용 추세를 분석한 글이며 판단 기준의 제외 항목(연구 보고서)에 해당합니다.",
+      "status": "skipped",
+      "title": "The demand for frontier intelligence"
     },
     "https://openai.com/index/the-den-family-social": {
       "checkedAt": "2026-10-03",

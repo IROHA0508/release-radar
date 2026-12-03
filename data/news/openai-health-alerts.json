@@ -1,0 +1,219 @@
+{
+  "id": "openai-health-alerts",
+  "company": "openai",
+  "date": "2026-12-03",
+  "kind": "제품·기능 출시",
+  "title": "Health alerts",
+  "headline": "오류율·캐시 적중률·한도 사용률·서비스 티어 전환을 이메일이나 웹훅으로 알려 주는 OpenAI API 알림",
+  "tldr": "OpenAI API에 Health alerts가 추가됐습니다. 오류율, 프롬프트 캐시 적중률, 속도 제한 사용률, 서비스 티어 spillover를 직접 정한 기준으로 감시합니다. 조건이 발동하거나 해소되면 이메일이나 웹훅으로 알림이 옵니다. 규칙은 대시보드나 Admin API로 관리합니다.",
+  "fit": {
+    "summary": "OpenAI API를 운영 서비스에 쓰는 팀이 장애나 비용 낭비 징후를 빨리 알아채고 싶을 때 맞습니다.",
+    "good": [
+      "운영 프로젝트의 HTTP 500 오류율이 갑자기 오르는 것을 감지할 때",
+      "프롬프트 캐시 적중률이 떨어져 비용이 늘어나는 상황을 확인할 때",
+      "토큰이나 요청 한도에 오래 붙어 있는 상태를 미리 잡을 때",
+      "알림을 팀의 운영 도구에 웹훅으로 연결할 때"
+    ],
+    "notFor": [
+      "웹훅 알림은 기본 한도에서 제공되지 않습니다. 이 경우 이메일로 시작하세요.",
+      "Approaching rate limit 알림은 dedicated 모델에서 지원되지 않습니다.",
+      "지출 알림은 알리기만 하고 API 요청을 막지 않습니다. 막으려면 별도의 지출 한도를 설정해야 합니다."
+    ],
+    "start": "조직이나 프로젝트의 Alerts 설정에서 운영 프로젝트의 Error rate 규칙을 만들고 이메일 수신자부터 지정하세요."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "기본 사용자 지정 규칙 수",
+      "value": "3개",
+      "note": "선불 크레딧 구매 누적 $100 이상이면 10개, $500 이상이면 100개"
+    },
+    {
+      "label": "웹훅 알림",
+      "value": "$500 이상",
+      "note": "선불 크레딧 구매 누적 기준. 기본 한도와 $100 구간은 웹훅 미포함"
+    },
+    {
+      "label": "추가 이메일 수신자",
+      "value": "최대 20개",
+      "note": "소유자 외에 더할 수 있는 주소 수"
+    },
+    {
+      "label": "알림 조회 가능 기간",
+      "value": "30일",
+      "note": "알림 발생 후 Admin API로 조회할 수 있는 기간"
+    }
+  ],
+  "figures": [
+    {
+      "type": "compare",
+      "title": "알림 유형 네 가지",
+      "caption": "대시보드 기준 발동 조건과 평가 창입니다.",
+      "columns": [
+        "발동 조건",
+        "평가 창"
+      ],
+      "rows": [
+        {
+          "label": "Error rate",
+          "cells": [
+            "임계값 초과",
+            "5·15·30분"
+          ]
+        },
+        {
+          "label": "Prompt cache hit rate",
+          "cells": [
+            "임계값 미만",
+            "15분"
+          ]
+        },
+        {
+          "label": "Approaching rate limit",
+          "cells": [
+            "임계값 이상이 연속 유지",
+            "1분 단위로 1~60분 연속"
+          ]
+        },
+        {
+          "label": "Service tier spillover",
+          "cells": [
+            "임계값 초과",
+            "5분"
+          ]
+        }
+      ],
+      "source": {
+        "title": "Health alerts 변경 기록 (OpenAI API Changelog)",
+        "url": "https://developers.openai.com/api/docs/changelog#2026-12-03"
+      }
+    },
+    {
+      "type": "flow",
+      "title": "웹훅 알림을 받는 순서",
+      "caption": "웹훅에는 알림 ID만 들어 있어 세부 내용은 따로 조회해야 합니다.",
+      "steps": [
+        {
+          "label": "규칙에 웹훅 켜기",
+          "desc": "규칙을 가진 범위의 엔드포인트를 설정합니다."
+        },
+        {
+          "label": "이벤트 구독",
+          "desc": "health.alert.triggered와 health.alert.resolved를 구독합니다."
+        },
+        {
+          "label": "서명 검증",
+          "desc": "원본 요청 본문으로 서명을 확인하고 저장한 뒤 2xx로 응답합니다."
+        },
+        {
+          "label": "알림 조회",
+          "desc": "data.id로 조직 Admin API 키를 써서 상세를 가져옵니다.",
+          "highlight": true
+        }
+      ],
+      "source": {
+        "title": "Health alerts 변경 기록 (OpenAI API Changelog)",
+        "url": "https://developers.openai.com/api/docs/changelog#2026-12-03"
+      }
+    }
+  ],
+  "charts": [],
+  "chartNote": "성능 비교 수치가 없는 기능 소식이라 그래프는 없습니다.",
+  "changes": [
+    "오류율, 프롬프트 캐시 적중률, 속도 제한 접근, 서비스 티어 spillover 네 가지를 감시하는 사용자 지정 규칙이 생겼습니다.",
+    "조건이 발동하거나 해소되면 이메일이나 웹훅으로 알림이 옵니다.",
+    "규칙은 대시보드나 조직·프로젝트용 Admin API로 관리합니다. 조직 Admin API 키로 조직·프로젝트 소유 알림의 상세를 조회합니다.",
+    "오류율은 HTTP 상태 코드별로 따로 평가하며 필터는 프로젝트, 모델, 서비스 티어 등으로 좁힐 수 있습니다.",
+    "Alerts 페이지에는 지출과 API 키 만료 기본 알림도 함께 있으며 사용자 지정 규칙 한도에 포함되지 않습니다."
+  ],
+  "availability": [
+    "조직 설정의 Alerts 페이지 또는 프로젝트의 Alerts 설정",
+    "사용자 지정 규칙 수는 기본 3개이고 선불 크레딧 구매 누적 $100 이상은 10개, $500 이상은 100개입니다.",
+    "웹훅은 선불 크레딧 구매 누적 $500 이상 조직에 포함됩니다. 이메일은 모든 한도에서 쓸 수 있습니다.",
+    "영업 담당이 관리하는 조직과 조건에 맞는 후불·맞춤 결제 조직도 100개 한도를 받습니다."
+  ],
+  "usage": [
+    {
+      "title": "운영 프로젝트 HTTP 500 오류율 감시",
+      "when": "운영 중인 API 호출의 서버 오류를 빨리 알고 싶을 때",
+      "steps": [
+        "조직이나 프로젝트의 Alerts에서 알림을 만듭니다.",
+        "이름을 'Production HTTP 500 errors'처럼 붙입니다.",
+        "Error rate를 고르고 운영 프로젝트와 HTTP 500을 선택합니다.",
+        "임계값 5%와 평가 창 15분을 정하고 이메일 수신자를 지정합니다.",
+        "평가를 켠 채 저장합니다."
+      ],
+      "note": "일치하는 요청이 평가 창에 100건 이상 있어야 평가됩니다. 오류율이 연속 두 번의 평가에서 5%를 넘으면 발동합니다.",
+      "source": {
+        "title": "Health alerts 변경 기록 (OpenAI API Changelog)",
+        "url": "https://developers.openai.com/api/docs/changelog#2026-12-03"
+      }
+    },
+    {
+      "title": "웹훅으로 받은 알림 상세 조회",
+      "when": "알림을 팀의 운영 도구로 자동 연결할 때",
+      "steps": [
+        "규칙을 가진 범위의 웹훅 설정에서 엔드포인트를 등록하고 두 이벤트를 구독합니다.",
+        "서명을 검증하고 이벤트를 저장한 뒤 2xx로 응답합니다.",
+        "webhook-id 헤더로 재전송을 걸러냅니다.",
+        "페이로드의 data.id로 알림을 조회합니다."
+      ],
+      "note": "웹훅에는 측정값과 임계값이 없고 알림 ID만 담깁니다. 프로젝트 소유 알림도 조직 Admin API 키로 조회합니다.",
+      "example": {
+        "type": "code",
+        "text": "GET /v1/organization/health/alerts/{alert_id}\nGET /v1/organization/projects/{project_id}/health/alerts/{alert_id}"
+      },
+      "source": {
+        "title": "Health alerts 변경 기록 (OpenAI API Changelog)",
+        "url": "https://developers.openai.com/api/docs/changelog#2026-12-03"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "웹훅이 안 되면 이메일부터",
+      "body": "조직의 알림 한도가 웹훅 사용 여부를 정합니다. 웹훅을 쓸 수 없으면 이메일로 시작하세요."
+    },
+    {
+      "title": "임계값은 평소 트래픽에 맞춰 설정",
+      "body": "OpenAI는 서비스의 평소 트래픽과 오류 허용 범위를 반영해 임계값을 정하라고 안내합니다."
+    },
+    {
+      "title": "API에서는 임계값이 비율",
+      "body": "대시보드는 퍼센트로 보여 주지만 API는 0.05처럼 비율로 씁니다. 이 값은 5%를 뜻합니다."
+    },
+    {
+      "title": "Admin API 수정은 version 확인",
+      "body": "수정 전에 규칙을 조회해 version을 받아 두고 업데이트할 때 expected_version으로 보내세요."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "운영 알림 규칙 설계 요청",
+      "when": "어떤 규칙을 몇 개 만들지 정리할 때",
+      "type": "prompt",
+      "text": "우리 팀은 OpenAI API를 [서비스 이름]에 쓰고 있어. 평소 하루 요청 수는 [숫자]야.\nHealth alerts의 Error rate, Prompt cache hit rate, Approaching rate limit, Service tier spillover 중 우선 만들 규칙을 골라줘.\n규칙마다 대상 프로젝트, 임계값, 평가 창, 알림 수신자를 표로 정리하고, 사용자 지정 규칙 한도가 [3·10·100]개라는 점을 고려해줘."
+    },
+    {
+      "title": "Admin API 규칙 생성 요청 초안",
+      "when": "규칙 생성 요청을 코드로 자동화할 때",
+      "type": "prompt",
+      "text": "OpenAI Admin API의 /v1/organization/health/alert_rules로 Error rate 규칙을 만드는 요청 예시를 써줘.\n대상은 [프로젝트 ID]의 HTTP 500이고 임계값은 5%(API에서는 0.05), 알림은 [이메일 주소]로 보내.\n공식 API 레퍼런스에서 확인해야 할 필드는 따로 표시해줘."
+    }
+  ],
+  "cautions": [
+    "규칙을 비활성화해도 한도를 차지합니다. 한도를 돌려받으려면 규칙을 삭제해야 합니다.",
+    "알림은 상태가 바뀐 뒤 보통 몇 분 늦게 도착하며 전달 시간은 보장되지 않습니다.",
+    "새 규칙은 평가 창을 채울 데이터가 쌓여야 동작합니다. 데이터가 없거나 부족하면 복구로 판단되지 않습니다."
+  ],
+  "sources": [
+    {
+      "title": "Health alerts 변경 기록 (OpenAI API Changelog)",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-03"
+    },
+    {
+      "title": "Health alerts (OpenAI API)",
+      "url": "https://developers.openai.com/api/docs/guides/health-alerts"
+    }
+  ]
+}
