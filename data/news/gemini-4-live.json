@@ -1,0 +1,216 @@
+{
+  "id": "gemini-4-live",
+  "company": "google",
+  "date": "2026-12-02",
+  "kind": "모델 출시",
+  "title": "Gemini 4 Live · Gemini 4 Live Translate",
+  "headline": "첫 소리까지 3배 이상 빨라진 실시간 음성 모델과 70개 이상 언어 실시간 통역 모델",
+  "tldr": "Google이 실시간 음성 모델 Gemini 4 Live와 실시간 음성 번역 모델 Gemini 4 Live Translate를 발표했습니다. Gemini 4 Live는 Gemini 3.8 Live보다 첫 소리까지 걸리는 시간이 3배 이상 짧아졌고 높은 thinking 단계를 고를 수 있습니다. Gemini 4 Live Translate는 70개 이상 언어에서 번역 시작 시간을 거의 절반으로 줄였습니다.",
+  "fit": {
+    "summary": "음성 에이전트나 실시간 통역처럼 응답 지연이 체감 품질을 좌우하는 서비스에 맞는 모델입니다.",
+    "good": [
+      "전화·웹 기반 음성 상담 에이전트",
+      "카메라나 화면을 보며 말을 거는 실시간 비서",
+      "헤드폰이나 안경으로 듣는 실시간 통역",
+      "브랜드 고유 목소리가 필요한 음성 서비스"
+    ],
+    "notFor": [
+      "맞춤 음성 복제는 Gemini API의 Tier 3 프로젝트만 쓸 수 있습니다",
+      "기업용 Gemini for business는 API로 곧 제공될 예정이라 아직 쓸 수 없습니다",
+      "proactive video는 Gemini Live API에서 프리뷰 단계입니다"
+    ],
+    "start": "Google AI Studio에서 미리 설정된 목소리를 골라 들어 보고 간단한 대화에는 낮은 thinking 단계로 시작하세요."
+  },
+  "models": [
+    {
+      "name": "Gemini 4 Live",
+      "apiId": null,
+      "input": null,
+      "output": null,
+      "cached": null
+    },
+    {
+      "name": "Gemini 4 Live Translate",
+      "apiId": null,
+      "input": null,
+      "output": null,
+      "cached": null
+    }
+  ],
+  "numbers": [
+    {
+      "label": "첫 소리까지 지연",
+      "value": "0.39초",
+      "note": "Gemini 3.8 Live는 1초 이상, 3배 이상 빨라짐"
+    },
+    {
+      "label": "Tau Voice v2",
+      "value": "79.6%",
+      "note": "Gemini 3.8 Live는 65.1%, high thinking 기준"
+    },
+    {
+      "label": "번역 시작 대기 시간",
+      "value": "3초 이상 → 2초 미만",
+      "note": "Gemini 4 Live Translate, 이전 모델 대비"
+    },
+    {
+      "label": "지원 언어와 목소리",
+      "value": "70개 이상 · 2,000개 이상",
+      "note": "실시간 번역 언어 수와 개발자용 미리 설정된 목소리 수"
+    }
+  ],
+  "figures": [
+    {
+      "type": "compare",
+      "title": "어디에서 쓸 수 있나",
+      "caption": "발표문의 제공 범위를 모델별로 정리했습니다.",
+      "columns": [
+        "일반 사용자",
+        "개발자"
+      ],
+      "rows": [
+        {
+          "label": "Gemini 4 Live",
+          "cells": [
+            "Gemini 앱, Search Live, 지능형 안경",
+            "Antigravity, AI Studio, Gemini Live API(프리뷰)"
+          ],
+          "highlight": true
+        },
+        {
+          "label": "Gemini 4 Live Translate",
+          "cells": [
+            "Google Translate 앱, 지능형 안경, Google Meet",
+            "Gemini Live API, AI Studio"
+          ]
+        }
+      ],
+      "source": {
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate (Google)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    }
+  ],
+  "chartSource": "Google 발표문 본문에 적힌 Tau Voice v2 점수입니다. 나머지 그래프 수치는 이미지로만 공개돼 있습니다.",
+  "charts": [
+    {
+      "title": "Tau Voice v2",
+      "desc": "음성 에이전트 과제 수행 (high thinking)",
+      "type": "bar",
+      "unit": "%",
+      "lowerIsBetter": false,
+      "source": "Google",
+      "note": "Gemini 3.8 Live와 비교한 값",
+      "rows": [
+        {
+          "label": "Gemini 4 Live",
+          "value": 79.6,
+          "highlight": true
+        },
+        {
+          "label": "Gemini 3.8 Live",
+          "value": 65.1
+        }
+      ]
+    }
+  ],
+  "chartNote": "번역 품질·지연, OmniInteract, ProactiveVideoQA 그래프는 이미지로만 공개돼 텍스트로 확인할 수 없어 싣지 않았습니다.",
+  "changes": [
+    "Gemini 4 Live는 첫 소리까지 걸리는 시간을 Gemini 3.8 Live보다 3배 이상 줄여 0.39초로 낮췄습니다.",
+    "개발자가 thinking 단계를 상황에 맞게 조절합니다. 단순한 턴은 빠르게 답하고 어려운 과제는 단계를 높입니다.",
+    "여러 도구 호출이 필요하면 사용자에게 바로 응답하고 뒤에서 작업을 병렬로 진행합니다.",
+    "Gemini 4 Live Translate는 번역 시작 대기 시간을 3초 이상에서 2초 미만으로 줄이고 스피커·웨어러블용 자동 에코 감소를 넣었습니다.",
+    "Google AI Studio와 Gemini Live API에서 2,000개 이상의 미리 설정된 목소리를 고를 수 있고 Gemini 4 Live는 맞춤 음성 복제와 proactive video도 지원합니다.",
+    "Gemini 앱에는 미국·영국·인도·인도네시아·한국·브라질 억양의 새 목소리가 추가됐습니다."
+  ],
+  "availability": [
+    "Gemini 4 Live: Gemini 앱, Search Live, 지능형 안경(12월 10일 출시, 지금 예약 가능), Antigravity·Google AI Studio·Gemini Live API(프리뷰)",
+    "Gemini 4 Live Translate: Android·iOS Google Translate 앱(전 세계, 모든 헤드폰), 지능형 안경(처음에는 미국과 한국), Google Meet(해당 Google AI 구독자), Gemini Live API, Google AI Studio",
+    "맞춤 음성 복제는 Gemini API의 Tier 3 프로젝트에서 제공합니다.",
+    "Gemini for business는 API로 곧 제공될 예정이며 Meet 통역은 해당 Workspace 구독자에게도 곧 제공됩니다.",
+    "Search Live의 시각 응답은 앞으로 몇 주에 걸쳐 전 세계로 확대됩니다."
+  ],
+  "usage": [
+    {
+      "title": "AI Studio에서 목소리 고르고 대화해 보기",
+      "when": "음성 에이전트의 말투와 분위기를 먼저 정하고 싶을 때",
+      "steps": [
+        "Google AI Studio의 Live 화면을 엽니다.",
+        "2,000개 이상의 미리 설정된 목소리를 들어 보고 서비스 분위기에 맞는 것을 고릅니다.",
+        "대화를 시작해 응답 속도와 말투를 확인합니다.",
+        "API에서 같은 목소리를 직접 지정해 코드에 옮깁니다."
+      ],
+      "note": "목소리는 AI Studio에서 고르거나 API에서 직접 지정할 수 있다고 발표문에 적혀 있습니다.",
+      "source": {
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate (Google)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    },
+    {
+      "title": "proactive video로 장면 변화에 말해 주는 비서 만들기",
+      "when": "카메라나 화면을 보다가 상황이 바뀌면 먼저 알려 주는 비서가 필요할 때",
+      "steps": [
+        "Google AI Studio에서 proactive video 토글을 켭니다.",
+        "카메라나 화면 공유를 연결합니다.",
+        "에이전트가 알려 줄 상황을 시스템 지시에 적습니다.",
+        "Gemini Live API에서는 프리뷰 기능으로 같은 동작을 시험합니다."
+      ],
+      "note": "원문에 코드 예시는 없어 프롬프트 예시는 응용한 것입니다.",
+      "example": {
+        "type": "prompt",
+        "text": "카메라 화면을 보고 있다가 [알려야 할 변화]가 보이면 바로 짧게 말해 줘. 변화가 없으면 조용히 있어."
+      },
+      "source": {
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate (Google)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "thinking 단계는 상황별로",
+      "body": "단순한 턴은 낮은 단계로 빠르게 답하게 하고 여러 단계 추론이나 도구 호출이 필요한 과제만 high로 올리세요."
+    },
+    {
+      "title": "번역은 헤드폰만 연결",
+      "body": "Google Translate 앱에서는 아무 헤드폰이나 연결하면 70개 이상 언어의 실시간 통역을 들을 수 있습니다."
+    },
+    {
+      "title": "Antigravity 음성 모드",
+      "body": "데스크톱 앱과 CLI에서 음성으로 작업을 시작하고 진행 상황을 듣고 중간에 끼어들 수 있습니다. 영향이 큰 작업은 클릭으로 승인해야 합니다."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "음성 상담 에이전트 시스템 지시",
+      "when": "Gemini Live API로 고객 응대 음성 에이전트를 만들 때",
+      "type": "prompt",
+      "text": "너는 [서비스 이름]의 음성 상담원이야. 주문 조회나 정책 확인처럼 시간이 걸리는 일이 생기면 먼저 짧게 알려 주고 결과가 나오면 이어서 말해 줘. 답변은 두 문장 이내로 해."
+    },
+    {
+      "title": "장면 변화 알림",
+      "when": "proactive video를 켠 비서에게 역할을 줄 때",
+      "type": "prompt",
+      "text": "지금부터 [카메라/화면] 영상을 보고 있어. [주의할 상황]이 나타나면 내가 묻지 않아도 바로 알려 줘. 그 외에는 말하지 마."
+    }
+  ],
+  "cautions": [
+    "모델 ID와 가격은 원문에 적혀 있지 않아 비워 두었습니다. 확인 필요입니다.",
+    "지능형 안경은 12월 10일 출시이고 Gemini 4 Live Translate는 처음에 미국과 한국에서만 제공됩니다.",
+    "모든 오디오 스트림에는 SynthID 워터마크가 들어갑니다. 안전 평가와 맞춤 음성 보호 장치는 모델 카드를 확인하세요."
+  ],
+  "sources": [
+    {
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "title": "Gemini 4 Audio 모델 카드 (Google DeepMind)",
+      "url": "https://deepmind.google/models/model-cards/gemini-4-audio"
+    },
+    {
+      "title": "Gemini Live API 문서",
+      "url": "https://ai.google.dev/gemini-api/docs/live-api"
+    }
+  ]
+}

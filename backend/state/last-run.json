@@ -1,71 +1,64 @@
 {
-  "startedAt": "2026-12-04T03:54:50+09:00",
+  "startedAt": "2026-12-05T08:58:22+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2728,
+  "entries": 2732,
   "candidates": [
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
       "company": "openai",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "relatedId": null
     },
     {
-      "title": "Understanding the business value of Claude Code",
-      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "company": "openai",
+      "date": "2026-12-04",
+      "relatedId": null
+    },
+    {
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "company": "google",
+      "date": "2026-12-04",
+      "relatedId": null
+    },
+    {
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "company": "google",
+      "date": "2026-12-04",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "File checks for Inference hooks are in beta for Claude Enterprise organizations.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04",
+      "company": "anthropic",
+      "date": "2026-12-04",
+      "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
+    },
+    {
+      "title": "Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD)for up to 12 hours to increase cache hit rates, at n",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04",
+      "company": "google",
+      "date": "2026-12-04",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "company": "google",
+      "date": "2026-12-03",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03",
       "company": "anthropic",
       "date": "2026-12-03",
-      "relatedId": "claude-securing-coding-agents-guide"
-    },
-    {
-      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
-      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-      "company": "google",
-      "date": "2026-12-03",
-      "relatedId": null
-    },
-    {
-      "title": "Released Health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service tier spillover.",
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-03",
-      "company": "openai",
-      "date": "2026-12-03",
-      "relatedId": null
-    },
-    {
-      "title": "Mid-conversation system instructions (Public Preview): The Interactions API now supports system_input steps (v1beta).",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03",
-      "company": "google",
-      "date": "2026-12-03",
-      "relatedId": null
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "company": "openai",
-      "date": "2026-12-02",
-      "relatedId": null
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "company": "openai",
-      "date": "2026-12-02",
-      "relatedId": null
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "company": "openai",
-      "date": "2026-12-02",
-      "relatedId": null
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "company": "openai",
-      "date": "2026-12-02",
-      "relatedId": null
+      "relatedId": "claude-linked-billing"
     },
     {
       "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
@@ -73,20 +66,6 @@
       "company": "google",
       "date": "2026-12-02",
       "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "See what 14 builders are making with Gemini 4 models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-      "company": "google",
-      "date": "2026-12-02",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
-      "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
-      "company": "google",
-      "date": "2026-12-02",
-      "relatedId": null
     },
     {
       "title": "Gemini 4 Live (gemini-4-live): ReleasedGemini 4 Live (gemini-4-live) on theGemini Live API.",
@@ -117,113 +96,92 @@
       "relatedId": "gemini-4-carbon"
     },
     {
+      "title": "Catch token misuse with Agent Anomaly Detection",
+      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "company": "google",
+      "date": "2026-12-03",
+      "relatedId": "google-agent-anomaly-detection-guide"
+    },
+    {
       "title": "Bringing Google Antigravity to Your Eclipse IDE!",
       "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
       "company": "google",
       "date": "2026-12-03",
       "relatedId": null
-    },
-    {
-      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
-      "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
-      "company": "google",
-      "date": "2026-12-02",
-      "relatedId": null
     }
   ],
   "added": [
     {
-      "id": "openai-health-alerts",
-      "title": "Health alerts",
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-03",
+      "id": "claude-inference-hooks-file-checks",
+      "title": "Inference hooks file checks",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04",
       "charts": 0
     },
     {
-      "id": "gemini-api-mid-conversation-system-instructions",
-      "title": "Mid-conversation system instructions",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03",
+      "id": "gemini-api-durable-implicit-caching",
+      "title": "Durable implicit caching (SSD)",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04",
       "charts": 0
     },
     {
-      "id": "chatgpt-dots-plus-worldwide",
-      "title": "ChatGPT dots",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "id": "claude-terraform-provider",
+      "title": "Terraform provider",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03",
       "charts": 0
+    },
+    {
+      "id": "gemini-4-live",
+      "title": "Gemini 4 Live · Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "charts": 1
     }
   ],
   "updated": [],
   "skipped": [
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "reason": "고객 사례(customer story)로, 기업 파트너십을 다룬 글입니다. 판단 기준의 제외 항목에 해당합니다."
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "reason": "정부·공공기관 대상 요금제 출시('California's public servants')는 판단 기준의 제외 대상 '요금제·영업·광고 사업 공지'에 해당합니다."
     },
     {
-      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
-      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-      "reason": "Myralis 회사의 Cortex Framework 도입 사례로, 고객 사례에 해당하며 AI 모델 출시나 기능 추가와 무관합니다."
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "reason": "Sierra 사의 Codex 활용 사례는 판단 기준의 제외 대상 '고객 사례'에 해당합니다."
     },
     {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "reason": "OpenAI 경제 연구 보고서로, 모델 사용 추세를 분석한 글이며 판단 기준의 제외 항목(연구 보고서)에 해당합니다."
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "reason": "GKE(쿠버네티스)와 Managed Lustre 스토리지 인프라에 관한 글로, AI 모델 사용과 무관한 인프라·하드웨어 글에 해당합니다."
     },
     {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "reason": "Momentic이 OpenAI 모델(GPT-6.2 Sol, GPT-6 Luna)을 사용하는 고객 사례로, 판단 기준의 제외 항목에 해당합니다."
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "reason": "Neo4j 같은 제3자 도구와 Gemini의 통합 개발 가이드로, AI 모델을 쓰는 방식과 무관한 개발 프레임워크 글에 해당합니다."
     },
     {
-      "title": "See what 14 builders are making with Gemini 4 models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-      "reason": "14명의 개발자가 Gemini 4로 만든 프로젝트를 소개하는 고객 사례/마케팅 글입니다."
-    },
-    {
-      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
-      "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
-      "reason": "Google Cloud의 데이터베이스 서비스(Bigtable, Firestore)에 AI 기능을 추가한 글로, ChatGPT·Claude·Gemini 공식 AI 제품과 무관한 인프라 서비스입니다."
-    },
-    {
-      "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
-      "url": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
-      "reason": "Google Pay 버튼의 PayerMax 사용 사례로, ChatGPT·Claude·Gemini 등 공식 AI 모델과 무관한 결제 서비스 글입니다."
-    },
-    {
-      "title": "Understanding the business value of Claude Code",
-      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-      "reason": "Anthropic이 후원한 IDC 비즈니스 가치 연구 소개 글입니다. 새 모델·기능 출시나 바로 따라 할 수 있는 활용 팁이 아니라 도입 효과를 알리는 사례·마케팅 성격이라 제외합니다."
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "reason": "기업 파트너십 발표가 중심인 글이라 제외합니다. Salesforce 플러그인 베타와 dots 소식이 들어 있지만, 나머지는 Salesforce의 ChatGPT Enterprise·Codex 도입, Slack Voice, Daybreak 참여 같은 협력 사례입니다."
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "reason": "미국 Gemini 앱 이용 데이터를 바탕으로 한 연말 검색 트렌드 소개 글입니다. 새 모델이나 기능 출시가 아니고, 프롬프트 작성법이나 설정 같은 실전 조언도 없습니다. 예시 프롬프트는 선물, 여행, 요리 주제를 나열한 수준이라 활용 팁 기준에 못 미칩니다. 기존 소식 gemini-app-resume-update의 후속도 아니어서 건너뜁니다."
     }
   ],
   "failed": [],
-  "guardNotes": {},
+  "guardNotes": {
+    "gemini-4-live": [
+      "도식 'Gemini 4 Live와 Gemini 3.8 Live 비교'의 숫자 ['1'] 원문에서 확인 안 됨 → 도식 제외"
+    ]
+  },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "gemini-api-mid-conversation-system-instructions": [
-      "문체 수정: tldr",
-      "문체 수정: changes.1",
-      "문체 수정: cautions.0"
-    ],
-    "chatgpt-dots-plus-worldwide": [
+    "claude-terraform-provider": [
       "문체 수정: changes.2",
-      "문체 수정: changes.6"
+      "문체 수정: cautions.1"
     ]
   },
   "techLinks": [
-    "gemini-api-mid-conversation-system-instructions → prompt-caching",
-    "chatgpt-dots-plus-worldwide → long-autonomy"
+    "claude-inference-hooks-file-checks → handoffs-guardrails",
+    "gemini-api-durable-implicit-caching → prompt-caching"
   ],
-  "retired": [
-    {
-      "id": "gemini-omni-1-1-flash-deprecation",
-      "title": "Gemini Omni 1.1 Flash",
-      "shutdown": "2026-12-03"
-    }
-  ]
+  "retired": []
 }

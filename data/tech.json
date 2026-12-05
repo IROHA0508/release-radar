@@ -1933,7 +1933,8 @@
         "claude-code-session-value-tips",
         "openai-gpt-5-6-builders-guide",
         "decisions-api",
-        "gemini-api-mid-conversation-system-instructions"
+        "gemini-api-mid-conversation-system-instructions",
+        "gemini-api-durable-implicit-caching"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -3144,7 +3145,8 @@
       ],
       "news": [
         "google-semantic-governance-policies",
-        "claude-ship"
+        "claude-ship",
+        "claude-inference-hooks-file-checks"
       ],
       "verifiedAt": "2026-10-21"
     },

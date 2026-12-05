@@ -1,6 +1,10 @@
 {
-  "lastChecked": "2026-12-04 04:00",
+  "lastChecked": "2026-12-05 09:04",
   "news": [
+    "gemini-4-live",
+    "claude-terraform-provider",
+    "gemini-api-durable-implicit-caching",
+    "claude-inference-hooks-file-checks",
     "chatgpt-dots-plus-worldwide",
     "gemini-api-mid-conversation-system-instructions",
     "openai-health-alerts",

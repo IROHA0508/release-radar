@@ -1,0 +1,176 @@
+{
+  "id": "claude-terraform-provider",
+  "company": "anthropic",
+  "date": "2026-12-03",
+  "kind": "제품·기능 출시",
+  "title": "Terraform provider",
+  "headline": "Claude Platform 리소스를 코드로 관리하는 Terraform provider 베타",
+  "tldr": "Anthropic이 Claude Platform 리소스를 코드로 관리하는 Terraform provider를 베타로 출시했습니다. 워크스페이스, 서비스 계정 같은 조직 리소스와 Claude Managed Agents의 에이전트, 환경, 볼트, 스킬을 다룹니다. 다른 인프라와 같은 검토, plan, apply 흐름으로 변경을 관리할 수 있습니다.",
+  "fit": {
+    "summary": "Claude Platform 설정을 코드로 남기고 변경을 리뷰해 적용하려는 팀에 맞습니다.",
+    "good": [
+      "워크스페이스와 서비스 계정을 코드로 관리하는 조직 설정",
+      "Managed Agents의 에이전트와 환경을 버전 있는 코드로 배포",
+      "기존 Terraform 파이프라인에 Claude 리소스를 함께 넣는 인프라 운영"
+    ],
+    "notFor": [
+      "Managed Agents 리소스가 필요한데 조직에 Claude Managed Agents 접근 권한이 없는 경우",
+      "Terraform 1.11 미만 버전을 써야 하는 환경"
+    ],
+    "start": "main.tf에 anthropics/anthropic provider를 선언하고 ant auth login으로 로그인한 뒤 terraform init을 실행합니다."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "제공 단계",
+      "value": "베타",
+      "note": "Terraform Registry에서 설치"
+    },
+    {
+      "label": "요구 Terraform 버전",
+      "value": "1.11 이상",
+      "note": "ant CLI도 필요"
+    },
+    {
+      "label": "공식 소스 주소",
+      "value": "anthropics/anthropic",
+      "note": "이 주소만 공식 provider"
+    },
+    {
+      "label": "삭제 보호",
+      "value": "기본 켜짐",
+      "note": "terraform destroy 전에 deletion_protection = false 필요"
+    }
+  ],
+  "figures": [
+    {
+      "type": "flow",
+      "title": "처음 적용하는 순서",
+      "caption": "공식 문서의 빠른 시작 흐름입니다.",
+      "steps": [
+        {
+          "label": "provider 선언",
+          "desc": "main.tf에 anthropics/anthropic 소스를 적습니다."
+        },
+        {
+          "label": "로그인",
+          "desc": "ant auth login으로 프로필에 로그인을 저장합니다."
+        },
+        {
+          "label": "terraform init",
+          "desc": "Terraform Registry에서 provider를 설치합니다."
+        },
+        {
+          "label": "terraform plan",
+          "desc": "변경 내용을 확인합니다."
+        },
+        {
+          "label": "terraform apply",
+          "desc": "리소스를 만듭니다.",
+          "highlight": true
+        }
+      ],
+      "loop": "apply 뒤 terraform plan을 다시 실행해 No changes가 나오는지 확인합니다.",
+      "source": {
+        "title": "Release notes 2026-12-03 (Claude Platform)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03"
+      }
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 성능 비교 수치가 없어 그래프를 만들지 않았습니다.",
+  "changes": [
+    "워크스페이스, 서비스 계정, Workload Identity Federation 발급자, 페더레이션 규칙 같은 조직 리소스를 관리합니다.",
+    "Claude Managed Agents의 에이전트, 환경, 볼트, 스킬도 관리합니다.",
+    "Claude Models on Google Cloud(Anthropic managed)와 Claude Platform on AWS에서는 이 리소스 중 상당수를 관리할 수도 있습니다.",
+    "Claude Managed Agents on Amazon Bedrock에서는 에이전트, 메모리 저장소, 메모리를 관리합니다.",
+    "provider 블록에 organization_id를 지정하면 계획마다 자격 증명이 그 조직 것인지 확인하고 아니면 중단합니다.",
+    "에이전트를 바꿀 때마다 서버에 새 버전이 게시되고 version 값이 출력되어 고정에 쓸 수 있습니다."
+  ],
+  "availability": [
+    "베타로 제공되며 Terraform Registry에서 anthropics/anthropic 소스 주소로 설치합니다.",
+    "Terraform 1.11 이상과 ant CLI가 필요합니다.",
+    "Managed Agents 리소스는 Claude Managed Agents에 접근할 수 있는 조직에서 씁니다."
+  ],
+  "usage": [
+    {
+      "title": "환경과 에이전트를 코드로 만들기",
+      "when": "Managed Agents 실행 환경과 에이전트를 재현 가능하게 배포하고 싶을 때",
+      "steps": [
+        "main.tf에 required_providers와 provider 블록을 쓰고 organization_id 변수를 선언합니다.",
+        "anthropic_beta_environment와 anthropic_beta_agent 리소스를 추가합니다.",
+        "ant auth login으로 로그인하고 TF_VAR_organization_id를 설정합니다.",
+        "terraform init, terraform plan, terraform apply를 차례로 실행합니다."
+      ],
+      "note": "공식 문서의 managed-agents/quickstart 예시를 바탕으로 한 구성입니다.",
+      "example": {
+        "type": "code",
+        "text": "terraform {\n  required_providers {\n    anthropic = {\n      source = \"anthropics/anthropic\"\n    }\n  }\n}\n\nvariable \"organization_id\" {\n  type = string\n}\n\nprovider \"anthropic\" {\n  organization_id = var.organization_id\n}"
+      },
+      "source": {
+        "title": "Release notes 2026-12-03 (Claude Platform)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03"
+      }
+    },
+    {
+      "title": "만든 리소스 정리하기",
+      "when": "실습으로 만든 환경과 에이전트를 지울 때",
+      "steps": [
+        "두 리소스 블록에 deletion_protection = false를 추가하고 terraform apply를 실행합니다.",
+        "terraform destroy를 실행합니다."
+      ],
+      "note": "destroy는 환경을 삭제하고 에이전트는 보관 처리합니다.",
+      "source": {
+        "title": "Release notes 2026-12-03 (Claude Platform)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "apply 직후 plan 한 번 더",
+      "body": "적용 뒤 terraform plan을 다시 실행하면 No changes가 나와야 합니다. 직접 바꾸지 않은 변경이 제안되면 버그로 신고하라고 안내합니다."
+    },
+    {
+      "title": "로그인과 환경 변수 충돌 피하기",
+      "body": "셸에 ANTHROPIC_API_KEY나 ANTHROPIC_AUTH_TOKEN이 있으면 로그인보다 우선합니다. unset으로 지운 뒤 ant auth login 프로필을 쓰세요."
+    },
+    {
+      "title": "조직 ID 확인 위치",
+      "body": "Claude Console의 Organization settings 페이지나 ant auth status 출력에서 찾습니다."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "Terraform 구성 검토 요청",
+      "when": "작성한 main.tf를 적용하기 전에 점검받고 싶을 때",
+      "type": "prompt",
+      "text": "아래 main.tf는 Anthropic Terraform provider(anthropics/anthropic)로 Claude Platform 리소스를 만드는 구성이야.\n- provider 소스 주소와 organization_id 설정이 맞는지 확인해줘\n- 삭제 보호와 네트워크 설정에서 위험한 부분이 있으면 알려줘\n\n[main.tf 내용]"
+    },
+    {
+      "title": "로그인과 첫 적용 (셸)",
+      "when": "처음 provider를 설치하고 적용할 때",
+      "type": "code",
+      "text": "ant auth login\nexport TF_VAR_organization_id=\"[조직 ID]\"\nterraform init\nterraform plan\nterraform apply"
+    }
+  ],
+  "cautions": [
+    "베타 기능입니다. 동작이 바뀔 수 있으니 운영 환경에 쓰기 전에 확인하세요.",
+    "anthropics/anthropic만 공식 소스 주소입니다. provider는 Anthropic 자격 증명에 접근하므로 다른 주소에서 설치하면 자격 증명이 노출될 여지가 있습니다.",
+    "삭제 보호가 기본으로 켜져 있어 terraform destroy는 보호를 끄기 전까지 오류로 멈춥니다."
+  ],
+  "sources": [
+    {
+      "title": "Release notes 2026-12-03 (Claude Platform)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03"
+    },
+    {
+      "title": "Terraform provider (Claude Platform 문서)",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform"
+    },
+    {
+      "title": "Terraform Registry anthropics/anthropic",
+      "url": "https://registry.terraform.io/providers/anthropics/anthropic/latest/docs"
+    }
+  ]
+}

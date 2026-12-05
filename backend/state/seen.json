@@ -155,6 +155,14 @@
       "status": "added",
       "title": "Mid-conversation system instructions (Public Preview): The Interactions API now supports system_input steps (v1beta)."
     },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04-03cbdfea": {
+      "checkedAt": "2026-12-05",
+      "company": "google",
+      "date": "2026-12-04",
+      "id": "gemini-api-durable-implicit-caching",
+      "status": "added",
+      "title": "Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD)for up to 12 hours to increase cache hit rates, at n"
+    },
     "https://anthropic.com/claude-corps": {
       "checkedAt": "2026-10-03",
       "company": "anthropic",
@@ -637,6 +645,14 @@
       "status": "skipped",
       "title": "See what 6 builders are making with Gemini 4 Hydrogen"
     },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": {
+      "checkedAt": "2026-12-05",
+      "company": "google",
+      "date": "2026-12-02",
+      "id": "gemini-4-live",
+      "status": "added",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate"
+    },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders": {
       "checkedAt": "2026-11-25",
       "company": "google",
@@ -748,6 +764,14 @@
       "reason": "실전 조언이 없는 기능 소개",
       "status": "skipped",
       "title": "Guided Vision in Gemini Live: built for accessibility"
+    },
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026": {
+      "checkedAt": "2026-12-05",
+      "company": "google",
+      "date": "2026-12-03",
+      "reason": "미국 Gemini 앱 이용 데이터를 바탕으로 한 연말 검색 트렌드 소개 글입니다. 새 모델이나 기능 출시가 아니고, 프롬프트 작성법이나 설정 같은 실전 조언도 없습니다. 예시 프롬프트는 선물, 여행, 요리 주제를 나열한 수준이라 활용 팁 기준에 못 미칩니다. 기존 소식 gemini-app-resume-update의 후속도 아니어서 건너뜁니다.",
+      "status": "skipped",
+      "title": "3 Gemini holiday trends — and prompts to try"
     },
     "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub": {
       "checkedAt": "2026-10-29",
@@ -1431,6 +1455,14 @@
       "status": "skipped",
       "title": "We’re expanding the Claude Startups program to help founders build"
     },
+    "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent": {
+      "checkedAt": "2026-12-05",
+      "company": "google",
+      "date": "2026-12-04",
+      "reason": "Neo4j 같은 제3자 도구와 Gemini의 통합 개발 가이드로, AI 모델을 쓰는 방식과 무관한 개발 프레임워크 글에 해당합니다.",
+      "status": "skipped",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent"
+    },
     "https://cloud.google.com/blog/products/ai-machine-learning/claude-opus-55-and-claude-sonnet-55-available-in-antigravity": {
       "checkedAt": "2026-10-21",
       "company": "google",
@@ -1534,6 +1566,14 @@
       "reason": "Gemini 에이전트를 사용한 고객 사례이자 개발 프레임워크 설명으로, AI 모델 사용 방식과 무관한 인프라 글",
       "status": "skipped",
       "title": "Sashiko: Lessons from building an agentic code review system for Linux"
+    },
+    "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre": {
+      "checkedAt": "2026-12-05",
+      "company": "google",
+      "date": "2026-12-04",
+      "reason": "GKE(쿠버네티스)와 Managed Lustre 스토리지 인프라에 관한 글로, AI 모델 사용과 무관한 인프라·하드웨어 글에 해당합니다.",
+      "status": "skipped",
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference"
     },
     "https://cloud.google.com/blog/products/containers-kubernetes/gke-dynamic-slicing-on-tpus": {
       "checkedAt": "2026-11-10",
@@ -2842,6 +2882,14 @@
       "status": "skipped",
       "title": "Shield helps technicians hand off legacy portal work with OpenAI"
     },
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+      "checkedAt": "2026-12-05",
+      "company": "openai",
+      "date": "2026-12-04",
+      "reason": "Sierra 사의 Codex 활용 사례는 판단 기준의 제외 대상 '고객 사례'에 해당합니다.",
+      "status": "skipped",
+      "title": "Sierra completes 3 months of work in 2 days with Codex"
+    },
     "https://openai.com/business/customer-stories/sumitomo-life": {
       "checkedAt": "2026-11-19",
       "company": "openai",
@@ -3177,6 +3225,14 @@
       "reason": "모델 출시와 무관한 보안 보고서",
       "status": "skipped",
       "title": "Disrupting a coordinated model-distillation campaign"
+    },
+    "https://openai.com/index/expanding-ai-access-california-government": {
+      "checkedAt": "2026-12-05",
+      "company": "openai",
+      "date": "2026-12-04",
+      "reason": "정부·공공기관 대상 요금제 출시('California's public servants')는 판단 기준의 제외 대상 '요금제·영업·광고 사업 공지'에 해당합니다.",
+      "status": "skipped",
+      "title": "Expanding AI access for California’s public servants"
     },
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
       "checkedAt": "2026-11-17",
@@ -4097,6 +4153,22 @@
       "reason": "Amazon Bedrock의 Claude Managed Agents 베타 소식은 사이트에 이미 claude-managed-agents-amazon-bedrock으로 올라와 있습니다. 이번 원문에는 덧붙일 새 내용이 없어 중복으로 건너뜁니다.",
       "status": "skipped",
       "title": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03-b305d217": {
+      "checkedAt": "2026-12-05",
+      "company": "anthropic",
+      "date": "2026-12-03",
+      "id": "claude-terraform-provider",
+      "status": "added",
+      "title": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04-da87e9ff": {
+      "checkedAt": "2026-12-05",
+      "company": "anthropic",
+      "date": "2026-12-04",
+      "id": "claude-inference-hooks-file-checks",
+      "status": "added",
+      "title": "File checks for Inference hooks are in beta for Claude Enterprise organizations."
     }
   }
 }

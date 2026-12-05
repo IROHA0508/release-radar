@@ -1,0 +1,155 @@
+{
+  "id": "claude-inference-hooks-file-checks",
+  "company": "anthropic",
+  "date": "2026-12-04",
+  "kind": "제품·기능 출시",
+  "title": "Inference hooks file checks",
+  "headline": "claude.ai 업로드 파일을 저장 전에 자사 보안 서버가 허용·거부하는 베타 기능",
+  "tldr": "Claude Enterprise 조직은 구성원이 claude.ai에 올린 파일의 정보를 저장 전에 자사 AI 보안 서버로 보내 검사할 수 있습니다. 서버가 allow나 deny 판정을 돌려주며 deny면 파일은 저장되지 않고 Claude에도 전달되지 않습니다. 현재 베타입니다.",
+  "fit": {
+    "summary": "구성원의 파일 업로드를 조직의 보안 정책으로 먼저 걸러야 하는 Claude Enterprise 관리자에게 맞는 기능입니다.",
+    "good": [
+      "민감도 라벨이 붙은 파일의 업로드를 막거나 허용하는 정책 운영",
+      "파일 전체를 보지 않고 Microsoft Purview 민감도 라벨(MIP 라벨)만 확인하는 검사",
+      "기존 프롬프트 검사와 같은 엔드포인트·서명 비밀키로 파일 검사를 함께 운영"
+    ],
+    "notFor": [
+      "HIPAA-ready Enterprise 요금제 같은 일부 조직은 쓸 수 없습니다",
+      "Claude Code, Cowork, 클라우드 세션, Files API, Claude in Chrome 등은 검사 대상이 아닙니다",
+      "커넥터로 가져오는 파일과 앱이 텍스트로 보내는 내용은 파일 검사로 막을 수 없습니다",
+      "검사를 우회하려는 구성원은 우회할 수 있습니다"
+    ],
+    "start": "기존 Inference hooks 설정에서 Check files와 Enforce verdicts를 켜고 File verdict timeout (ms)을 정한 뒤 먼저 shadow mode로 시험합니다."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "상태",
+      "value": "베타",
+      "note": "Claude Enterprise 조직 대상"
+    },
+    {
+      "label": "판정 값",
+      "value": "allow / deny",
+      "note": "deny면 저장도 Claude 전달도 하지 않음"
+    },
+    {
+      "label": "검사 시점",
+      "value": "파일 첨부 시",
+      "note": "메시지를 보낼 때가 아니라 파일을 붙일 때 정보가 서버로 전송됨"
+    }
+  ],
+  "figures": [
+    {
+      "type": "flow",
+      "title": "파일 검사가 동작하는 순서",
+      "caption": "Check files와 Enforce verdicts가 켜져 있고 shadow mode 밖, 적용 비율 안에서 대상 업로드가 거치는 단계입니다.",
+      "steps": [
+        {
+          "label": "파일 첨부",
+          "desc": "구성원이 claude.ai에서 파일을 붙입니다."
+        },
+        {
+          "label": "크기 확인",
+          "desc": "조직의 크기 제한을 넘으면 Anthropic이 거부하고 프레임을 보내지 않습니다."
+        },
+        {
+          "label": "민감도 라벨 읽기",
+          "desc": "Anthropic이 파일의 민감도 라벨을 읽습니다."
+        },
+        {
+          "label": "file frame 전송",
+          "desc": "메타데이터와 라벨이 AI 보안 서버로 갑니다. 업로드는 판정을 기다립니다.",
+          "highlight": true
+        },
+        {
+          "label": "판정 반영",
+          "desc": "allow면 정상 진행하고 deny면 해당 업로드를 거부합니다."
+        }
+      ],
+      "loop": "서버가 답하지 않을 때의 동작은 Failure handling 설정이 정합니다.",
+      "source": {
+        "title": "File checks for Inference hooks (Claude API release notes, 2026-12-04)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04"
+      }
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 성능 비교 수치가 없어 그래프를 만들지 않았습니다.",
+  "changes": [
+    "파일 검사는 구성원이 claude.ai에 올린 파일의 정보를 저장 전이자 Claude에 전달되기 전에 AI 보안 서버로 보냅니다.",
+    "요청(file frame)에는 파일 메타데이터와 민감도 라벨이 들어갑니다. 구성원 ID와 사용한 앱, 앱이 보낸 대화 ID도 함께 가고 이메일 주소는 있을 때만 포함됩니다.",
+    "Send file content를 켰을 때만 프레임에 파일 전체가 담깁니다.",
+    "서버가 allow를 돌려주면 파일은 평소대로 진행하고 deny를 돌려주면 그 업로드를 거부합니다.",
+    "프롬프트 검사와 같은 엔드포인트, 서명 비밀키, Failure handling 설정을 씁니다. shadow mode, 적용 비율, 역할별 제한도 똑같이 적용됩니다.",
+    "보안팀은 파일 내용을 열지 않고 MIP 라벨만 확인할 수도 있습니다."
+  ],
+  "availability": [
+    "Claude Enterprise 조직 대상 베타입니다.",
+    "HIPAA-ready Enterprise 요금제 등 일부 조직은 쓸 수 없습니다.",
+    "검사 대상은 claude.ai 채팅과 프로젝트에 첨부한 파일, 커넥터에서 파일로 저장되는 이미지 등입니다. Claude Desktop과 모바일 앱도 포함합니다.",
+    "Zero data retention과 고객 관리 키는 파일 검사 동작을 바꾸지 않습니다."
+  ],
+  "usage": [
+    {
+      "title": "업로드 파일을 보안 서버로 검사하기",
+      "when": "구성원이 올리는 파일을 조직 정책으로 먼저 걸러야 할 때",
+      "steps": [
+        "Inference hooks 설정에서 Check files와 Enforce verdicts를 켭니다.",
+        "File verdict timeout (ms)을 정합니다.",
+        "서버가 file frame을 받아 allow 또는 deny 판정을 돌려주게 만듭니다.",
+        "적용 전에 shadow mode와 적용 비율로 범위를 좁혀 시험합니다."
+      ],
+      "note": "서버가 제때 답하지 않을 때의 동작은 Failure handling 설정을 따릅니다.",
+      "source": {
+        "title": "File checks for Inference hooks (Claude API release notes, 2026-12-04)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04"
+      }
+    },
+    {
+      "title": "파일 내용 없이 민감도 라벨만 검사하기",
+      "when": "Microsoft Purview 라벨로 업로드 허용 여부를 정하고 파일 내용은 보내고 싶지 않을 때",
+      "steps": [
+        "Send file content를 켜지 않은 상태로 둡니다.",
+        "서버가 프레임의 MIP 라벨을 읽어 판정하게 합니다.",
+        "deny 시 보여 줄 deny_reason과 custom blocked prompt message를 정합니다."
+      ],
+      "note": "자세한 방법은 원문의 MIP 라벨 검사 문서에 있습니다.",
+      "source": {
+        "title": "File checks for Inference hooks (Claude API release notes, 2026-12-04)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "구성원에게 미리 알리기",
+      "body": "파일 정보는 메시지를 보낼 때가 아니라 파일을 붙일 때 서버로 갑니다. 이 점을 구성원에게 안내하세요."
+    },
+    {
+      "title": "프롬프트 검사는 계속 켜 두기",
+      "body": "앱이 텍스트로 보내는 파일 내용은 파일 검사를 받지 않습니다. 프롬프트 검사(Check prompts and tool calls)를 함께 켜 두세요."
+    },
+    {
+      "title": "거부된 파일 안내",
+      "body": "거부되면 구성원은 입력한 내용을 보내기 전에 파일을 제거해야 할 수 있습니다. 거부 안내 문구를 미리 정해 두면 혼란이 줄어듭니다."
+    }
+  ],
+  "prompts": [],
+  "cautions": [
+    "파일 검사는 완전한 경계가 아닙니다. Claude Code, Cowork, 클라우드 세션, 새 버전의 프로젝트, Files API, Claude Tag, Claude in Chrome은 검사하지 않습니다.",
+    "커넥터로 가져오는 파일, Google Drive 같은 연결 소스의 동기화 텍스트, Slack·Teams·Discord·이메일 파일, 회의 내용은 검사 대상이 아닙니다.",
+    "shadow mode이거나 적용 비율 밖이면 크기 제한을 넘은 파일도 거부되지 않고 서버에는 프레임이 가지 않습니다.",
+    "일부 화면과 이전 버전 앱은 거부 사유 대신 일반 오류나 빈 화면을 보여 줄 수 있습니다."
+  ],
+  "sources": [
+    {
+      "title": "File checks for Inference hooks (Claude API release notes, 2026-12-04)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04"
+    },
+    {
+      "title": "File checks (beta) (Claude Docs)",
+      "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks"
+    }
+  ]
+}

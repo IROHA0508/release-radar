@@ -1,0 +1,94 @@
+{
+  "id": "gemini-api-durable-implicit-caching",
+  "company": "google",
+  "date": "2026-12-04",
+  "kind": "제품·기능 출시",
+  "title": "Durable implicit caching (SSD)",
+  "headline": "Gemini 4 모델이 밀려난 암묵적 캐시를 암호화된 SSD에 최대 12시간 보관합니다",
+  "tldr": "Gemini API의 Gemini 4 모델은 메모리에서 밀려난 암묵적 캐시 prefix를 암호화된 내구성 저장소(SSD)에 최대 12시간 저장합니다. 캐시 적중률을 높이기 위한 변경이며 저장 비용은 추가로 붙지 않습니다. 승인된 ZDR 예외가 있는 프로젝트는 계속 메모리 캐싱을 씁니다.",
+  "fit": {
+    "summary": "같은 긴 prefix를 시간 간격을 두고 반복해서 보내는 Gemini 4 API 호출에서 캐시 적중률을 높이고 싶을 때 맞습니다.",
+    "good": [
+      "같은 긴 시스템 지시문이나 문서를 앞부분에 두고 반복 호출하는 서비스",
+      "호출 사이 간격이 길어 메모리 캐시가 밀려나기 쉬운 작업"
+    ],
+    "notFor": [
+      "승인된 zero data retention(ZDR) 예외가 있는 프로젝트(계속 메모리 캐싱을 씁니다)",
+      "Gemini 4 외의 모델(원문은 Gemini 4 모델만 밝힙니다)"
+    ],
+    "start": "별도 설정이 원문에 없으므로 기존 암묵적 캐싱 사용법을 그대로 두고 ZDR 예외 여부만 확인하세요."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "저장 기간",
+      "value": "최대 12시간",
+      "note": "밀려난 암묵적 캐시 prefix를 암호화된 내구성 저장소(SSD)에 보관"
+    },
+    {
+      "label": "추가 저장 비용",
+      "value": "없음",
+      "note": "원문은 추가 저장료가 없다고 밝힘"
+    },
+    {
+      "label": "대상 모델",
+      "value": "Gemini 4",
+      "note": "Gemini 4 모델에 적용"
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 비교 수치가 없어 그래프를 만들지 않았습니다.",
+  "changes": [
+    "Gemini 4 모델은 밀려난 암묵적 캐시 prefix를 암호화된 내구성 저장소(SSD)에 저장합니다.",
+    "저장 기간은 최대 12시간이며 캐시 적중률을 높이는 것이 목적입니다.",
+    "저장소 사용에 따른 추가 요금은 없습니다.",
+    "승인된 ZDR 예외가 있는 프로젝트는 이 방식을 쓰지 않고 메모리 캐싱을 유지합니다."
+  ],
+  "availability": [
+    "Gemini API의 Gemini 4 모델",
+    "승인된 zero data retention(ZDR) 예외가 있는 프로젝트는 메모리 캐싱 유지"
+  ],
+  "tips": [
+    {
+      "title": "ZDR 예외 여부 먼저 확인",
+      "body": "프로젝트에 승인된 ZDR 예외가 있으면 SSD 저장이 적용되지 않고 메모리 캐싱을 씁니다. 데이터 보존 정책과 맞는지 ZDR 문서에서 확인하세요."
+    },
+    {
+      "title": "공통 prefix를 앞에 두기",
+      "body": "원문은 prefix 단위 캐시를 설명합니다. 반복되는 내용을 요청 앞부분에 두는 구성이 캐시에 유리한지 Implicit caching 문서에서 확인하세요."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "캐싱 구성 점검 요청",
+      "when": "Gemini 4 API 호출 구조를 캐시 친화적으로 고칠 때",
+      "type": "prompt",
+      "text": "아래는 Gemini 4 모델로 보내는 API 요청 구조야. 요청마다 반복되는 부분과 바뀌는 부분을 나누고, 암묵적 캐시 적중률을 높이려면 반복되는 부분을 어떻게 배치해야 하는지 알려줘.\n\n[요청 구조 붙여넣기]"
+    },
+    {
+      "title": "ZDR 적용 여부 확인 체크리스트",
+      "when": "프로젝트의 데이터 보존 설정을 점검할 때",
+      "type": "prompt",
+      "text": "우리 프로젝트는 [ZDR 예외 승인 여부]야. Gemini API 문서 기준으로 암묵적 캐시 데이터가 어디에 저장되는지, 확인해야 할 항목을 체크리스트로 정리해줘."
+    }
+  ],
+  "cautions": [
+    "ZDR 예외가 승인된 프로젝트는 SSD 저장 대상이 아닙니다.",
+    "저장은 최대 12시간이며 캐시 적중이 보장된다는 설명은 원문에 없습니다.",
+    "적용 모델은 Gemini 4로 한정됩니다. 세부 동작은 Implicit caching과 Zero data retention 문서를 확인해야 합니다."
+  ],
+  "sources": [
+    {
+      "title": "Gemini API changelog 2026-12-04 (Google)",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04"
+    },
+    {
+      "title": "Implicit caching (Google AI Studio 문서)",
+      "url": "https://aistudio.google.com/docs/caching#implicit-caching"
+    },
+    {
+      "title": "Zero data retention (Google AI Studio 문서)",
+      "url": "https://aistudio.google.com/docs/zdr#customer-data-retention-and-achieving-zero-data-retention"
+    }
+  ]
+}
