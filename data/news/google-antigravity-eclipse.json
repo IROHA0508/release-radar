@@ -1,0 +1,161 @@
+{
+  "id": "google-antigravity-eclipse",
+  "company": "google",
+  "date": "2026-12-03",
+  "kind": "제품·기능 출시",
+  "title": "Google Antigravity for Eclipse",
+  "headline": "Eclipse Marketplace에서 설치하는 Antigravity 확장",
+  "tldr": "Google Antigravity 확장이 Eclipse Marketplace에 올라왔습니다. Eclipse 안에서 Gemini 기반 자율 에이전트, 구현 계획, 백그라운드 서브에이전트 샌드박스를 쓸 수 있습니다. 패널은 에디터 옆에 붙고 IDE 테마와 자동으로 맞춰집니다.",
+  "fit": {
+    "summary": "Eclipse에서 Java, OSGi 플러그인, C/C++ 코드를 작업하는 개발자가 IDE를 바꾸지 않고 Antigravity 에이전트를 쓰려는 경우에 맞습니다.",
+    "good": [
+      "Eclipse 기반 엔터프라이즈 Java 코드베이스에서 에이전트에게 구현을 맡길 때",
+      "에이전트가 제안한 변경을 Compare 편집기에서 나란히 검토할 때",
+      "터미널의 빌드 실패와 종료 코드를 채팅으로 가져와 바로 고칠 때"
+    ],
+    "notFor": [
+      "원문은 Eclipse 외 IDE 지원을 이 글에서 새로 다루지 않습니다. 다른 IDE는 기존 Antigravity IDE Extensions를 확인하세요."
+    ],
+    "start": "Eclipse Marketplace에서 Google Antigravity를 설치하고 재시작한 뒤 Google 계정으로 로그인하세요."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "새로 지원하는 IDE",
+      "value": "Eclipse",
+      "note": "8월에 낸 VS Code, JetBrains, Visual Studio, Xcode, Zed 확장에 추가"
+    },
+    {
+      "label": "패널 열기 단축키",
+      "value": "Cmd+Option+E",
+      "note": "Windows와 Linux는 Ctrl+Alt+K"
+    },
+    {
+      "label": "터미널 연동",
+      "value": "@terminal",
+      "note": "최근 명령 버퍼, 종료 코드, 빌드 실패를 채팅으로 가져옴"
+    }
+  ],
+  "figures": [
+    {
+      "type": "flow",
+      "title": "Eclipse에서 Antigravity 시작하기",
+      "caption": "원문의 시작 절차를 옮긴 순서입니다.",
+      "steps": [
+        {
+          "label": "설치",
+          "desc": "Help > Eclipse Marketplace에서 Google Antigravity를 검색해 Install",
+          "highlight": true
+        },
+        {
+          "label": "재시작",
+          "desc": "설치 후 Eclipse를 다시 시작"
+        },
+        {
+          "label": "패널 확인",
+          "desc": "오른쪽에 Antigravity 패널이 자동으로 열림"
+        },
+        {
+          "label": "로그인",
+          "desc": "개인 Google 계정 또는 회사 Google Cloud 프로젝트 계정"
+        }
+      ],
+      "source": {
+        "title": "Bringing Google Antigravity to Your Eclipse IDE! (Google Developers Blog)",
+        "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+      }
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 성능 비교 수치가 없어 그래프를 만들지 않았습니다.",
+  "changes": [
+    "Antigravity 확장이 Eclipse Marketplace에 공개돼 Eclipse 안에서 Gemini 기반 자율 에이전트를 쓸 수 있게 됐습니다.",
+    "자율 에이전트 오케스트레이션, 대화형 구현 계획, 백그라운드 서브에이전트 샌드박스를 Eclipse 환경 안에서 제공합니다.",
+    "패널이 에디터 옆에 도킹되고 IDE 테마와 자동으로 동기화됩니다. 처음부터 워크스페이스·폴더 신뢰 설정을 따릅니다.",
+    "에이전트 제안을 Eclipse 기본 Compare 편집기에서 나란히 보여 줍니다. 한 단계 실행 취소와 인라인 수락·거절을 지원합니다.",
+    "저장하지 않은 버퍼와 동시 편집은 덮어쓰지 않으며 대기 중인 리뷰는 IDE를 재시작해도 남습니다.",
+    "채팅에 @terminal을 입력하면 최근 명령 버퍼, 종료 코드, 빌드 실패를 가져와 바로 고치게 해 줍니다."
+  ],
+  "availability": [
+    "Eclipse Marketplace에서 설치",
+    "로그인은 개인 Google 계정 또는 회사 Google Cloud 프로젝트에 연결한 비즈니스 계정",
+    "요금제와 지역 제한은 원문에 없음(확인 필요)"
+  ],
+  "usage": [
+    {
+      "title": "Eclipse에 Antigravity 설치하고 로그인하기",
+      "when": "Eclipse에서 처음 Antigravity를 쓸 때",
+      "steps": [
+        "Eclipse에서 Help > Eclipse Marketplace를 엽니다.",
+        "\"Google Antigravity\"를 검색해 Install을 누르고 Eclipse를 재시작합니다.",
+        "오른쪽에 열린 Antigravity 패널에서 Google 계정으로 로그인합니다.",
+        "패널을 닫았다면 Antigravity > Toggle Chat 또는 단축키로 다시 엽니다."
+      ],
+      "note": "단축키는 macOS가 Cmd+Option+E, Windows와 Linux가 Ctrl+Alt+K입니다.",
+      "source": {
+        "title": "Bringing Google Antigravity to Your Eclipse IDE! (Google Developers Blog)",
+        "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+      }
+    },
+    {
+      "title": "빌드 실패를 에이전트와 고치기",
+      "when": "터미널에서 빌드나 테스트가 실패했을 때",
+      "steps": [
+        "Antigravity 채팅에 @terminal을 입력해 최근 명령 출력과 종료 코드를 가져옵니다.",
+        "실패 원인을 찾아 수정해 달라고 요청합니다.",
+        "제안된 변경을 Compare 편집기에서 확인하고 수락하거나 거절합니다."
+      ],
+      "note": "마음에 들지 않는 변경은 한 단계 실행 취소로 되돌릴 수 있습니다.",
+      "example": {
+        "type": "prompt",
+        "text": "@terminal 방금 실패한 빌드의 원인을 찾아 최소한으로 고쳐줘. 관련 없는 파일은 건드리지 마."
+      },
+      "source": {
+        "title": "Bringing Google Antigravity to Your Eclipse IDE! (Google Developers Blog)",
+        "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "@terminal로 실패 맥락 넘기기",
+      "body": "오류 로그를 복사해 붙이지 않고 @terminal로 명령 버퍼와 종료 코드, 빌드 실패를 한 번에 가져오세요."
+    },
+    {
+      "title": "Compare 편집기로 검토",
+      "body": "에이전트 제안을 Eclipse 기본 Compare 편집기에서 나란히 보며 인라인으로 수락하거나 거절하세요."
+    },
+    {
+      "title": "피드백은 확장 화면에서",
+      "body": "문제가 생기면 확장 화면에서 원클릭으로 피드백이나 크래시 리포트를 보내면 됩니다."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "@terminal로 빌드 실패 고치기",
+      "when": "빌드나 테스트가 실패한 직후",
+      "type": "prompt",
+      "text": "@terminal 방금 실패한 [빌드 또는 테스트 명령]의 원인을 찾아줘.\n\n- 원인을 설명한 뒤 최소한으로 수정해\n- 관련 없는 리팩터링은 하지 마\n- 수정 후 같은 명령을 다시 실행해 결과를 알려줘"
+    },
+    {
+      "title": "구현 계획 먼저 받기",
+      "when": "변경 범위가 큰 작업을 맡기기 전",
+      "type": "prompt",
+      "text": "[작업 내용]을 구현하려고 해. 코드를 바꾸기 전에 구현 계획을 먼저 보여줘. 바꿀 파일과 순서, 확인할 테스트를 포함해줘."
+    }
+  ],
+  "cautions": [
+    "원문은 요금제, 지역, 지원하는 Eclipse 버전을 밝히지 않습니다. 설치 전 공식 문서를 확인하세요.",
+    "확장은 워크스페이스·폴더 신뢰 설정의 제한을 받습니다. 신뢰하지 않은 폴더에서는 동작이 제한될 수 있습니다."
+  ],
+  "sources": [
+    {
+      "title": "Bringing Google Antigravity to Your Eclipse IDE! (Google Developers Blog)",
+      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+    },
+    {
+      "title": "Antigravity Eclipse Documentation",
+      "url": "https://antigravity.google/docs/ide/extensions/eclipse/"
+    }
+  ]
+}

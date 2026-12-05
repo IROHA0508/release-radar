@@ -2027,6 +2027,14 @@
       "status": "skipped",
       "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips"
     },
+    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide": {
+      "checkedAt": "2026-12-06",
+      "company": "google",
+      "date": "2026-12-03",
+      "id": "google-antigravity-eclipse",
+      "status": "added",
+      "title": "Bringing Google Antigravity to Your Eclipse IDE!"
+    },
     "https://developers.googleblog.com/bringing-visual-graph-debugging-to-custom-edge-compilers-with-model-explorer": {
       "checkedAt": "2026-10-21",
       "company": "google",
@@ -2080,6 +2088,14 @@
       "id": "gemini-argon-z3-go-bug-hunting",
       "status": "added",
       "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver"
+    },
+    "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection": {
+      "checkedAt": "2026-12-06",
+      "company": "google",
+      "date": "2026-12-03",
+      "id": "google-agent-anomaly-detection-guide",
+      "status": "updated",
+      "title": "Catch token misuse with Agent Anomaly Detection"
     },
     "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies": {
       "checkedAt": "2026-11-21",

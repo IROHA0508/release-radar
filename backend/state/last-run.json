@@ -1,100 +1,11 @@
 {
-  "startedAt": "2026-12-05T08:58:22+09:00",
+  "startedAt": "2026-12-06T08:19:08+09:00",
   "mode": "update",
-  "sourceErrors": {},
-  "entries": 2732,
+  "sourceErrors": {
+    "Gemini API release notes": "RuntimeError: 원문을 읽지 못함: https://ai.google.dev/gemini-api/docs/changelog (본문이 너무 짧음(0자); reader 401 Client Error: Unauthorized for url: https://r.jina.ai/https://ai.google.dev/gemini-api/docs/changelog)"
+  },
+  "entries": 2593,
   "candidates": [
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "company": "openai",
-      "date": "2026-12-04",
-      "relatedId": null
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "company": "openai",
-      "date": "2026-12-04",
-      "relatedId": null
-    },
-    {
-      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
-      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
-      "company": "google",
-      "date": "2026-12-04",
-      "relatedId": null
-    },
-    {
-      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-      "company": "google",
-      "date": "2026-12-04",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "File checks for Inference hooks are in beta for Claude Enterprise organizations.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04",
-      "company": "anthropic",
-      "date": "2026-12-04",
-      "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
-    },
-    {
-      "title": "Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD)for up to 12 hours to increase cache hit rates, at n",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04",
-      "company": "google",
-      "date": "2026-12-04",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "company": "google",
-      "date": "2026-12-03",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03",
-      "company": "anthropic",
-      "date": "2026-12-03",
-      "relatedId": "claude-linked-billing"
-    },
-    {
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "company": "google",
-      "date": "2026-12-02",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Gemini 4 Live (gemini-4-live): ReleasedGemini 4 Live (gemini-4-live) on theGemini Live API.",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02",
-      "company": "google",
-      "date": "2026-12-02",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Gemini 4 Live Translate (gemini-4-live-translate): ReleasedGemini 4 Live Translate(gemini-4-live-translate) on the Gemini Live API for real-time speech-to-speech translation across more than 70 langua",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-02",
-      "company": "google",
-      "date": "2026-12-02",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Gemini 4 Argon deprecation:gemini-4-argon isdeprecated.",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01",
-      "company": "google",
-      "date": "2026-12-01",
-      "relatedId": "gemini-4-argon"
-    },
-    {
-      "title": "Gemini 4 Carbon and Gemini 4 Argon standard pricing: The introductory pricing period for Gemini 4 Carbon(gemini-4-carbon) and Gemini 4 Argon(gemini-4-argon) ended on November 30, 2026.",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01",
-      "company": "google",
-      "date": "2026-12-01",
-      "relatedId": "gemini-4-carbon"
-    },
     {
       "title": "Catch token misuse with Agent Anomaly Detection",
       "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
@@ -112,76 +23,34 @@
   ],
   "added": [
     {
-      "id": "claude-inference-hooks-file-checks",
-      "title": "Inference hooks file checks",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-04",
+      "id": "google-antigravity-eclipse",
+      "title": "Google Antigravity for Eclipse",
+      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
       "charts": 0
-    },
-    {
-      "id": "gemini-api-durable-implicit-caching",
-      "title": "Durable implicit caching (SSD)",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-04",
-      "charts": 0
-    },
-    {
-      "id": "claude-terraform-provider",
-      "title": "Terraform provider",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03",
-      "charts": 0
-    },
-    {
-      "id": "gemini-4-live",
-      "title": "Gemini 4 Live · Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "charts": 1
     }
   ],
-  "updated": [],
-  "skipped": [
+  "updated": [
     {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "reason": "정부·공공기관 대상 요금제 출시('California's public servants')는 판단 기준의 제외 대상 '요금제·영업·광고 사업 공지'에 해당합니다."
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "reason": "Sierra 사의 Codex 활용 사례는 판단 기준의 제외 대상 '고객 사례'에 해당합니다."
-    },
-    {
-      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
-      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
-      "reason": "GKE(쿠버네티스)와 Managed Lustre 스토리지 인프라에 관한 글로, AI 모델 사용과 무관한 인프라·하드웨어 글에 해당합니다."
-    },
-    {
-      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-      "reason": "Neo4j 같은 제3자 도구와 Gemini의 통합 개발 가이드로, AI 모델을 쓰는 방식과 무관한 개발 프레임워크 글에 해당합니다."
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "reason": "미국 Gemini 앱 이용 데이터를 바탕으로 한 연말 검색 트렌드 소개 글입니다. 새 모델이나 기능 출시가 아니고, 프롬프트 작성법이나 설정 같은 실전 조언도 없습니다. 예시 프롬프트는 선물, 여행, 요리 주제를 나열한 수준이라 활용 팁 기준에 못 미칩니다. 기존 소식 gemini-app-resume-update의 후속도 아니어서 건너뜁니다."
+      "id": "google-agent-anomaly-detection-guide",
+      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
     }
   ],
+  "skipped": [],
   "failed": [],
-  "guardNotes": {
-    "gemini-4-live": [
-      "도식 'Gemini 4 Live와 Gemini 3.8 Live 비교'의 숫자 ['1'] 원문에서 확인 안 됨 → 도식 제외"
-    ]
-  },
+  "guardNotes": {},
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "claude-terraform-provider": [
-      "문체 수정: changes.2",
-      "문체 수정: cautions.1"
+    "google-antigravity-eclipse": [
+      "문체 수정: changes.0",
+      "문체 수정: changes.3",
+      "문체 수정: changes.5",
+      "문체 수정: tips.2.body"
     ]
   },
   "techLinks": [
-    "claude-inference-hooks-file-checks → handoffs-guardrails",
-    "gemini-api-durable-implicit-caching → prompt-caching"
+    "google-antigravity-eclipse → agent-loop, orchestrator-workers, multi-agent, sandboxing"
   ],
   "retired": []
 }
