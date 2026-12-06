@@ -2559,6 +2559,14 @@
       "status": "added",
       "title": "Released Health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service tier spillover."
     },
+    "https://developers.openai.com/api/docs/changelog#2026-12-04-6340ce60": {
+      "checkedAt": "2026-12-07",
+      "company": "openai",
+      "date": "2026-12-04",
+      "reason": "AI 모델을 쓰는 방식과 무관한 인프라 기능. 조직 프로필과 API 키 설정은 계정 관리 기능이므로 사이트의 주요 독자가 새로 써 볼 대상이 아님. 판단 기준의 제외 항목 '인프라·개발 프레임워크 글'에 해당",
+      "status": "skipped",
+      "title": "Feature · API: v1/organization · API: v1/organization/service_tier_settings · API: v1/organization/api_key_settings"
+    },
     "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps": {
       "checkedAt": "2026-10-03",
       "company": "openai",
