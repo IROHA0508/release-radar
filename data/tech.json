@@ -467,7 +467,8 @@
         "google-semantic-governance-policies",
         "claude-securing-coding-agents-guide",
         "openai-healthcare-model-configurations",
-        "claude-managed-agents-amazon-bedrock"
+        "claude-managed-agents-amazon-bedrock",
+        "claude-fde-idea-to-agent-playbook"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -703,7 +704,8 @@
         "openai-retained-reasoning-compaction",
         "google-agents-cli-extension-system",
         "google-agents-cli-eval-hill-climbing",
-        "gemini-argon-z3-go-bug-hunting"
+        "gemini-argon-z3-go-bug-hunting",
+        "claude-fde-idea-to-agent-playbook"
       ],
       "verifiedAt": "2026-10-21"
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-08",
   "checkedAt": "2026-11-10 08:41",
   "common": [
     {
@@ -3945,6 +3945,20 @@
             "url": "https://code.claude.com/docs/en/best-practices"
           },
           "addedAt": "2026-11-10"
+        },
+        {
+          "id": "anthropic-cluster-failures",
+          "category": "에이전트와 코딩",
+          "title": "프롬프트는 실패를 유형별로 묶어 흔한 것부터 고치기",
+          "body": "에이전트 프롬프트를 다듬을 때는 사례 하나가 틀릴 때마다 규칙을 덧붙이지 말고 전체 사례를 돌려 실패를 유형별로 묶으세요. 원문은 가장 최근 사례가 아니라 가장 흔한 유형부터 고치라고 권합니다. 시스템 프롬프트, 도구, 스킬 중 그 유형을 해결할 곳을 고친 뒤 전체 세트를 다시 돌려 나아졌는지와 다른 곳이 나빠지지 않았는지 확인하세요. 프롬프트를 반복해서 고치면 과제가 아니라 평가 세트에 맞춰질 수 있으니 고치는 데 쓰지 않는 사례를 따로 두고 배포 전에 확인합니다.",
+          "before": "이번에 틀린 사례를 보니 이런 경우가 있네요. 이 경우를 처리하라는 규칙을 시스템 프롬프트에 한 줄 더 넣어 줘.",
+          "after": "[평가 사례 전체]의 실행 기록과 전문가 피드백을 읽고 실패를 유형별로 묶어 줘. 가장 흔한 유형부터 시스템 프롬프트, 도구, 스킬 중 어디를 고치면 좋을지 제안해 줘.",
+          "source": {
+            "title": "아이디어를 프로덕션 에이전트로 만드는 13단계",
+            "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+          },
+          "newsId": "claude-fde-idea-to-agent-playbook",
+          "addedAt": "2026-12-08"
         }
       ],
       "templates": [

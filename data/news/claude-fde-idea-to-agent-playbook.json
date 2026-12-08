@@ -1,0 +1,236 @@
+{
+  "id": "claude-fde-idea-to-agent-playbook",
+  "company": "anthropic",
+  "date": "2026-12-07",
+  "kind": "활용 팁",
+  "title": "아이디어를 프로덕션 에이전트로 만드는 13단계",
+  "headline": "Anthropic 포워드 배포 엔지니어팀이 고객과 돌리는 에이전트 구축 순서",
+  "tldr": "Anthropic FDE 팀이 고객사와 에이전트 하나를 아이디어에서 프로덕션까지 가져가는 과정을 5단계 13개 스텝으로 정리했습니다. 프로토타입은 며칠이면 나오지만 프로덕션까지 걸리는 시간은 대부분 접근 권한, 전문가 검토, 보안·컴플라이언스 승인에 들어갑니다. 수락 기준을 설계 단계에서 승인자들과 합의해 두는 것이 이 방법론의 중심입니다.",
+  "fit": {
+    "summary": "기업 안에서 에이전트 하나를 실제 업무에 올리려는 팀이 순서와 준비물을 한눈에 확인할 때 맞습니다.",
+    "good": [
+      "수십 개의 에이전트 후보 중 먼저 만들 것을 고를 때",
+      "SME 검토와 보안 심사를 빌드와 나란히 진행하는 계획을 세울 때",
+      "골든 데이터셋과 평가 하네스로 에이전트를 반복 개선할 때",
+      "출시 후 담당자, 롤백 기준, 점검 체계를 정할 때"
+    ],
+    "notFor": [
+      "이미 있는 Claude 제품이 해당 업무를 처리하면 에이전트를 새로 만들지 않고 그 제품부터 쓰는 편이 낫습니다.",
+      "예측은 ML 모델, 최적화는 OR 솔버, 규칙이 확정된 흐름은 일반 코드, 한 번에 끝나는 분류·요약은 API 호출 한 번이 더 적합합니다."
+    ],
+    "start": "후보 업무마다 '에이전트에 맞는 일인가'와 '만들 준비가 됐는가' 두 관문부터 통과시키고, 접근 권한·환경·보안 검토 요청은 첫날 시작하세요."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "방법론 구성",
+      "value": "5단계 13스텝",
+      "note": "우선순위 → 발견·설계 → 구축·평가·검증 → 출시 → 유지"
+    },
+    {
+      "label": "우선순위 관문",
+      "value": "2개",
+      "note": "에이전트에 맞는 일인가, 만들 준비가 됐는가"
+    },
+    {
+      "label": "관문 뒤 경로",
+      "value": "4갈래",
+      "note": "그중 하나만 Discover and design으로 넘어감"
+    },
+    {
+      "label": "힐클라임 한 바퀴",
+      "value": "4단계",
+      "note": "전체 실행, 트레이스 읽기, 실패 군집화, 프리미티브 수정"
+    }
+  ],
+  "figures": [
+    {
+      "type": "flow",
+      "title": "아이디어에서 유지까지 5단계",
+      "caption": "Anthropic FDE 팀 방법론의 큰 흐름입니다.",
+      "steps": [
+        {
+          "label": "우선순위",
+          "desc": "에이전트에 맞는 일인지, 만들 준비가 됐는지 판단",
+          "tag": "1단계"
+        },
+        {
+          "label": "발견과 설계",
+          "desc": "현재 업무 파악, 아키텍처·플랫폼·수락 기준 설계",
+          "tag": "2단계"
+        },
+        {
+          "label": "구축·평가·검증",
+          "desc": "프로토타입, 평가, 힐클라임, 프로덕션 섀도 모드",
+          "tag": "3단계",
+          "highlight": true
+        },
+        {
+          "label": "출시",
+          "desc": "증거로 go/no-go 결정과 승인 확정",
+          "tag": "4단계"
+        },
+        {
+          "label": "유지",
+          "desc": "롤아웃, 사람 검토 축소, 담당자 지정과 측정",
+          "tag": "5단계"
+        }
+      ],
+      "loop": "새 사용 사례는 같은 플랫폼에서 1단계부터 다시 시작합니다.",
+      "source": {
+        "title": "How Anthropic's engineers turn ideas into AI agents (Claude)",
+        "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+      }
+    },
+    {
+      "type": "flow",
+      "title": "힐클라임 한 바퀴",
+      "caption": "평가 세트를 기준으로 수락 기준을 넘을 때까지 반복합니다.",
+      "steps": [
+        {
+          "label": "전체 세트 실행",
+          "desc": "모든 케이스를 가능하면 여러 번 실행"
+        },
+        {
+          "label": "트레이스 읽기",
+          "desc": "SME가 출력과 전체 기록을 검토"
+        },
+        {
+          "label": "실패 군집화",
+          "desc": "가장 흔한 실패 유형부터 고침",
+          "highlight": true
+        },
+        {
+          "label": "프리미티브 수정",
+          "desc": "시스템 프롬프트·도구·스킬을 고치고 재실행"
+        }
+      ],
+      "loop": "버전을 붙여 릴리스하고 어떤 버전이 어떤 결과를 냈는지 기록합니다.",
+      "source": {
+        "title": "How Anthropic's engineers turn ideas into AI agents (Claude)",
+        "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+      }
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 성능 비교 수치가 없어 그래프를 만들지 않았습니다. 원문 그림은 개념도이고 값은 예시입니다.",
+  "changes": [
+    "우선순위 단계에서는 사용 사례를 두 관문에 통과시킵니다. 첫째는 에이전트에 맞는 일인지, 둘째는 만들 준비가 됐는지입니다.",
+    "에이전트를 만들기 전에 다른 해법부터 검토합니다. 기존 Claude 제품, ML 모델, OR 솔버, 일반 코드, 단일 API 호출이 더 나은 경우가 많습니다.",
+    "발견 단계 결과물로 Agent Requirement Document(ARD)를 씁니다. 비즈니스 문제, 현재 워크플로, 에이전트 범위, 가드레일, 평가·성공 기준, 보안·거버넌스, 역할·위험·일정을 담습니다.",
+    "수락 기준은 정확도 목표, 치명적 오류, 사람 확인 지점, 권한, 상호작용, 비즈니스 지표로 구성하고 빌드 전에 승인자들과 서면으로 합의합니다.",
+    "평가는 실제 프로덕션 데이터의 스냅샷으로 만든 골든 데이터셋을 기준으로 합니다. 입력은 에이전트가 보는 그대로 고정하고 판단 근거도 함께 남깁니다.",
+    "출시 뒤에는 담당자를 정하고 샘플 QA와 모든 변경에 대한 회귀 평가를 돌립니다. 평가 세트가 있으면 모델 업그레이드도 일상적인 변경으로 다룰 수 있습니다."
+  ],
+  "availability": [
+    "Anthropic이 공개한 Notes from the Field 시리즈 글이며 특정 제품 가입이나 요금제 조건은 없습니다.",
+    "런타임과 인프라는 Anthropic이 호스팅하는 Claude Managed Agents(공개 베타), 서드파티 제공자, 자체 인프라 중에서 고릅니다.",
+    "자체 인프라에서는 Self-hosted Claude Managed Agents로 관리형 하네스를 유지하면서 에이전트를 온프레미스에서 실행할 수 있습니다."
+  ],
+  "usage": [
+    {
+      "title": "후보 사용 사례를 걸러 먼저 만들 것 정하기",
+      "when": "제안된 에이전트 사례가 많아 우선순위를 정해야 할 때",
+      "steps": [
+        "사례마다 기존 제품이나 일반 코드로 충분한지 먼저 따집니다.",
+        "오케스트레이션, 판단, 조종 가능성, 검증 가능성, 정의 가능성으로 기술 적합도를 점검합니다.",
+        "업무 가치, 빈도, 오류 허용, 보완 통제, 지속성으로 사업 적합도를 점검합니다.",
+        "시스템·환경, 프로세스 지식, 데이터 접근, 사람, 보안·컴플라이언스가 준비됐는지 확인한 뒤 전담 팀을 배정합니다."
+      ],
+      "note": "준비가 안 된 사례는 Delay로 보내고 무엇이 바뀌어야 하는지 짧은 목록을 붙입니다.",
+      "example": {
+        "type": "prompt",
+        "text": "아래 사용 사례가 에이전트에 맞는 일인지 점검해줘.\n\n[사용 사례 설명]\n\n1. 기존 Claude 제품, 일반 코드, 단일 API 호출로 충분한지\n2. 여러 단계와 시스템에 걸치고 단계 사이에 판단이 필요한지\n3. 트리거, 입력, 완료 상태를 각각 한 문장으로 쓸 수 있는지\n4. 측정 가능한 성과, 오류 허용 범위, 보완 통제가 있는지\n\n항목별로 예, 대체로 예, 아니오로 답하고 근거를 적어줘."
+      },
+      "source": {
+        "title": "How Anthropic's engineers turn ideas into AI agents (Claude)",
+        "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+      }
+    },
+    {
+      "title": "평가 데이터셋 만들기",
+      "when": "에이전트를 개선할 기준 데이터가 필요할 때",
+      "steps": [
+        "가능하면 에이전트가 읽는 프로덕션 시스템의 일정 기간 스냅샷을 가져옵니다.",
+        "입력은 정리하지 않고 에이전트가 보는 그대로 고정합니다.",
+        "흔한 경로와 엣지 케이스를 현재 업무 비율과 비슷하게 섞습니다.",
+        "라벨뿐 아니라 판단 근거를 함께 남기고, 버전을 고정하고 일부는 홀드아웃으로 빼 둡니다."
+      ],
+      "note": "프로덕션 읽기 권한이 늦어지면 SME가 근거를 주석으로 단 과거 사례로 시작합니다. 합성 데이터는 첫 프로토타입 이후에는 기대지 않기를 권합니다.",
+      "source": {
+        "title": "How Anthropic's engineers turn ideas into AI agents (Claude)",
+        "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+      }
+    },
+    {
+      "title": "프로덕션 섀도 모드로 검증하기",
+      "when": "출시 전에 실제 업무에서 에이전트를 시험할 때",
+      "steps": [
+        "프로덕션 환경을 세우고 스모크 테스트로 모든 도구에 닿는지, 한 건을 끝까지 처리하는지 확인합니다.",
+        "현재 프로세스와 나란히 에이전트를 실제 케이스에 돌리되 출력은 실행하지 않습니다.",
+        "SME가 에이전트와 현재 프로세스를 같은 루브릭으로 채점합니다.",
+        "발견한 오류는 골든 데이터셋에 넣고 힐클라임을 이어 갑니다."
+      ],
+      "note": "섀도 모드는 비용과 지연을 재고 테스트 환경에서는 드러나지 않는 통합 문제를 찾는 자리이기도 합니다.",
+      "source": {
+        "title": "How Anthropic's engineers turn ideas into AI agents (Claude)",
+        "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "보안 검토는 첫날 시작",
+      "body": "접근 요청, 환경 준비, 보안·아키텍처 검토는 다른 팀에 의존하고 빌드보다 오래 걸릴 수 있습니다. 출시 직전까지 미루지 말고 빌드와 병행하도록 처음부터 시작하세요."
+    },
+    {
+      "title": "수락 기준은 빌드 전에 합의",
+      "body": "승인자들과 서면으로 합의하고 프로덕션 테스트 전에 목표를 고정하세요. 기준이 계속 움직이는 일은 출시가 늦어지는 흔한 원인입니다."
+    },
+    {
+      "title": "실패는 군집화한 뒤 고치기",
+      "body": "Claude Code로 많은 실행 기록과 SME 피드백을 분석해 실패 유형을 묶고 가장 최근 사례가 아니라 가장 흔한 유형부터 고치세요."
+    },
+    {
+      "title": "힐클라임 예산과 중단 규칙 정하기",
+      "body": "라운드마다 모든 케이스와 채점기를 돌리므로 긴 실행의 비용이 빠르게 쌓입니다. 빠른 확인은 작은 부분집합으로 하고 전체 실행은 확인할 가치가 있는 변경에만 쓰세요."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "ARD 초안 작성",
+      "when": "발견 세션 녹취를 Claude에게 분석시킬 때",
+      "type": "prompt",
+      "text": "첨부한 발견 세션 녹취록과 SOP를 근거로 Agent Requirement Document 초안을 써줘.\n\n포함할 항목: 비즈니스 문제와 영향, 현재 워크플로, 제안하는 에이전트 범위, 가드레일과 사람 검토, 평가와 성공 기준, 보안과 거버넌스, 역할·위험·일정\n\n각 항목에서 담당자가 없거나 근거가 부족한 위험과 의존성은 따로 표시해줘.\n\n[녹취록과 SOP 첨부]"
+    },
+    {
+      "title": "실패 유형 군집화",
+      "when": "힐클라임 중 실행 기록을 분석할 때",
+      "type": "prompt",
+      "text": "첨부한 에이전트 실행 기록과 SME 피드백을 읽고 실패를 원인별로 묶어줘.\n\n- 군집마다 이름, 해당 케이스, 추정 원인을 적어줘\n- 가장 흔한 군집부터 정렬해줘\n- 군집별로 시스템 프롬프트, 도구, 스킬 중 무엇을 어떻게 고칠지 제안해줘\n- 정답 라벨이 잘못됐을 가능성이 있는 케이스는 따로 표시해줘\n\n[실행 기록과 피드백 첨부]"
+    }
+  ],
+  "cautions": [
+    "원문은 규제 산업의 기업 배포 경험을 바탕으로 한 권고입니다. 모든 팀에 같은 순서와 깊이가 필요하다는 뜻은 아닙니다.",
+    "그림 6의 힐클라임 곡선은 예시이며 실제 성능 수치가 아닙니다.",
+    "원문은 합성 데이터를 첫 프로토타입 이후에도 쓰는 것을 권하지 않습니다. 쓰려면 구조와 지저분함을 유지한 마스킹 데이터가 낫습니다."
+  ],
+  "sources": [
+    {
+      "title": "How Anthropic's engineers turn ideas into AI agents (Claude)",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+    },
+    {
+      "title": "Self-hosted Claude Managed Agents (Claude Platform Docs)",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
+    },
+    {
+      "title": "Securely deploying AI agents (Claude Code Docs)",
+      "url": "https://code.claude.com/docs/en/agent-sdk/secure-deployment"
+    },
+    {
+      "title": "Define success criteria and build evaluations (Anthropic Docs)",
+      "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/define-success"
+    }
+  ]
+}

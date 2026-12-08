@@ -1255,6 +1255,14 @@
       "status": "skipped",
       "title": "How an Anthropic Japan BDR runs his day with a fleet of Claude agents"
     },
+    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
+      "checkedAt": "2026-12-08",
+      "company": "anthropic",
+      "date": "2026-12-07",
+      "id": "claude-fde-idea-to-agent-playbook",
+      "status": "added",
+      "title": "How Anthropic's engineers turn ideas into AI agents"
+    },
     "https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents": {
       "checkedAt": "2026-10-07",
       "company": "anthropic",
@@ -1487,6 +1495,14 @@
       "status": "updated",
       "title": "Gemini 4 Argon available on Google Cloud, built to help solve your business’ hardest problems"
     },
+    "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud": {
+      "checkedAt": "2026-12-08",
+      "company": "google",
+      "date": "2026-12-07",
+      "reason": "고객 사례/엔터프라이즈 사용 사례 글로 새로운 모델이나 기능 출시가 아님",
+      "status": "skipped",
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud"
+    },
     "https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-government-services": {
       "checkedAt": "2026-10-20",
       "company": "google",
@@ -1590,6 +1606,14 @@
       "reason": "BigQuery와 Looker의 에이전트 관찰성·거버넌스는 AI 모델을 쓰는 방식과 무관한 엔터프라이즈 데이터 인프라 거버넌스로, 독자가 새로 써 볼 공식 AI 제품·기능이 아닙니다.",
       "status": "skipped",
       "title": "New AI agent observability and governance across BigQuery and Looker"
+    },
+    "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents": {
+      "checkedAt": "2026-12-08",
+      "company": "google",
+      "date": "2026-12-07",
+      "reason": "BigQuery는 판단 기준의 주요 AI 제품(Gemini 앱, API 등)에 포함되지 않는 기업 데이터 분석 서비스",
+      "status": "skipped",
+      "title": "Automating CI/CD and AgentOps for BigQuery data agents"
     },
     "https://cloud.google.com/blog/products/data-analytics/query-enterprise-data-in-gemini-with-data-cloud-connectors": {
       "checkedAt": "2026-11-07",
@@ -2167,6 +2191,14 @@
       "status": "added",
       "title": "Evaluating AI agents: moving past the vibe check"
     },
+    "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": {
+      "checkedAt": "2026-12-08",
+      "company": "google",
+      "date": "2026-12-07",
+      "reason": "AI 에이전트 평가 방법에 대한 연구 글로 모델 출시나 기능 출시와 무관함",
+      "status": "skipped",
+      "title": "Longitudinal simulations for evaluating AI health agents"
+    },
     "https://developers.googleblog.com/fast-reliable-a2ui": {
       "checkedAt": "2026-10-28",
       "company": "google",
@@ -2566,6 +2598,14 @@
       "reason": "AI 모델을 쓰는 방식과 무관한 인프라 기능. 조직 프로필과 API 키 설정은 계정 관리 기능이므로 사이트의 주요 독자가 새로 써 볼 대상이 아님. 판단 기준의 제외 항목 '인프라·개발 프레임워크 글'에 해당",
       "status": "skipped",
       "title": "Feature · API: v1/organization · API: v1/organization/service_tier_settings · API: v1/organization/api_key_settings"
+    },
+    "https://developers.openai.com/api/docs/changelog#2026-12-06-a5820ddf": {
+      "checkedAt": "2026-12-08",
+      "company": "openai",
+      "date": "2026-12-06",
+      "reason": "Java SDK 버전 업데이트로 AI 모델 사용과 무관한 개발 프레임워크 업데이트",
+      "status": "skipped",
+      "title": "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs."
     },
     "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps": {
       "checkedAt": "2026-10-03",

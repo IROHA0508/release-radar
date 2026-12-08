@@ -1,34 +1,93 @@
 {
-  "startedAt": "2026-12-07T08:27:36+09:00",
+  "startedAt": "2026-12-08T11:16:54+09:00",
   "mode": "update",
   "sourceErrors": {
     "Gemini API release notes": "RuntimeError: 원문을 읽지 못함: https://ai.google.dev/gemini-api/docs/changelog (본문이 너무 짧음(0자); reader 401 Client Error: Unauthorized for url: https://r.jina.ai/https://ai.google.dev/gemini-api/docs/changelog)"
   },
-  "entries": 2596,
+  "entries": 2599,
   "candidates": [
     {
-      "title": "Feature · API: v1/organization · API: v1/organization/service_tier_settings · API: v1/organization/api_key_settings",
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-04",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "company": "anthropic",
+      "date": "2026-12-07",
+      "relatedId": null
+    },
+    {
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "company": "google",
+      "date": "2026-12-07",
+      "relatedId": "gemini-4-hydrogen"
+    },
+    {
+      "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+      "company": "google",
+      "date": "2026-12-07",
+      "relatedId": null
+    },
+    {
+      "title": "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-06",
       "company": "openai",
-      "date": "2026-12-04",
+      "date": "2026-12-06",
+      "relatedId": null
+    },
+    {
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "company": "google",
+      "date": "2026-12-07",
       "relatedId": null
     }
   ],
-  "added": [],
+  "added": [
+    {
+      "id": "claude-fde-idea-to-agent-playbook",
+      "title": "아이디어를 프로덕션 에이전트로 만드는 13단계",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "charts": 0
+    }
+  ],
   "updated": [],
   "skipped": [
     {
-      "title": "Feature · API: v1/organization · API: v1/organization/service_tier_settings · API: v1/organization/api_key_settings",
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-04",
-      "reason": "AI 모델을 쓰는 방식과 무관한 인프라 기능. 조직 프로필과 API 키 설정은 계정 관리 기능이므로 사이트의 주요 독자가 새로 써 볼 대상이 아님. 판단 기준의 제외 항목 '인프라·개발 프레임워크 글'에 해당"
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "reason": "고객 사례/엔터프라이즈 사용 사례 글로 새로운 모델이나 기능 출시가 아님"
+    },
+    {
+      "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+      "reason": "BigQuery는 판단 기준의 주요 AI 제품(Gemini 앱, API 등)에 포함되지 않는 기업 데이터 분석 서비스"
+    },
+    {
+      "title": "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-06",
+      "reason": "Java SDK 버전 업데이트로 AI 모델 사용과 무관한 개발 프레임워크 업데이트"
+    },
+    {
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "reason": "AI 에이전트 평가 방법에 대한 연구 글로 모델 출시나 기능 출시와 무관함"
     }
   ],
   "failed": [],
   "guardNotes": {},
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
-  "guideChanges": [],
-  "styleNotes": {},
-  "techLinks": [],
+  "guideChanges": [
+    "가이드 추가: [anthropic] 프롬프트는 실패를 유형별로 묶어 흔한 것부터 고치기"
+  ],
+  "styleNotes": {
+    "claude-fde-idea-to-agent-playbook": [
+      "문체 수정: tips.0.body",
+      "문체 수정: tips.1.body"
+    ]
+  },
+  "techLinks": [
+    "claude-fde-idea-to-agent-playbook → evals, harness"
+  ],
   "retired": []
 }
