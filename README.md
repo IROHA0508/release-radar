@@ -51,7 +51,7 @@ python3 -m http.server 8000
 
 ## 자동 업데이트 (Python 백엔드)
 
-`backend/`의 Python 코드가 GitHub Actions에서 하루 한 번 실행됩니다. 크론은 한국 시간 21시 23분에 걸려 있고, GitHub가 보통 5~8시간 늦게 시작하므로 실제로는 새벽에 도는 것을 노린 설정입니다(실제 시작 시각은 확인 중). 사이트는 정적 파일이라 서버가 따로 없고 이 작업이 `data/`를 고쳐 커밋하면 Vercel이 자동으로 다시 배포합니다.
+`backend/`의 Python 코드가 GitHub Actions에서 하루 한 번 실행됩니다. GitHub 스케줄은 크론 시각과 상관없이 아침(대략 한국 시간 8~11시)에 늦게 발생해 시각을 맞출 수 없습니다. 그래서 주 실행은 Claude 예약 작업이 매일 한국 시간 2시 10분에 수동 실행(`workflow_dispatch`)으로 시작하고, 크론(21시 23분)은 그게 실패했을 때를 위한 대비용으로 남겨 둡니다(예약 작업의 첫 실행은 확인 전). 사이트는 정적 파일이라 서버가 따로 없고 이 작업이 `data/`를 고쳐 커밋하면 Vercel이 자동으로 다시 배포합니다.
 
 ```
 감지  모델 발표: OpenAI 뉴스 RSS, Anthropic 뉴스룸·사이트맵, Google Gemini 모델 블로그·DeepMind RSS

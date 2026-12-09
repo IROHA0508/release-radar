@@ -3,7 +3,7 @@
 GPT·Claude·Gemini 공식 발표를 한국어로 요약하는 정적 사이트(https://release-radar-ten.vercel.app)와, AI를 활용하는 기술을 정리하고 직접 실습해 보는 학습 공간. 1차 독자는 저장소 주인(학습용), 2차 독자는 링크를 받은 지인. 설명과 커밋 메시지는 한국어로 쓴다.
 
 ## 상황별로 볼 문서
-- 목표·원칙·로드맵·결정 기록이 필요할 때: `docs/GUIDELINES.md` (지침 v1.9)
+- 목표·원칙·로드맵·결정 기록이 필요할 때: `docs/GUIDELINES.md` (지침 v1.10)
 - `data/` 아래 JSON(소식, 가이드, 가격표, 모델 추천, 코드 업데이트, 기술)을 만들거나 고칠 때: `docs/DATA_SCHEMA.md`
 - 자동 업데이트(GitHub Actions + `backend/`)를 고칠 때: `README.md`의 '자동 업데이트'
 - 랩(실습)을 만들 때: `docs/GUIDELINES.md` 5장(랩)·6장(실습 환경)

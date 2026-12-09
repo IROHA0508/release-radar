@@ -2,7 +2,7 @@ name: 새 소식 자동 업데이트
 
 on:
   schedule:
-    - cron: "23 12 * * *"   # 하루 한 번: 한국 시간 21:23 (UTC 12:23). GitHub가 5~8시간 늦게 시작하는 일이 잦아(2026-12 관찰) 실제로는 새벽(약 02~05시)에 돌도록 일부러 저녁에 건다. 정각은 피했다
+    - cron: "23 12 * * *"   # 대비용 백업: 한국 시간 21:23 (UTC 12:23). GitHub가 스케줄 이벤트를 크론 시각과 상관없이 아침(약 08~11시)에 늦게 발생시켜 시각을 맞출 수 없다(2026-12-08·09 확인). 주 실행은 Claude 예약 작업이 매일 02:10 KST에 workflow_dispatch(update)로 시작한다. 정각은 피했다
   workflow_dispatch:
     inputs:
       command:
@@ -77,6 +77,7 @@ jobs:
       - name: 정기 점검 (API 가격표·프롬프트 가이드, 하루 한 번)
         if: github.event_name == 'schedule' || github.event.inputs.command == 'update'
         continue-on-error: true
+        timeout-minutes: 15   # 이 단계가 멈추면 작업 전체 제한(30분)에 걸려 커밋까지 못 하므로(12-09 #208) 따로 끊는다
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
