@@ -1,0 +1,172 @@
+{
+  "id": "claude-admin-api-connectors",
+  "company": "anthropic",
+  "date": "2026-12-09",
+  "kind": "제품·기능 출시",
+  "title": "Connectors API (Admin API)",
+  "headline": "Compliance Access Key로 조직의 커넥터와 커넥터 요청을 읽는 Enterprise용 베타 API",
+  "tldr": "read:compliance_org_data 권한 범위를 가진 Compliance Access Key로 Admin API의 Connectors API를 호출해 조직의 커넥터와 커넥터 요청을 읽을 수 있게 됐습니다. Claude Enterprise 조직용 베타입니다. Enterprise Admin API 키가 내린 승인, 거부, 차단은 Activity Feed에 기록됩니다.",
+  "fit": {
+    "summary": "Claude Enterprise 조직의 보안·컴플라이언스 담당자가 어떤 커넥터가 쓰이고 어떤 요청이 들어왔는지 API로 점검할 때 맞습니다.",
+    "good": [
+      "조직에 연결된 커넥터 목록을 감사 자료로 정리할 때",
+      "커넥터 요청이 어떻게 처리됐는지 확인할 때",
+      "승인, 거부, 차단 기록을 Activity Feed에서 추적할 때"
+    ],
+    "notFor": [
+      "Claude Enterprise 조직이 아닌 경우(원문은 Enterprise 조직용 베타라고 밝힙니다)",
+      "read:compliance_org_data 범위가 없는 키로 호출하려는 경우"
+    ],
+    "start": "read:compliance_org_data 범위의 Compliance Access Key를 발급받아 공식 문서의 Read connectors and connector requests 절차대로 호출해 보세요."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "필요한 권한 범위",
+      "value": "read:compliance_org_data",
+      "note": "Compliance Access Key에 필요한 scope"
+    },
+    {
+      "label": "Activity Feed 보존 기간",
+      "value": "6년",
+      "note": "활동 기록은 6년간 보관"
+    },
+    {
+      "label": "조회 가능 시점",
+      "value": "1분 이내",
+      "note": "일부 예외 있음"
+    },
+    {
+      "label": "페이지당 결과 수",
+      "value": "기본 100, 최대 5,000",
+      "note": "limit 매개변수"
+    }
+  ],
+  "figures": [
+    {
+      "type": "flow",
+      "title": "Activity Feed 페이지 넘기기",
+      "caption": "활동은 최신순으로 반환되고 커서로 이전 기록을 이어서 읽습니다.",
+      "steps": [
+        {
+          "label": "첫 요청",
+          "desc": "limit만 지정해 가장 최근 활동을 가져옵니다."
+        },
+        {
+          "label": "last_id 확인",
+          "desc": "응답의 last_id를 변경하지 않고 보관합니다."
+        },
+        {
+          "label": "after_id로 요청",
+          "desc": "last_id를 after_id로 넘겨 더 오래된 활동을 읽습니다.",
+          "highlight": true
+        },
+        {
+          "label": "has_more 확인",
+          "desc": "false이면 멈춥니다."
+        }
+      ],
+      "loop": "has_more가 false가 될 때까지 반복합니다.",
+      "source": {
+        "title": "Claude Platform 릴리스 노트 (2026-12-09)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09"
+      }
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 성능 비교 수치가 없어 그래프를 만들지 않았습니다.",
+  "changes": [
+    "Compliance Access Key가 read:compliance_org_data 범위를 가지면 Admin API의 Connectors API로 조직의 커넥터를 읽을 수 있습니다.",
+    "같은 키로 조직의 커넥터 요청(connector requests)도 읽을 수 있습니다.",
+    "Connectors API는 Claude Enterprise 조직용 베타입니다.",
+    "Enterprise Admin API 키가 내린 승인, 거부, 차단은 Activity Feed에 기록됩니다.",
+    "Activity Feed는 인증, 채팅, 파일, 프로젝트, 관리, 플랫폼 활동을 최신순으로 반환합니다."
+  ],
+  "availability": [
+    "Claude Enterprise 조직(베타)",
+    "read:compliance_org_data 범위의 Compliance Access Key 필요",
+    "자세한 사용법은 공식 문서의 Read connectors and connector requests 참고"
+  ],
+  "usage": [
+    {
+      "title": "Activity Feed에서 특정 활동만 조회하기",
+      "when": "전체 기록이 아니라 채팅 생성이나 파일 업로드 같은 활동만 볼 때",
+      "steps": [
+        "activity_types[] 매개변수를 값마다 한 번씩 넣습니다.",
+        "created_at.gte 등으로 조회 기간을 정합니다.",
+        "x-api-key 헤더에 Compliance Access Key를 넣어 호출합니다."
+      ],
+      "note": "허용되는 activity_types[] 값의 전체 목록은 API 레퍼런스에 있습니다.",
+      "example": {
+        "type": "code",
+        "text": "curl --fail-with-body -sS -G \\\n  \"https://api.anthropic.com/v1/compliance/activities\" \\\n  --data-urlencode \"activity_types[]=claude_file_uploaded\" \\\n  --data-urlencode \"activity_types[]=claude_chat_created\" \\\n  --data-urlencode \"created_at.gte=2026-04-01T00:00:00Z\" \\\n  -H \"x-api-key: $ANTHROPIC_COMPLIANCE_ACCESS_KEY\" \\\n  -H \"anthropic-version: 2026-10-21\""
+      },
+      "source": {
+        "title": "Claude Platform 릴리스 노트 (2026-12-09)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09"
+      }
+    },
+    {
+      "title": "오래된 활동까지 이어서 읽기",
+      "when": "조직의 활동을 보관소로 옮기는 백필이 필요할 때",
+      "steps": [
+        "처음에는 after_id 없이 limit만 지정해 요청합니다.",
+        "응답의 last_id를 after_id로 넘겨 다음 페이지를 읽습니다.",
+        "has_more가 false일 때까지 반복합니다.",
+        "읽은 페이지를 저장한 뒤에만 last_id를 보관합니다."
+      ],
+      "note": "커서 값은 불투명한 문자열이므로 해석하지 말고 그대로 돌려줘야 합니다.",
+      "source": {
+        "title": "Claude Platform 릴리스 노트 (2026-12-09)",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "키 범위부터 확인",
+      "body": "Connectors API를 읽으려면 Compliance Access Key에 read:compliance_org_data 범위가 있어야 합니다. 범위가 맞는지 먼저 확인하세요."
+    },
+    {
+      "title": "커서는 그대로 전달",
+      "body": "after_id와 before_id는 둘 중 하나만 설정할 수 있습니다. 반환된 값은 바꾸지 말고 그대로 넘기세요."
+    },
+    {
+      "title": "viewed 활동은 열람 횟수가 아님",
+      "body": "claude_*_viewed 활동은 앱이 내용을 불러온 기록이며 사람이 본 횟수와 일치하지 않습니다."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "최근 활동 한 건 조회",
+      "when": "Compliance Access Key가 제대로 동작하는지 확인할 때",
+      "type": "code",
+      "text": "curl --fail-with-body -sS \\\n  \"https://api.anthropic.com/v1/compliance/activities?limit=1\" \\\n  -H \"x-api-key: $ANTHROPIC_COMPLIANCE_ACCESS_KEY\" \\\n  -H \"anthropic-version: 2026-10-21\""
+    },
+    {
+      "title": "커넥터 점검 계획 세우기",
+      "when": "관리자가 점검 절차를 정리할 때",
+      "type": "prompt",
+      "text": "우리 조직의 Claude Enterprise 커넥터와 커넥터 요청을 Admin API로 점검하려고 해. read:compliance_org_data 범위의 Compliance Access Key를 쓴다고 가정하고, 점검 순서와 기록으로 남길 항목을 [점검 주기]에 맞춰 정리해줘."
+    }
+  ],
+  "cautions": [
+    "Connectors API는 베타입니다. 동작이 바뀔 수 있으니 공식 문서를 확인하세요.",
+    "Activity Feed는 Compliance API를 처음 켠 시점부터 기록하며 이전 활동은 채워 넣지 않습니다.",
+    "Connectors API의 요청·응답 형식은 원문 본문에 없어 이 글에 적지 않았습니다(확인 필요)."
+  ],
+  "sources": [
+    {
+      "title": "Claude Platform 릴리스 노트 (2026-12-09)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09"
+    },
+    {
+      "title": "Query the Activity Feed (Claude Docs)",
+      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed"
+    },
+    {
+      "title": "Read connectors and connector requests (Claude Docs)",
+      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-org-data#read-connectors-and-connector-requests"
+    }
+  ]
+}

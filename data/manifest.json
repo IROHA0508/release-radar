@@ -1,6 +1,10 @@
 {
-  "lastChecked": "2026-12-08 11:21",
+  "lastChecked": "2026-12-10 02:19",
   "news": [
+    "claude-admin-api-connectors",
+    "gemini-platform-december-updates",
+    "gemini-agent-global-rollout",
+    "claude-enterprise-purview-sensitivity-labels",
     "claude-fde-idea-to-agent-playbook",
     "google-antigravity-eclipse",
     "gemini-4-live",

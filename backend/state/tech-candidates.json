@@ -68,5 +68,15 @@
     ],
     "company": "google",
     "addedAt": "2026-11-24"
+  },
+  {
+    "name": "커넥터 접근 제어와 감사",
+    "en": "Connector access control & audit",
+    "oneLiner": "조직의 Admin이 Compliance Access Key로 커넥터와 커넥터 요청을 중앙에서 관리하고, 관리자 활동을 Activity Feed에 기록합니다.",
+    "news": [
+      "claude-admin-api-connectors"
+    ],
+    "company": "anthropic",
+    "addedAt": "2026-12-10"
   }
 ]

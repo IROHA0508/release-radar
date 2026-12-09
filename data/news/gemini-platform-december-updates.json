@@ -1,0 +1,125 @@
+{
+  "id": "gemini-platform-december-updates",
+  "company": "google",
+  "date": "2026-12-09",
+  "kind": "제품·기능 출시",
+  "title": "Gemini 플랫폼 12월 업데이트",
+  "headline": "백그라운드 작업 최대 50% 할인과 Agent Sandbox 정식 출시 등 에이전트 개발 기능 묶음",
+  "tldr": "Google Cloud가 Gemini 플랫폼의 12월 기능을 한 번에 공개했습니다. 급하지 않은 에이전트 작업을 최대 50% 할인된 가격으로 돌리는 Deferred scheduling이 들어갔고 Agent Sandbox는 정식 출시됐습니다. 에이전트 거버넌스와 평가 도구도 함께 나왔습니다.",
+  "fit": {
+    "summary": "Gemini로 에이전트를 만들어 운영하는 팀이 비용을 줄이고 안전한 실행 환경과 품질 점검을 갖추려 할 때 맞는 업데이트입니다.",
+    "good": [
+      "결과를 바로 기다리지 않는 대량 분석·조사 같은 백그라운드 작업",
+      "에이전트가 생성한 코드를 격리된 환경에서 실행해야 하는 서비스",
+      "운영 중인 에이전트의 반복 실패 원인을 찾는 품질 점검"
+    ],
+    "notFor": [
+      "사용자가 바로 답을 기다리는 실시간 작업은 Deferred scheduling 대상이 아닙니다.",
+      "Decisions API는 곧 출시 예정이라 아직 쓸 수 없습니다."
+    ],
+    "start": "급하지 않은 배치성 작업 하나를 골라 ADK 워크플로나 Interactions API에서 Deferred scheduling으로 옮겨 보세요."
+  },
+  "models": [],
+  "numbers": [
+    {
+      "label": "Deferred scheduling 할인",
+      "value": "최대 50%",
+      "note": "급하지 않은 백그라운드 작업을 비수기 용량 풀로 보낼 때"
+    },
+    {
+      "label": "raxIT Labs 사례",
+      "value": "프로필당 63% 절감",
+      "note": "고객사가 밝힌 자체 실행 결과"
+    },
+    {
+      "label": "에이전트형 영상 처리",
+      "value": "입력 토큰 최대 90% 감소",
+      "note": "관련 클립·오디오·대본만 골라 확인해 정확도도 개선된다고 설명"
+    },
+    {
+      "label": "Model Garden",
+      "value": "200개 이상",
+      "note": "Gemini 모델 외에 고를 수 있는 모델 수"
+    }
+  ],
+  "charts": [],
+  "chartNote": "원문에 모델 성능을 비교한 표나 수치가 없어 그래프를 만들지 않았습니다.",
+  "changes": [
+    "Deferred scheduling은 급하지 않은 장시간 에이전트 작업을 비수기 용량 풀로 보내 최대 50% 할인된 가격으로 실행합니다. 실시간 용량과 속도 제한을 함께 쓰지 않습니다.",
+    "사용자별 지출 분석이 Cloud Billing Reports에 들어갑니다. 청구서가 확정되기 전에도 거의 실시간으로 추정 비용을 볼 수 있고 지출 한도나 이상 알림이 울리면 SKU·서비스·프로젝트별로 나눠 보는 것도 가능합니다.",
+    "Gemini 3.8 Flash를 자기 도메인 데이터로 파인튜닝해 기본 모델과 같은 요금으로 서빙할 수 있습니다. 글로벌·US·EU 엔드포인트에 배포하고 기본 모델의 Provisioned Throughput 할당량을 씁니다.",
+    "Agent Sandbox가 정식 출시됐습니다. 컨테이너 이미지를 직접 가져오는 BYOC, 브라우저를 조작하는 Computer use, 상태를 저장하고 되돌리는 Snapshot API, 셸 실행이 함께 제공됩니다.",
+    "오픈소스 Ambient Quality Agent(AQuA)는 운영 중인 에이전트의 실행 기록을 비동기로 분석해 반복 실패를 묶고 원인을 짚습니다. Harbor 기반 샌드박스에서는 환경 최종 상태와 에이전트 행동을 함께 채점하는 평가도 가능합니다.",
+    "Semantic Governance Policy, Verify AI API, Skills in Agent Registry, Agent Anomaly Detection이 이번 주 정식 출시로 전환됩니다. Decisions API는 곧 출시 예정입니다."
+  ],
+  "availability": [
+    "Gemini 플랫폼(Google Cloud)",
+    "Deferred scheduling: ADK 워크플로 또는 Interactions API에서 모델을 직접 호출해 사용",
+    "Agentic video processing과 Interactions API의 tool retrieval은 원문에서 프리뷰로 표시",
+    "Decisions API: 곧 출시 예정(출시일은 원문에 없음)"
+  ],
+  "usage": [
+    {
+      "title": "배치성 에이전트 작업을 할인 요금으로 돌리기",
+      "when": "사용자가 기다리지 않는 조사·분석 작업의 비용을 줄이고 싶을 때",
+      "steps": [
+        "실시간 응답이 필요 없는 작업을 골라 분리합니다.",
+        "ADK 워크플로에서 Deferred scheduling을 켜거나 Interactions API로 모델을 직접 호출합니다.",
+        "결과가 준비되면 수집합니다.",
+        "Cloud Billing Reports에서 추정 비용 추이를 확인합니다."
+      ],
+      "note": "구체적인 설정 방법은 Deferred tier 문서에서 확인해야 합니다.",
+      "source": {
+        "title": "Sharing the latest updates in Gemini this month (Google Cloud)",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "실시간과 배치를 나누기",
+      "body": "원문 고객 사례도 사람이 기다리는 작업은 실시간으로 두고 나머지만 Deferred로 옮겼습니다. 작업별로 응답 지연 허용 범위를 먼저 나누세요."
+    },
+    {
+      "title": "비용 알림 먼저 켜기",
+      "body": "지출 한도와 이상 알림을 걸어 두면 에이전트 수가 늘어도 Cloud Billing Reports에서 원인을 SKU별로 좁힐 수도 있습니다."
+    }
+  ],
+  "prompts": [
+    {
+      "title": "배치로 옮길 작업 고르기",
+      "when": "Deferred scheduling 후보를 정리할 때",
+      "type": "prompt",
+      "text": "우리 에이전트 워크플로 목록입니다.\n[워크플로 목록과 각 작업의 응답 대기 허용 시간]\n\n사용자가 바로 기다리는 작업과 몇 시간 늦어도 되는 작업으로 나누고 Deferred scheduling으로 옮길 후보를 이유와 함께 표로 정리해줘."
+    },
+    {
+      "title": "샌드박스 실행 계획 점검",
+      "when": "에이전트 코드 실행 환경을 설계할 때",
+      "type": "prompt",
+      "text": "에이전트가 [수행할 작업]을 위해 코드를 실행해야 합니다.\nAgent Sandbox에서 필요한 구성(BYOC, 스냅샷, 셸 실행 여부)과 보안상 확인할 항목을 체크리스트로 만들어줘."
+    }
+  ],
+  "cautions": [
+    "원문은 기능 소개 글입니다. 가격 세부 조건과 설정법은 각 기능의 공식 문서를 확인해야 합니다.",
+    "63% 절감은 고객사가 자기 환경에서 측정한 값이라 모든 작업에 같은 효과가 나온다고 보기 어렵습니다.",
+    "Decisions API 출시 시점과 가격은 원문에 없어 확인 필요입니다."
+  ],
+  "sources": [
+    {
+      "title": "Sharing the latest updates in Gemini this month (Google Cloud)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/"
+    },
+    {
+      "title": "Deferred tier 문서",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deferred-tier"
+    },
+    {
+      "title": "Agent Sandbox 문서",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox"
+    },
+    {
+      "title": "Live costs 보고서 문서",
+      "url": "https://docs.cloud.google.com/billing/docs/how-to/reports/live-costs"
+    }
+  ]
+}

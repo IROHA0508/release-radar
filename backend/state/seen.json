@@ -957,6 +957,14 @@
       "status": "skipped",
       "title": "4 tips for styling outfits with Gemini"
     },
+    "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini": {
+      "checkedAt": "2026-12-10",
+      "company": "google",
+      "date": "2026-12-09",
+      "reason": "특정 업종(웨딩 계획) 마케팅 글",
+      "status": "skipped",
+      "title": "7 ways to take the stress out of wedding planning with Gemini"
+    },
     "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade": {
       "checkedAt": "2026-11-13",
       "company": "google",
@@ -1375,6 +1383,14 @@
       "status": "added",
       "title": "Make long-running agents faster with message threads"
     },
+    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": {
+      "checkedAt": "2026-12-10",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "id": "claude-enterprise-purview-sensitivity-labels",
+      "status": "added",
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)"
+    },
     "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors": {
       "checkedAt": "2026-11-11",
       "company": "anthropic",
@@ -1559,6 +1575,14 @@
       "status": "skipped",
       "title": "Introducing Physical-Engineering’s Last Exam for agents"
     },
+    "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month": {
+      "checkedAt": "2026-12-10",
+      "company": "google",
+      "date": "2026-12-09",
+      "id": "gemini-platform-december-updates",
+      "status": "added",
+      "title": "The latest governance, cost efficiency, and platform updates in Gemini"
+    },
     "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026": {
       "checkedAt": "2026-10-09",
       "company": "google",
@@ -1574,6 +1598,14 @@
       "reason": "월간 뉴스 정리 페이지로 구체적인 새 모델, 기능, 업데이트 내용 없음",
       "status": "skipped",
       "title": "What Google Cloud announced in AI this month"
+    },
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent": {
+      "checkedAt": "2026-12-10",
+      "company": "google",
+      "date": "2026-12-09",
+      "id": "gemini-agent-global-rollout",
+      "status": "added",
+      "title": "Scaling the Gemini agent for every business"
     },
     "https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system": {
       "checkedAt": "2026-11-19",
@@ -1759,6 +1791,14 @@
       "status": "skipped",
       "title": "Helping our partners market smarter, together, with Gemini"
     },
+    "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins": {
+      "checkedAt": "2026-12-10",
+      "company": "google",
+      "date": "2026-12-09",
+      "id": "gemini-agent-global-rollout",
+      "status": "updated",
+      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors"
+    },
     "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework": {
       "checkedAt": "2026-12-04",
       "company": "google",
@@ -1782,6 +1822,14 @@
       "reason": "모델 출시·업데이트와 무관한 일반 의견",
       "status": "skipped",
       "title": "Why your startup needs open models alongside frontier APIs"
+    },
+    "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale": {
+      "checkedAt": "2026-12-10",
+      "company": "google",
+      "date": "2026-12-08",
+      "reason": "개발 프레임워크 및 엔지니어링 사례 (버그 수정 에이전트 시스템 구축)",
+      "status": "skipped",
+      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns"
     },
     "https://cloud.google.com/blog/topics/training-certifications/google-cloud-agentic-architect-certification-dont-just-prompt-ai-design-it": {
       "checkedAt": "2026-11-12",
@@ -2922,6 +2970,14 @@
       "status": "skipped",
       "title": "Momentic builds software tests that adapt as products change"
     },
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+      "checkedAt": "2026-12-10",
+      "company": "openai",
+      "date": "2026-12-08",
+      "reason": "고객 사례 (Perplexity의 OpenAI 모델 활용)",
+      "status": "skipped",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak"
+    },
     "https://openai.com/business/customer-stories/revolut": {
       "checkedAt": "2026-11-17",
       "company": "openai",
@@ -3554,6 +3610,14 @@
       "status": "skipped",
       "title": "Managing frontier AI risk: From training to deployment"
     },
+    "https://openai.com/index/mazda-openai-automotive-design-astra": {
+      "checkedAt": "2026-12-10",
+      "company": "openai",
+      "date": "2026-12-09",
+      "reason": "고객 사례 (Mazda의 AI 에이전트 활용) 및 특정 업종(자동차) 마케팅",
+      "status": "skipped",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+    },
     "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
       "checkedAt": "2026-11-07",
       "company": "openai",
@@ -3569,6 +3633,14 @@
       "reason": "기업 고객 사례 및 마케팅. Merge의 OpenAI 기술 활용 사례로, 새 모델이나 기능 출시가 아님",
       "status": "skipped",
       "title": "Merge builds product and business tools with OpenAI technology"
+    },
+    "https://openai.com/index/millennium-expands-openai-access": {
+      "checkedAt": "2026-12-10",
+      "company": "openai",
+      "date": "2026-12-08",
+      "reason": "기업 파트너십 및 영업 공지 (Millennium의 OpenAI 모델 접근 확대)",
+      "status": "skipped",
+      "title": "Millennium expands access to OpenAI models and expertise"
     },
     "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": {
       "checkedAt": "2026-11-17",
@@ -4233,6 +4305,14 @@
       "id": "claude-inference-hooks-file-checks",
       "status": "added",
       "title": "File checks for Inference hooks are in beta for Claude Enterprise organizations."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-30621abf": {
+      "checkedAt": "2026-12-10",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "id": "claude-admin-api-connectors",
+      "status": "added",
+      "title": "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API."
     }
   }
 }

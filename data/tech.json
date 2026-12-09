@@ -323,7 +323,8 @@
         "openai-agents-time-awareness-async-input",
         "claude-ship",
         "google-antigravity-mass-spec-skills",
-        "google-antigravity-eclipse"
+        "google-antigravity-eclipse",
+        "gemini-agent-global-rollout"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -1087,7 +1088,8 @@
       "news": [
         "google-agent-evaluation-beyond-vibe-check",
         "google-agents-cli-eval-hill-climbing",
-        "google-agent-anomaly-detection-guide"
+        "google-agent-anomaly-detection-guide",
+        "gemini-platform-december-updates"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -1218,7 +1220,8 @@
       ],
       "news": [
         "claude-code-skills-lessons",
-        "claude-securing-coding-agents-guide"
+        "claude-securing-coding-agents-guide",
+        "claude-enterprise-purview-sensitivity-labels"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -1282,7 +1285,8 @@
         "claude-enterprise-unified-chat-cowork",
         "openai-securing-persistent-agents-openclaw",
         "gemini-app-tasks",
-        "chatgpt-dots-plus-worldwide"
+        "chatgpt-dots-plus-worldwide",
+        "gemini-agent-global-rollout"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -1352,7 +1356,8 @@
         "claude-computer-use-best-practices",
         "gpt-6-astra",
         "claude-duet",
-        "gemini-app-mac-computer-use"
+        "gemini-app-mac-computer-use",
+        "gemini-platform-december-updates"
       ],
       "verifiedAt": "2026-10-21"
     },
@@ -2093,7 +2098,9 @@
           "url": "https://developers.openai.com/api/docs/guides/flex-processing"
         }
       ],
-      "news": [],
+      "news": [
+        "gemini-platform-december-updates"
+      ],
       "verifiedAt": "2026-10-21"
     },
     {
@@ -2837,7 +2844,9 @@
         "openai-securing-persistent-agents-openclaw",
         "claude-securing-coding-agents-guide",
         "claude-managed-agents-amazon-bedrock",
-        "google-antigravity-eclipse"
+        "google-antigravity-eclipse",
+        "gemini-agent-global-rollout",
+        "gemini-platform-december-updates"
       ],
       "verifiedAt": "2026-10-21"
     },
