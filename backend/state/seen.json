@@ -1,6 +1,11 @@
 {
   "attempts": {
-    "https://openai.com/index/terminal-x": 1
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
+    "https://claude.com/resources/articles/async-tools": 1,
+    "https://openai.com/index/terminal-x": 1,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-44294c0c": 1,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1
   },
   "urls": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-10-26-11faf6fa": {
@@ -701,6 +706,14 @@
       "status": "skipped",
       "title": "Introducing the Multimodal Knowledge Agent benchmark"
     },
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3": {
+      "checkedAt": "2026-12-10",
+      "company": "google",
+      "date": "2026-12-08",
+      "reason": "행사 홍보 (비디오 프로모션)",
+      "status": "skipped",
+      "title": "Bringing Nano Banana 3 to Google Flow"
+    },
     "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac": {
       "checkedAt": "2026-11-20",
       "company": "google",
@@ -780,6 +793,14 @@
       "id": "gemini-immersive-explorations",
       "status": "added",
       "title": "Dive into new topics with immersive explorations in the Gemini app."
+    },
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app": {
+      "checkedAt": "2026-12-10",
+      "company": "google",
+      "date": "2026-12-08",
+      "reason": "행사 홍보 (비디오)",
+      "status": "skipped",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini"
     },
     "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners": {
       "checkedAt": "2026-10-22",
@@ -3434,6 +3455,14 @@
       "status": "skipped",
       "title": "Higgsfield takes AI video from 1 minute to over 10"
     },
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+      "checkedAt": "2026-12-10",
+      "company": "openai",
+      "date": "2026-12-09",
+      "reason": "모델 출시와 무관한 연구 보고서 (에너지·물 사용 환경 영향 연구)",
+      "status": "skipped",
+      "title": "How much water and electricity does AI use?"
+    },
     "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
       "checkedAt": "2026-11-20",
       "company": "openai",
@@ -3946,6 +3975,22 @@
       "status": "skipped",
       "title": "An updated Model Spec for more capable and beneficial AI"
     },
+    "https://openai.com/index/violence-interventions-in-chatgpt": {
+      "checkedAt": "2026-12-10",
+      "company": "openai",
+      "date": "2026-12-09",
+      "reason": "정책·규제 글, 안전 보고서 (폭력 예방 보안 조치)",
+      "status": "skipped",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+    },
+    "https://openai.com/index/vulnerability-response-with-ai": {
+      "checkedAt": "2026-12-10",
+      "company": "openai",
+      "date": "2026-12-08",
+      "reason": "고객 사례 (OpenAI의 내부 취약점 대응 절차)",
+      "status": "skipped",
+      "title": "Scaling a coordinated response to critical vulnerabilities"
+    },
     "https://openai.com/index/wayfair": {
       "checkedAt": "2026-10-06",
       "company": "openai",
@@ -4305,6 +4350,14 @@
       "id": "claude-inference-hooks-file-checks",
       "status": "added",
       "title": "File checks for Inference hooks are in beta for Claude Enterprise organizations."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-2f3a011b": {
+      "checkedAt": "2026-12-10",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "reason": "보안 정책 변경 (인프라 수준의 API 키 제한)",
+      "status": "skipped",
+      "title": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations."
     },
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-30621abf": {
       "checkedAt": "2026-12-10",

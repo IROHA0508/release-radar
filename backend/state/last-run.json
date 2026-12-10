@@ -1,53 +1,53 @@
 {
-  "startedAt": "2026-12-10T02:11:18+09:00",
+  "startedAt": "2026-12-10T12:19:28+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2733,
+  "entries": 2740,
   "candidates": [
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "company": "openai",
       "date": "2026-12-09",
       "relatedId": null
     },
     {
-      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "company": "openai",
+      "date": "2026-12-09",
+      "relatedId": null
+    },
+    {
+      "title": "Keep agents working while they wait for tools",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "relatedId": null
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "company": "google",
+      "date": "2026-12-09",
+      "relatedId": null
+    },
+    {
+      "title": "We’ve added permission policies to custom tools in Claude Managed Agents.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "relatedId": null
+    },
+    {
+      "title": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
       "company": "anthropic",
       "date": "2026-12-09",
       "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
     },
     {
-      "title": "7 ways to take the stress out of wedding planning with Gemini",
-      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
-      "company": "google",
-      "date": "2026-12-09",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Scaling the Gemini agent for every business",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
-      "company": "google",
-      "date": "2026-12-09",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "The latest governance, cost efficiency, and platform updates in Gemini",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
-      "company": "google",
-      "date": "2026-12-09",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
-      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
-      "company": "google",
-      "date": "2026-12-09",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API.",
+      "title": "We’ve launched async tools on the Messages API.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
       "company": "anthropic",
       "date": "2026-12-09",
@@ -55,6 +55,20 @@
     },
     {
       "title": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "relatedId": null
+    },
+    {
+      "title": "We’ve launched async tools in beta for Claude Managed Agents.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "relatedId": null
+    },
+    {
+      "title": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
       "company": "anthropic",
       "date": "2026-12-09",
@@ -84,20 +98,6 @@
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "company": "openai",
-      "date": "2026-12-08",
-      "relatedId": null
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "company": "openai",
-      "date": "2026-12-08",
-      "relatedId": null
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
       "company": "openai",
       "date": "2026-12-08",
       "relatedId": null
@@ -143,13 +143,6 @@
       "company": "google",
       "date": "2026-12-08",
       "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
-      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
-      "company": "google",
-      "date": "2026-12-08",
-      "relatedId": null
     },
     {
       "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
@@ -201,24 +194,17 @@
       "relatedId": null
     },
     {
-      "title": "Gemini 4 Argon deprecation:gemini-4-argon isdeprecated.",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01",
-      "company": "google",
-      "date": "2026-12-01",
-      "relatedId": "gemini-4-argon"
+      "title": "The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03",
+      "company": "anthropic",
+      "date": "2026-12-03",
+      "relatedId": null
     },
     {
-      "title": "Gemini 4 Carbon and Gemini 4 Argon standard pricing: The introductory pricing period for Gemini 4 Carbon(gemini-4-carbon) and Gemini 4 Argon(gemini-4-argon) ended on November 30, 2026.",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01",
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
       "company": "google",
-      "date": "2026-12-01",
-      "relatedId": "gemini-4-carbon"
-    },
-    {
-      "title": "Bringing Health AI to the Edge with MedGemma 2",
-      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
-      "company": "google",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "relatedId": null
     },
     {
@@ -227,94 +213,93 @@
       "company": "google",
       "date": "2026-12-08",
       "relatedId": "gemini-app-resume-update"
-    }
-  ],
-  "added": [
-    {
-      "id": "claude-enterprise-purview-sensitivity-labels",
-      "title": "Claude Enterprise Microsoft Purview 민감도 라벨 지원",
-      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-      "charts": 0
     },
     {
-      "id": "gemini-agent-global-rollout",
-      "title": "Gemini agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
-      "charts": 0
-    },
-    {
-      "id": "gemini-platform-december-updates",
-      "title": "Gemini 플랫폼 12월 업데이트",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/",
-      "charts": 0
-    },
-    {
-      "id": "claude-admin-api-connectors",
-      "title": "Connectors API (Admin API)",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
-      "charts": 0
+      "title": "Bringing Health AI to the Edge with MedGemma 2",
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "company": "google",
+      "date": "2026-12-08",
+      "relatedId": null
     }
   ],
-  "updated": [
-    {
-      "id": "gemini-agent-global-rollout",
-      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/"
-    }
-  ],
+  "added": [],
+  "updated": [],
   "skipped": [
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "reason": "고객 사례 (Mazda의 AI 에이전트 활용) 및 특정 업종(자동차) 마케팅"
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "reason": "정책·규제 글, 안전 보고서 (폭력 예방 보안 조치)"
     },
     {
-      "title": "7 ways to take the stress out of wedding planning with Gemini",
-      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
-      "reason": "특정 업종(웨딩 계획) 마케팅 글"
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "reason": "모델 출시와 무관한 연구 보고서 (에너지·물 사용 환경 영향 연구)"
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "reason": "고객 사례 (Perplexity의 OpenAI 모델 활용)"
+      "title": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "reason": "보안 정책 변경 (인프라 수준의 API 키 제한)"
     },
     {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "reason": "기업 파트너십 및 영업 공지 (Millennium의 OpenAI 모델 접근 확대)"
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "reason": "고객 사례 (OpenAI의 내부 취약점 대응 절차)"
     },
     {
-      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
-      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
-      "reason": "개발 프레임워크 및 엔지니어링 사례 (버그 수정 에이전트 시스템 구축)"
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "reason": "행사 홍보 (비디오 프로모션)"
+    },
+    {
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "reason": "행사 홍보 (비디오)"
     }
   ],
-  "failed": [],
-  "guardNotes": {
-    "gemini-platform-december-updates": [
-      "사용법 '에이전트 코드 실행을 샌드박스에 맡기기'의 숫자 ['8'] 원문에서 확인 안 됨 → 제외"
-    ]
-  },
+  "failed": [
+    {
+      "url": "https://claude.com/resources/articles/async-tools",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    }
+  ],
+  "guardNotes": {},
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "claude-enterprise-purview-sensitivity-labels": [
-      "문체 수정: changes.2",
-      "문체 수정: availability.1",
-      "문체 수정: availability.2",
-      "문체 수정: tips.0.body"
+    "claude-async-tools": [
+      "문체 수정: changes.0",
+      "문체 수정: changes.4"
     ],
-    "gemini-platform-december-updates": [
-      "문체 수정: changes.1",
+    "google-ai-ultra-eligible-coding-agents": [
       "문체 수정: changes.4",
-      "문체 수정: tips.1.body"
+      "문체 수정: availability.0",
+      "문체 수정: availability.3"
+    ],
+    "claude-admin-api-ip-allowlist": [
+      "문체 수정: tldr",
+      "문체 수정: changes.0",
+      "문체 수정: cautions.1",
+      "문체 수정: tips.0.body",
+      "문체 수정: tips.2.body"
     ]
   },
-  "techLinks": [
-    "claude-enterprise-purview-sensitivity-labels → hooks",
-    "gemini-agent-global-rollout → agent-loop, long-autonomy, sandboxing",
-    "gemini-platform-december-updates → batch-flex, sandboxing, computer-use, agent-trace-eval",
-    "새 기술 후보: 커넥터 접근 제어와 감사 (Connector access control & audit) ← claude-admin-api-connectors"
-  ],
+  "techLinks": [],
   "retired": []
 }
