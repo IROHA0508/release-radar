@@ -1,7 +1,11 @@
 {
   "attempts": {
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-2583b29c": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": 1,
+    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
-    "https://claude.com/resources/articles/async-tools": 1,
+    "https://claude.com/resources/articles/async-tools": 2,
+    "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin": 1,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-44294c0c": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
@@ -167,6 +171,14 @@
       "id": "gemini-api-durable-implicit-caching",
       "status": "added",
       "title": "Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD)for up to 12 hours to increase cache hit rates, at n"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-0e42f691": {
+      "checkedAt": "2026-12-11",
+      "company": "google",
+      "date": "2026-12-08",
+      "reason": "Nano Banana 3 중복 - 같은 모델에 대한 [14]와 중복된 API 문서 소식",
+      "status": "skipped",
+      "title": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA):Released Gemini Nano Banana 3(gemini-nano-banana-3) on the paid tier (no Free tier)for image generation and editing with theInterac"
     },
     "https://anthropic.com/claude-corps": {
       "checkedAt": "2026-10-03",
@@ -1508,6 +1520,14 @@
       "status": "skipped",
       "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent"
     },
+    "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3": {
+      "checkedAt": "2026-12-11",
+      "company": "google",
+      "date": "2026-12-08",
+      "reason": "Nano Banana 3 중복 - 같은 모델에 대한 [14]와 중복된 소식",
+      "status": "skipped",
+      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale"
+    },
     "https://cloud.google.com/blog/products/ai-machine-learning/claude-opus-55-and-claude-sonnet-55-available-in-antigravity": {
       "checkedAt": "2026-10-21",
       "company": "google",
@@ -2073,6 +2093,14 @@
       "status": "old",
       "title": "Announcing ADK for Kotlin 1.0: Building Production-Ready AI Agents in Kotlin, Android, and Beyond- Google Developers Blog"
     },
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm": {
+      "checkedAt": "2026-12-11",
+      "company": "google",
+      "date": "2026-12-09",
+      "reason": "개발 프레임워크 - AI 모델 사용과 무관한 개발 키트(ADK) 소식",
+      "status": "skipped",
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM"
+    },
     "https://developers.googleblog.com/announcing-dpop-support-for-google-oauth-securing-refresh-tokens": {
       "checkedAt": "2026-10-16",
       "company": "google",
@@ -2439,6 +2467,14 @@
       "date": "2026-09-24",
       "status": "old",
       "title": "Reproducing Olmo 3 7B Pre-training in MaxText: case study of large scale training on TPUs- Google Developers Blog"
+    },
+    "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": {
+      "checkedAt": "2026-12-11",
+      "company": "google",
+      "date": "2026-12-10",
+      "reason": "개발 프레임워크 - AI 모델 사용과 무관한 배포 도구(AX) 소식",
+      "status": "skipped",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX"
     },
     "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection": {
       "checkedAt": "2026-11-17",
@@ -4366,6 +4402,14 @@
       "id": "claude-admin-api-connectors",
       "status": "added",
       "title": "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-f21736de": {
+      "checkedAt": "2026-12-11",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "reason": "이미 사이트에 등재됨 - 'claude-enterprise-purview-sensitivity-labels' 소식과 중복",
+      "status": "skipped",
+      "title": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project."
     }
   }
 }

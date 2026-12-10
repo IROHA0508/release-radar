@@ -1,22 +1,36 @@
 {
-  "startedAt": "2026-12-10T12:19:28+09:00",
+  "startedAt": "2026-12-11T02:11:05+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2740,
+  "entries": 2743,
   "candidates": [
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "company": "openai",
-      "date": "2026-12-09",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "company": "google",
+      "date": "2026-12-10",
       "relatedId": null
     },
     {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "company": "openai",
-      "date": "2026-12-09",
+      "title": "Hand off more to-dos with new connected apps in Gemini.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "company": "google",
+      "date": "2026-12-10",
       "relatedId": null
+    },
+    {
+      "title": "Build and query Looker from Antigravity",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+      "company": "google",
+      "date": "2026-12-10",
+      "relatedId": null
+    },
+    {
+      "title": "Gemini Omni 1.1 Flash deprecation: gemini-omni-1.1-flash isdeprecated and is no longer available to select in Google AI Studio.",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10",
+      "company": "google",
+      "date": "2026-12-10",
+      "relatedId": "gemini-omni-1-1-flash-deprecation"
     },
     {
       "title": "Keep agents working while they wait for tools",
@@ -68,13 +82,6 @@
       "relatedId": null
     },
     {
-      "title": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
-      "company": "anthropic",
-      "date": "2026-12-09",
-      "relatedId": null
-    },
-    {
       "title": "Security posture is out of beta for Claude Enterprise organizations.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
       "company": "anthropic",
@@ -94,20 +101,6 @@
       "company": "anthropic",
       "date": "2026-12-09",
       "relatedId": "claude-self-hosted-managed-agents"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "company": "openai",
-      "date": "2026-12-08",
-      "relatedId": null
-    },
-    {
-      "title": "Bringing Nano Banana 3 to Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
-      "company": "google",
-      "date": "2026-12-08",
-      "relatedId": null
     },
     {
       "title": "Nano Banana 3 brings precise creative control to your images",
@@ -136,13 +129,6 @@
       "company": "anthropic",
       "date": "2026-12-08",
       "relatedId": null
-    },
-    {
-      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-      "company": "google",
-      "date": "2026-12-08",
-      "relatedId": "gemini-app-resume-update"
     },
     {
       "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
@@ -201,6 +187,13 @@
       "relatedId": null
     },
     {
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "company": "google",
+      "date": "2026-12-10",
+      "relatedId": null
+    },
+    {
       "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
       "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
       "company": "google",
@@ -226,78 +219,66 @@
   "updated": [],
   "skipped": [
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "reason": "정책·규제 글, 안전 보고서 (폭력 예방 보안 조치)"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "reason": "모델 출시와 무관한 연구 보고서 (에너지·물 사용 환경 영향 연구)"
-    },
-    {
-      "title": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations.",
+      "title": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
-      "reason": "보안 정책 변경 (인프라 수준의 API 키 제한)"
+      "reason": "이미 사이트에 등재됨 - 'claude-enterprise-purview-sensitivity-labels' 소식과 중복"
     },
     {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "reason": "고객 사례 (OpenAI의 내부 취약점 대응 절차)"
+      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+      "reason": "Nano Banana 3 중복 - 같은 모델에 대한 [14]와 중복된 소식"
     },
     {
-      "title": "Bringing Nano Banana 3 to Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
-      "reason": "행사 홍보 (비디오 프로모션)"
+      "title": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA):Released Gemini Nano Banana 3(gemini-nano-banana-3) on the paid tier (no Free tier)for image generation and editing with theInterac",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
+      "reason": "Nano Banana 3 중복 - 같은 모델에 대한 [14]와 중복된 API 문서 소식"
     },
     {
-      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-      "reason": "행사 홍보 (비디오)"
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "reason": "개발 프레임워크 - AI 모델 사용과 무관한 배포 도구(AX) 소식"
+    },
+    {
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "reason": "개발 프레임워크 - AI 모델 사용과 무관한 개발 키트(ADK) 소식"
     }
   ],
   "failed": [
     {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
       "url": "https://claude.com/resources/articles/async-tools",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
-  "guardNotes": {},
+  "guardNotes": {
+    "google-antigravity-looker-plugin": [
+      "핵심 수치 '핵심 워크플로: 5가지' 원문에서 확인 안 됨 → 제외",
+      "핵심 수치 '관리자 일회성 작업: 2가지' 원문에서 확인 안 됨 → 제외"
+    ]
+  },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
     "claude-async-tools": [
-      "문체 수정: changes.0",
-      "문체 수정: changes.4"
-    ],
-    "google-ai-ultra-eligible-coding-agents": [
-      "문체 수정: changes.4",
-      "문체 수정: availability.0",
-      "문체 수정: availability.3"
-    ],
-    "claude-admin-api-ip-allowlist": [
-      "문체 수정: tldr",
-      "문체 수정: changes.0",
-      "문체 수정: cautions.1",
-      "문체 수정: tips.0.body",
-      "문체 수정: tips.2.body"
+      "문체 수정: changes.3",
+      "문체 수정: cautions.1"
     ]
   },
   "techLinks": [],
