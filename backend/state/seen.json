@@ -1,12 +1,11 @@
 {
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-2583b29c": 1,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": 2,
-    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps": 2,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-b920ea94": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
-    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update": 1,
+    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update": 2,
     "https://claude.com/resources/articles/async-tools": 2,
-    "https://claude.com/resources/articles/claude-duet-waitlist-lifted": 1,
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted": 2,
     "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin": 2,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-44294c0c": 1,
@@ -680,6 +679,14 @@
       "status": "skipped",
       "title": "See what 5 builders are making with Gemini 4 Neon"
     },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": {
+      "checkedAt": "2026-12-12",
+      "company": "google",
+      "date": "2026-12-10",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Accurate, robust transcription for real-world audio"
+    },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon": {
       "checkedAt": "2026-10-14",
       "company": "google",
@@ -735,6 +742,14 @@
       "id": "gemini-app-mac-computer-use",
       "status": "added",
       "title": "Let Gemini tackle repetitive chores on your Mac"
+    },
+    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps": {
+      "checkedAt": "2026-12-12",
+      "company": "google",
+      "date": "2026-12-10",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Hand off more to-dos with new connected apps in Gemini."
     },
     "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly": {
       "checkedAt": "2026-10-30",
@@ -1897,6 +1912,14 @@
       "reason": "모델 출시·업데이트와 무관한 연구 보고서",
       "status": "skipped",
       "title": "Accelerating the search for antimicrobial peptides with Google Antigravity"
+    },
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+      "checkedAt": "2026-12-12",
+      "company": "google",
+      "date": "2026-12-10",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Accurate, robust transcription for real-world audio"
     },
     "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity": {
       "checkedAt": "2026-11-04",
