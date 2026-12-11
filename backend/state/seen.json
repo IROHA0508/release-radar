@@ -1,11 +1,13 @@
 {
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-2583b29c": 1,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": 1,
-    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": 2,
+    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps": 2,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
+    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update": 1,
     "https://claude.com/resources/articles/async-tools": 2,
-    "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin": 1,
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted": 1,
+    "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin": 2,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-44294c0c": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
@@ -1511,6 +1513,14 @@
       "reason": "Claude Startups 프로그램 확대. 모델 출시·업데이트와 무관한 프로그램 홍보.",
       "status": "skipped",
       "title": "We’re expanding the Claude Startups program to help founders build"
+    },
+    "https://claude.com/resources/articles/workload-authorization-grant": {
+      "checkedAt": "2026-12-11",
+      "company": "anthropic",
+      "date": "2026-12-08",
+      "reason": "오픈 표준 개념 설명으로 직접 사용 가능한 새 기능이 아님",
+      "status": "skipped",
+      "title": "Workload Authorization Grant: an open standard for secure agent access"
     },
     "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent": {
       "checkedAt": "2026-12-05",
@@ -3826,6 +3836,14 @@
       "reason": "Radisson 호텔 그룹과의 파트너십 및 ChatGPT 플러그인 통합 사례로, 지침상 기업 파트너십과 고객 사례는 제외 대상",
       "status": "skipped",
       "title": "Radisson Hotel Group brings hotel discovery into ChatGPT"
+    },
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+      "checkedAt": "2026-12-11",
+      "company": "openai",
+      "date": "2026-12-10",
+      "reason": "연구·성능 벤치마크 보고서로 모델 출시, 기능 추가, 활용 팁에 해당하지 않음",
+      "status": "skipped",
+      "title": "Reconstructing molecular structures with AI"
     },
     "https://openai.com/index/research-acceleration-jagged-frontier": {
       "checkedAt": "2026-11-19",
