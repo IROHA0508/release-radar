@@ -1,27 +1,13 @@
 {
-  "startedAt": "2026-12-12T14:58:24+09:00",
+  "startedAt": "2026-12-13T02:10:58+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2751,
+  "entries": 2749,
   "candidates": [
     {
       "title": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "company": "openai",
-      "date": "2026-12-11",
-      "relatedId": null
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "company": "openai",
-      "date": "2026-12-11",
-      "relatedId": "gpt-6-cyber"
-    },
-    {
-      "title": "14 of the top Nano Banana trends of 2026",
-      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
-      "company": "google",
       "date": "2026-12-11",
       "relatedId": null
     },
@@ -208,13 +194,6 @@
       "relatedId": null
     },
     {
-      "title": "Bringing QuickBooks Financial Platform into Claude",
-      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-      "company": "anthropic",
-      "date": "2026-12-08",
-      "relatedId": null
-    },
-    {
       "title": "Centralized Management is out of beta.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-08",
       "company": "anthropic",
@@ -282,19 +261,99 @@
   "updated": [],
   "skipped": [
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "reason": "고객 사례"
+      "title": "Feature · Model: gpt-6.3-astra · API: v1/responses · API: v1/chat/completions",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "reason": "세부 API 가용성 정보 - [0]의 주요 소식에 포함 가능"
     },
     {
-      "title": "14 of the top Nano Banana trends of 2026",
-      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
-      "reason": "트렌드 마케팅 글"
+      "title": "Feature · Model: gpt-6.3-astra · API: v1/responses",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "reason": "같은 모델의 세부 기능(video_read) - [0]에 통합 가능"
     },
     {
-      "title": "Bringing QuickBooks Financial Platform into Claude",
-      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-      "reason": "기업 파트너십"
+      "title": "Feature · Model: gpt-6.3-astra · API: v1/responses",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "reason": "같은 모델의 세부 기능(persistent reasoning) - [0]에 통합 가능"
+    },
+    {
+      "title": "Feature · Model: gpt-6.3-astra-healthcare · Model: gpt-6.1-terra-healthcare · Model: gpt-6-luna-healthcare · API: v1/responses",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "reason": "기존 healthcare 항목(2026-11-24)의 업데이트 - [0] 모델 출시에 포함 가능"
+    },
+    {
+      "title": "Feature · API: v1/organization/text_watermarking · API: v1/organization/projects/{project_id}/text_watermarking",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "reason": "Admin API 세부 기능(text watermarking) - 조직 관리 기능이고 주요 대면 기능 아님"
+    },
+    {
+      "title": "The Compliance API can delete projects in the new projects experience and their files.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-11",
+      "reason": "Compliance API 세부 기능 - 조직 운영 기능으로 너무 세부적"
+    },
+    {
+      "title": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-10",
+      "reason": "Admin API 세부 기능(project tags) - 조직 관리 기능"
+    },
+    {
+      "title": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-10",
+      "reason": "API 로깅 세부 사항 - 개발 기술 변경으로 주요 기능이 아님"
+    },
+    {
+      "title": "We’ve added permission policies to custom tools in Claude Managed Agents.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "reason": "Claude Managed Agents 세부 기능(permission policies) - 기존 항목의 사소한 업데이트"
+    },
+    {
+      "title": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "reason": "Admin API 보안 기능(IP allowlist) - 조직 관리 기능"
+    },
+    {
+      "title": "We’ve launched async tools in beta for Claude Managed Agents.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "reason": "[20] Messages API async tools의 Managed Agents 버전 - 세부 적용 사례"
+    },
+    {
+      "title": "Security center is out of beta for Claude Enterprise organizations.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "reason": "보안 기능 GA(Security center) - 조직 운영 기능"
+    },
+    {
+      "title": "You can now pause an agent in self-hosted Claude Managed Agents.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "reason": "Managed Agents 운영 기능(agent pause) - 너무 세부적인 운영 기능"
+    },
+    {
+      "title": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "reason": "보안 인증 기능(workload authorization) - 조직 기술 세부사항"
+    },
+    {
+      "title": "Claude Tag is now generally available in Slack",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "reason": "사이트에 이미 있는 항목 - claude-tag-generally-available-in-slack"
+    },
+    {
+      "title": "Centralized Management is out of beta.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-08",
+      "reason": "기업 기능 GA(Centralized Management) - 조직 관리 기능"
+    },
+    {
+      "title": "Compliance API keys restricted to one organization can read more of the Activity Feed.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-08",
+      "reason": "Compliance API 세부 개선 - 조직 로깅 기능"
+    },
+    {
+      "title": "We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-08",
+      "reason": "Claude API 보안 기능(workload authorization) - 조직 기술 세부사항"
+    },
+    {
+      "title": "The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03",
+      "reason": "Compliance API 세부 기능 - 조직 모니터링 기능"
     }
   ],
   "failed": [
@@ -303,33 +362,38 @@
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-11",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
-  "guardNotes": {},
+  "guardNotes": {
+    "gpt-6-3-astra": [
+      "핵심 수치 'ChatGPT 사용량: 3배' 원문에서 확인 안 됨 → 제외"
+    ],
+    "gemini-4-prompt-caching-pricing": [
+      "핵심 수치 '캐시 쓰기 비용: 1.25배' 원문에서 확인 안 됨 → 제외"
+    ],
+    "google-antigravity-looker-plugin": [
+      "핵심 수치 '핵심 작업 흐름: 5가지' 원문에서 확인 안 됨 → 제외",
+      "핵심 수치 '설치 절차: 3단계' 원문에서 확인 안 됨 → 제외"
+    ]
+  },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
-  "styleNotes": {
-    "openai-persistent-reasoning": [
-      "문체 수정: cautions.0",
-      "문체 수정: tips.0.body",
-      "문체 수정: tips.2.body"
-    ]
-  },
+  "styleNotes": {},
   "techLinks": [],
   "retired": []
 }
