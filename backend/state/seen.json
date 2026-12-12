@@ -7,6 +7,11 @@
     "https://claude.com/resources/articles/async-tools": 2,
     "https://claude.com/resources/articles/claude-duet-waitlist-lifted": 2,
     "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin": 2,
+    "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
+    "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
+    "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
+    "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
+    "https://openai.com/index/introducing-gpt-6-3-astra": 1,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-44294c0c": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
@@ -999,6 +1004,14 @@
       "status": "skipped",
       "title": "How Gemini is changing the game for Golden State's organization and fans."
     },
+    "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026": {
+      "checkedAt": "2026-12-12",
+      "company": "google",
+      "date": "2026-12-11",
+      "reason": "트렌드 마케팅 글",
+      "status": "skipped",
+      "title": "14 of the top Nano Banana trends of 2026"
+    },
     "https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini": {
       "checkedAt": "2026-10-20",
       "company": "google",
@@ -1400,6 +1413,14 @@
       "id": "claude-personal-finance",
       "status": "added",
       "title": "Introducing Personal Finance in Claude"
+    },
+    "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
+      "checkedAt": "2026-12-12",
+      "company": "anthropic",
+      "date": "2026-12-08",
+      "reason": "기업 파트너십",
+      "status": "skipped",
+      "title": "Bringing QuickBooks Financial Platform into Claude"
     },
     "https://claude.com/resources/articles/j-crew-style-advisor-with-claude": {
       "checkedAt": "2026-11-13",
@@ -3059,6 +3080,14 @@
       "reason": "Momentic이 OpenAI 모델(GPT-6.2 Sol, GPT-6 Luna)을 사용하는 고객 사례로, 판단 기준의 제외 항목에 해당합니다.",
       "status": "skipped",
       "title": "Momentic builds software tests that adapt as products change"
+    },
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": {
+      "checkedAt": "2026-12-12",
+      "company": "openai",
+      "date": "2026-12-11",
+      "reason": "고객 사례",
+      "status": "skipped",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
     },
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
       "checkedAt": "2026-12-10",
