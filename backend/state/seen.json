@@ -1,16 +1,14 @@
 {
   "attempts": {
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-2583b29c": 2,
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-2aa3eaf0": 1,
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-8d4c7482": 1,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-2aa3eaf0": 2,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-8d4c7482": 2,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
-    "https://claude.com/resources/articles/async-tools": 2,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
     "https://openai.com/index/terminal-x": 1,
-    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-44294c0c": 1,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-44294c0c": 2,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1
   },
@@ -182,6 +180,14 @@
       "reason": "Nano Banana 3 중복 - 같은 모델에 대한 [14]와 중복된 API 문서 소식",
       "status": "skipped",
       "title": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA):Released Gemini Nano Banana 3(gemini-nano-banana-3) on the paid tier (no Free tier)for image generation and editing with theInterac"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-2583b29c": {
+      "checkedAt": "2026-12-14",
+      "company": "google",
+      "date": "2026-12-10",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Gemini Omni 1.1 Flash deprecation: gemini-omni-1.1-flash isdeprecated and is no longer available to select in Google AI Studio."
     },
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-11-b920ea94": {
       "checkedAt": "2026-12-13",
@@ -921,6 +927,14 @@
       "status": "added",
       "title": "Build and manage Connected Apps in one place"
     },
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+      "checkedAt": "2026-12-14",
+      "company": "google",
+      "date": "2026-12-09",
+      "reason": "Google AI Ultra 요금제를 제3자 개발 도구에서 사용 가능하게 하는 마케팅/파트너십 공지 → 요금제·광고 사업 공지로 제외",
+      "status": "skipped",
+      "title": "Try your Google AI Ultra plan in eligible coding agents"
+    },
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": {
       "checkedAt": "2026-12-01",
       "company": "google",
@@ -1162,6 +1176,14 @@
       "reason": "Asana의 human-agent 팀 구축 경험. 고객 사례로 판단 기준의 제외 대상.",
       "status": "skipped",
       "title": "Agents you can coach: how Asana builds human-agent teams with Claude"
+    },
+    "https://claude.com/resources/articles/async-tools": {
+      "checkedAt": "2026-12-14",
+      "company": "anthropic",
+      "date": "2026-12-09",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Keep agents working while they wait for tools"
     },
     "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop": {
       "checkedAt": "2026-10-23",
@@ -2566,6 +2588,14 @@
       "reason": "개발 프레임워크 - AI 모델 사용과 무관한 배포 도구(AX) 소식",
       "status": "skipped",
       "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX"
+    },
+    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": {
+      "checkedAt": "2026-12-14",
+      "company": "google",
+      "date": "2026-12-08",
+      "reason": "Gemini Enterprise 에이전트 접근 보안을 위한 Cloud IAM 구성 등 인프라·배포 관련 기술 문서 → AI 모델 사용 방식과 무관한 인프라 글로 제외",
+      "status": "skipped",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents"
     },
     "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection": {
       "checkedAt": "2026-11-17",
