@@ -2,16 +2,17 @@
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 1,
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 2,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
-    "https://claude.com/resources/articles/auto-model-router": 1,
-    "https://claude.com/resources/articles/make-widgets": 1,
+    "https://claude.com/resources/articles/auto-model-router": 2,
+    "https://claude.com/resources/articles/make-widgets": 2,
+    "https://claude.com/resources/articles/salesforce-in-claude": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
-    "https://openai.com/index/meet-skydive": 1,
+    "https://openai.com/index/meet-skydive": 2,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1
@@ -1909,6 +1910,14 @@
       "status": "skipped",
       "title": "How Visko streams real-time world models on Google Cloud TPUs"
     },
+    "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke": {
+      "checkedAt": "2026-12-16",
+      "company": "google",
+      "date": "2026-12-15",
+      "reason": "Snap의 머신러닝 최적화 고객 사례 연구. AI 모델 출시나 기능과 무관한 비즈니스 사례.",
+      "status": "skipped",
+      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs"
+    },
     "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it": {
       "checkedAt": "2026-12-15",
       "company": "google",
@@ -1972,6 +1981,14 @@
       "reason": "개발 프레임워크·인프라 글. API 키 관리는 AI 모델을 쓰는 방식과 무관한 개발 도구 설정에 해당.",
       "status": "skipped",
       "title": "Ultimate guide for fixing your team’s API keys"
+    },
+    "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli": {
+      "checkedAt": "2026-12-16",
+      "company": "google",
+      "date": "2026-12-15",
+      "reason": "Google Agents CLI의 개발 프레임워크 템플릿 지원. AI 모델을 쓰는 방식과 무관한 개발 도구 업데이트.",
+      "status": "skipped",
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI"
     },
     "https://cloud.google.com/blog/topics/healthcare-life-sciences/architecting-scalable-agentic-biotech-workloads": {
       "checkedAt": "2026-10-17",
@@ -3655,6 +3672,14 @@
       "reason": "모델 출시와 무관한 보안 보고서",
       "status": "skipped",
       "title": "Disrupting a coordinated model-distillation campaign"
+    },
+    "https://openai.com/index/enterprise-ai-in-2027": {
+      "checkedAt": "2026-12-16",
+      "company": "openai",
+      "date": "2026-12-15",
+      "reason": "엔터프라이즈 AI 사용 현황과 2027년 비즈니스 전략에 관한 보고서. 새 모델, 기능 출시나 활용 팁이 아닌 일반 비즈니스 인사이트로 제외 기준에 해당.",
+      "status": "skipped",
+      "title": "AI use is accelerating. So is the gap between companies."
     },
     "https://openai.com/index/expanding-ai-access-california-government": {
       "checkedAt": "2026-12-05",

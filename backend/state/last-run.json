@@ -1,48 +1,41 @@
 {
-  "startedAt": "2026-12-15T19:09:22+09:00",
+  "startedAt": "2026-12-16T02:11:02+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2902,
+  "entries": 2905,
   "candidates": [
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "company": "openai",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "Bringing Salesforce into Claude",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "company": "google",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "company": "google",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
     {
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "company": "openai",
-      "date": "2026-12-14",
-      "relatedId": null
-    },
-    {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "company": "openai",
-      "date": "2026-12-14",
-      "relatedId": null
-    },
-    {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "company": "openai",
-      "date": "2026-12-14",
-      "relatedId": null
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "company": "openai",
-      "date": "2026-12-14",
-      "relatedId": null
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "company": "openai",
-      "date": "2026-12-14",
-      "relatedId": "decisions-api"
-    },
-    {
-      "title": "Introducing the reseller program for the Claude Partner Network",
-      "url": "https://claude.com/resources/articles/introducing-reseller-program",
-      "company": "anthropic",
       "date": "2026-12-14",
       "relatedId": null
     },
@@ -52,13 +45,6 @@
       "company": "anthropic",
       "date": "2026-12-14",
       "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
-    },
-    {
-      "title": "Don't let infrastructure slow down your agent build",
-      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-      "company": "anthropic",
-      "date": "2026-12-14",
-      "relatedId": null
     },
     {
       "title": "Make your own phone widgets with Claude",
@@ -80,20 +66,6 @@
       "company": "google",
       "date": "2026-12-14",
       "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
-      "company": "google",
-      "date": "2026-12-14",
-      "relatedId": "gemini-agent-global-rollout"
-    },
-    {
-      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
-      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
-      "company": "google",
-      "date": "2026-12-14",
-      "relatedId": null
     },
     {
       "title": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.",
@@ -152,13 +124,6 @@
       "relatedId": null
     },
     {
-      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
-      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
-      "company": "google",
-      "date": "2026-12-14",
-      "relatedId": null
-    },
-    {
       "title": "Bringing Health AI to the Edge with MedGemma 2",
       "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
       "company": "google",
@@ -170,52 +135,26 @@
   "updated": [],
   "skipped": [
     {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "reason": "정책·규제 관련 글, AI 모델 사용 방식과 무관"
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "reason": "엔터프라이즈 AI 사용 현황과 2027년 비즈니스 전략에 관한 보고서. 새 모델, 기능 출시나 활용 팁이 아닌 일반 비즈니스 인사이트로 제외 기준에 해당."
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "reason": "고객 사례(MIXI)"
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "reason": "Google Agents CLI의 개발 프레임워크 템플릿 지원. AI 모델을 쓰는 방식과 무관한 개발 도구 업데이트."
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "reason": "고객 사례(CodeRabbit)"
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "reason": "고객 사례(Ollive AI)"
-    },
-    {
-      "title": "Introducing the reseller program for the Claude Partner Network",
-      "url": "https://claude.com/resources/articles/introducing-reseller-program",
-      "reason": "파트너십·영업 공지(reseller program)"
-    },
-    {
-      "title": "Don't let infrastructure slow down your agent build",
-      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-      "reason": "인프라 가이드, 특정 제품·기능 미지정"
-    },
-    {
-      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
-      "reason": "고객 사례(Pyl.Tech)"
-    },
-    {
-      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
-      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
-      "reason": "일반적인 에이전트 설계 원칙, 특정 모델·도구의 활용 팁 아님"
-    },
-    {
-      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
-      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
-      "reason": "아키텍처·연구 소식, 사용자가 직접 따라 할 수 있는 팁 아님"
+      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "reason": "Snap의 머신러닝 최적화 고객 사례 연구. AI 모델 출시나 기능과 무관한 비즈니스 사례."
     }
   ],
   "failed": [
+    {
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
     {
       "url": "https://openai.com/index/meet-skydive",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
@@ -231,60 +170,27 @@
     {
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
+    "salesforce-in-claude": [
+      "핵심 수치 '커넥터: 2개' 원문에서 확인 안 됨 → 제외"
+    ],
     "claude-enterprise-model-router": [
-      "핵심 수치 '라우팅 대상 모델: 3개' 원문에서 확인 안 됨 → 제외"
+      "핵심 수치 '자동 선택 대상 모델: 3개' 원문에서 확인 안 됨 → 제외"
     ],
     "claude-phone-widgets": [
-      "핵심 수치 '갱신 중단 조건: 7일' 원문에서 확인 안 됨 → 제외",
-      "핵심 수치 '위젯당 연결 앱: 1개' 원문에서 확인 안 됨 → 제외"
-    ],
-    "gemini-new-agent-tab": [
-      "핵심 수치 '지원 환경: 5곳' 원문에서 확인 안 됨 → 제외"
-    ],
-    "gemini-live-agent-upgrade": [
-      "핵심 수치 '하루 Gemini Live 사용자: 2배' 원문에서 확인 안 됨 → 제외"
+      "핵심 수치 '갱신 일시 중지: 7일' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "chatgpt-skydive": [
-      "문체 수정: tips.0.body",
-      "문체 수정: tips.1.body",
-      "문체 수정: cautions.2"
-    ],
-    "claude-enterprise-model-router": [
-      "문체 수정: changes.3",
-      "문체 수정: availability.1",
-      "문체 수정: cautions.0",
-      "문체 수정: tips.1.body",
-      "문체 수정: tips.2.body"
-    ],
     "claude-phone-widgets": [
-      "문체 수정: changes.1",
-      "문체 수정: changes.2",
-      "문체 수정: cautions.2",
-      "문체 수정: tips.0.body"
-    ],
-    "gemini-new-agent-tab": [
       "문체 수정: tldr",
-      "문체 수정: changes.5",
-      "문체 수정: availability.0",
-      "문체 수정: cautions.0",
-      "문체 수정: tips.2.body"
-    ],
-    "gemini-live-agent-upgrade": [
-      "문체 수정: tips.0.body",
-      "문체 수정: tips.1.body",
-      "문체 수정: cautions.2"
+      "문체 수정: availability.1",
+      "문체 수정: cautions.0"
     ]
   },
   "techLinks": [],
