@@ -2,11 +2,16 @@
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 1,
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
+    "https://claude.com/resources/articles/auto-model-router": 1,
+    "https://claude.com/resources/articles/make-widgets": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
+    "https://openai.com/index/meet-skydive": 1,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1
@@ -1360,6 +1365,14 @@
       "status": "skipped",
       "title": "Build live dashboards and animate explainers with Claude"
     },
+    "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
+      "checkedAt": "2026-12-15",
+      "company": "anthropic",
+      "date": "2026-12-14",
+      "reason": "인프라 가이드, 특정 제품·기능 미지정",
+      "status": "skipped",
+      "title": "Don't let infrastructure slow down your agent build"
+    },
     "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
       "checkedAt": "2026-11-24",
       "company": "anthropic",
@@ -1479,6 +1492,14 @@
       "id": "claude-personal-finance",
       "status": "added",
       "title": "Introducing Personal Finance in Claude"
+    },
+    "https://claude.com/resources/articles/introducing-reseller-program": {
+      "checkedAt": "2026-12-15",
+      "company": "anthropic",
+      "date": "2026-12-14",
+      "reason": "파트너십·영업 공지(reseller program)",
+      "status": "skipped",
+      "title": "Introducing the reseller program for the Claude Partner Network"
     },
     "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
       "checkedAt": "2026-12-12",
@@ -1720,6 +1741,14 @@
       "status": "skipped",
       "title": "Google named a Leader in the 2026 IDC MarketScape for Agentic AI Platforms"
     },
+    "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent": {
+      "checkedAt": "2026-12-15",
+      "company": "google",
+      "date": "2026-12-14",
+      "reason": "고객 사례(Pyl.Tech)",
+      "status": "skipped",
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent"
+    },
     "https://cloud.google.com/blog/products/ai-machine-learning/introducing-physical-engineerings-last-exam-for-agents": {
       "checkedAt": "2026-11-04",
       "company": "google",
@@ -1879,6 +1908,14 @@
       "reason": "고객 사례",
       "status": "skipped",
       "title": "How Visko streams real-time world models on Google Cloud TPUs"
+    },
+    "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it": {
+      "checkedAt": "2026-12-15",
+      "company": "google",
+      "date": "2026-12-14",
+      "reason": "일반적인 에이전트 설계 원칙, 특정 모델·도구의 활용 팁 아님",
+      "status": "skipped",
+      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it"
     },
     "https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data": {
       "checkedAt": "2026-11-20",
@@ -2353,6 +2390,14 @@
       "id": "google-semantic-governance-policies",
       "status": "added",
       "title": "Check what your AI agents do before they do it, with Semantic governance policies"
+    },
+    "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog": {
+      "checkedAt": "2026-12-15",
+      "company": "google",
+      "date": "2026-12-14",
+      "reason": "아키텍처·연구 소식, 사용자가 직접 따라 할 수 있는 팁 아님",
+      "status": "skipped",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog"
     },
     "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels": {
       "checkedAt": "2026-11-04",
@@ -3155,6 +3200,14 @@
       "status": "skipped",
       "title": "Clay helps sales teams win with Codex and ChatGPT"
     },
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+      "checkedAt": "2026-12-15",
+      "company": "openai",
+      "date": "2026-12-14",
+      "reason": "고객 사례(CodeRabbit)",
+      "status": "skipped",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex"
+    },
     "https://openai.com/business/customer-stories/gondola": {
       "checkedAt": "2026-11-13",
       "company": "openai",
@@ -3195,6 +3248,14 @@
       "status": "skipped",
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
     },
+    "https://openai.com/business/customer-stories/mixi-codex": {
+      "checkedAt": "2026-12-15",
+      "company": "openai",
+      "date": "2026-12-14",
+      "reason": "고객 사례(MIXI)",
+      "status": "skipped",
+      "title": "How teams across MIXI build software with Codex"
+    },
     "https://openai.com/business/customer-stories/momentic": {
       "checkedAt": "2026-12-04",
       "company": "openai",
@@ -3210,6 +3271,14 @@
       "reason": "고객 사례",
       "status": "skipped",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+    },
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+      "checkedAt": "2026-12-15",
+      "company": "openai",
+      "date": "2026-12-14",
+      "reason": "고객 사례(Ollive AI)",
+      "status": "skipped",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex"
     },
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
       "checkedAt": "2026-12-10",
@@ -3802,6 +3871,14 @@
       "reason": "고객 사례",
       "status": "skipped",
       "title": "How invideo improves color grading 3x with GPT‑6 Astra"
+    },
+    "https://openai.com/index/is-insurance-the-answer": {
+      "checkedAt": "2026-12-15",
+      "company": "openai",
+      "date": "2026-12-14",
+      "reason": "정책·규제 관련 글, AI 모델 사용 방식과 무관",
+      "status": "skipped",
+      "title": "Is insurance the answer?"
     },
     "https://openai.com/index/jump-trading": {
       "checkedAt": "2026-10-07",

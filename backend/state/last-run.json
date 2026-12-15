@@ -1,28 +1,112 @@
 {
-  "startedAt": "2026-12-14T12:51:42+09:00",
+  "startedAt": "2026-12-15T19:09:22+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2891,
+  "entries": 2902,
   "candidates": [
     {
-      "title": "Gemini Transcribe 1 (gemini-transcribe-1): Released",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10",
-      "company": "google",
-      "date": "2026-12-10",
-      "relatedId": "gemini-app-resume-update"
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "company": "openai",
+      "date": "2026-12-14",
+      "relatedId": null
     },
     {
-      "title": "Gemini Transcribe Live 1 (gemini-transcribe-live-1): Released",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10",
-      "company": "google",
-      "date": "2026-12-10",
-      "relatedId": "gemini-app-resume-update"
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "company": "openai",
+      "date": "2026-12-14",
+      "relatedId": null
     },
     {
-      "title": "We’ve launched async tools on the Messages API.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "company": "openai",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "company": "openai",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "company": "openai",
+      "date": "2026-12-14",
+      "relatedId": "decisions-api"
+    },
+    {
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
       "company": "anthropic",
-      "date": "2026-12-09",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
+      "title": "Introducing a model router for Claude Enterprise",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "company": "anthropic",
+      "date": "2026-12-14",
+      "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
+    },
+    {
+      "title": "Don't let infrastructure slow down your agent build",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "company": "anthropic",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
+      "title": "Make your own phone widgets with Claude",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "company": "anthropic",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "company": "google",
+      "date": "2026-12-14",
+      "relatedId": "gemini-agent-global-rollout"
+    },
+    {
+      "title": "The biggest upgrade to Gemini Live yet",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "company": "google",
+      "date": "2026-12-14",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+      "company": "google",
+      "date": "2026-12-14",
+      "relatedId": "gemini-agent-global-rollout"
+    },
+    {
+      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+      "company": "google",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
+      "title": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-14",
+      "company": "anthropic",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
+      "title": "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-10",
+      "company": "anthropic",
+      "date": "2026-12-10",
       "relatedId": null
     },
     {
@@ -47,11 +131,32 @@
       "relatedId": null
     },
     {
+      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
+      "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "company": "openai",
+      "date": "2026-12-13",
+      "relatedId": null
+    },
+    {
       "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
       "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
       "company": "openai",
       "date": "2026-12-11",
       "relatedId": "openai-gpt-live-regional-accents-prompting"
+    },
+    {
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "company": "google",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "company": "google",
+      "date": "2026-12-14",
+      "relatedId": null
     },
     {
       "title": "Bringing Health AI to the Edge with MedGemma 2",
@@ -63,39 +168,123 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [],
+  "skipped": [
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "reason": "정책·규제 관련 글, AI 모델 사용 방식과 무관"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "reason": "고객 사례(MIXI)"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "reason": "고객 사례(CodeRabbit)"
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "reason": "고객 사례(Ollive AI)"
+    },
+    {
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "reason": "파트너십·영업 공지(reseller program)"
+    },
+    {
+      "title": "Don't let infrastructure slow down your agent build",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "reason": "인프라 가이드, 특정 제품·기능 미지정"
+    },
+    {
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+      "reason": "고객 사례(Pyl.Tech)"
+    },
+    {
+      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+      "reason": "일반적인 에이전트 설계 원칙, 특정 모델·도구의 활용 팁 아님"
+    },
+    {
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "reason": "아키텍처·연구 소식, 사용자가 직접 따라 할 수 있는 팁 아님"
+    }
+  ],
   "failed": [
     {
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10",
+      "url": "https://openai.com/index/meet-skydive",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10",
+      "url": "https://claude.com/resources/articles/auto-model-router",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09",
+      "url": "https://claude.com/resources/articles/make-widgets",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
-  "guardNotes": {},
+  "guardNotes": {
+    "claude-enterprise-model-router": [
+      "핵심 수치 '라우팅 대상 모델: 3개' 원문에서 확인 안 됨 → 제외"
+    ],
+    "claude-phone-widgets": [
+      "핵심 수치 '갱신 중단 조건: 7일' 원문에서 확인 안 됨 → 제외",
+      "핵심 수치 '위젯당 연결 앱: 1개' 원문에서 확인 안 됨 → 제외"
+    ],
+    "gemini-new-agent-tab": [
+      "핵심 수치 '지원 환경: 5곳' 원문에서 확인 안 됨 → 제외"
+    ],
+    "gemini-live-agent-upgrade": [
+      "핵심 수치 '하루 Gemini Live 사용자: 2배' 원문에서 확인 안 됨 → 제외"
+    ]
+  },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "claude-async-tools": [
+    "chatgpt-skydive": [
+      "문체 수정: tips.0.body",
+      "문체 수정: tips.1.body",
+      "문체 수정: cautions.2"
+    ],
+    "claude-enterprise-model-router": [
+      "문체 수정: changes.3",
+      "문체 수정: availability.1",
+      "문체 수정: cautions.0",
+      "문체 수정: tips.1.body",
+      "문체 수정: tips.2.body"
+    ],
+    "claude-phone-widgets": [
       "문체 수정: changes.1",
-      "문체 수정: changes.5",
-      "문체 수정: availability.2",
+      "문체 수정: changes.2",
+      "문체 수정: cautions.2",
       "문체 수정: tips.0.body"
+    ],
+    "gemini-new-agent-tab": [
+      "문체 수정: tldr",
+      "문체 수정: changes.5",
+      "문체 수정: availability.0",
+      "문체 수정: cautions.0",
+      "문체 수정: tips.2.body"
+    ],
+    "gemini-live-agent-upgrade": [
+      "문체 수정: tips.0.body",
+      "문체 수정: tips.1.body",
+      "문체 수정: cautions.2"
     ]
   },
   "techLinks": [],
