@@ -1,13 +1,17 @@
 {
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 2,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
+    "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
     "https://claude.com/resources/articles/make-widgets": 2,
-    "https://claude.com/resources/articles/salesforce-in-claude": 1,
+    "https://claude.com/resources/articles/salesforce-in-claude": 2,
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
@@ -511,6 +515,14 @@
       "status": "old",
       "title": "Detecting and countering malicious uses of Claude"
     },
+    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+      "checkedAt": "2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "reason": "정책·보안 보고서 - 모델 사용과 무관한 보안 사건",
+      "status": "skipped",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+    },
     "https://anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
       "checkedAt": "2026-10-23",
       "company": "anthropic",
@@ -763,6 +775,14 @@
       "reason": "벤치마크 발표로 모델 사용과 직접 무관한 연구입니다.",
       "status": "skipped",
       "title": "Introducing the Multimodal Knowledge Agent benchmark"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
+      "checkedAt": "2026-12-16",
+      "company": "google",
+      "date": "2026-12-15",
+      "reason": "고객 사례 (과학자 사용 사례)",
+      "status": "skipped",
+      "title": "How Gemini 4 is helping scientists accelerate their research"
     },
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3": {
       "checkedAt": "2026-12-10",
@@ -2150,6 +2170,14 @@
       "status": "skipped",
       "title": "Genie 4: A new generation of world simulation"
     },
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+      "checkedAt": "2026-12-16",
+      "company": "google",
+      "date": "2026-12-15",
+      "reason": "고객 사례 (과학자 사용 사례)",
+      "status": "skipped",
+      "title": "How Gemini 4 is helping scientists accelerate their research"
+    },
     "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
       "checkedAt": "2026-11-26",
       "company": "google",
@@ -2979,6 +3007,14 @@
       "status": "skipped",
       "title": "Build a retro handheld game with Codex and ModRetro Chromatic"
     },
+    "https://developers.openai.com/blog/building-afterlight-with-astra": {
+      "checkedAt": "2026-12-16",
+      "company": "openai",
+      "date": "2026-12-13",
+      "reason": "고객 사례 (photorealistic 게임 개발)",
+      "status": "skipped",
+      "title": "Building a photorealistic browser game with GPT-6.3 Astra"
+    },
     "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma": {
       "checkedAt": "2026-10-03",
       "company": "openai",
@@ -3264,6 +3300,14 @@
       "reason": "고객 사례(customer story)로, 기업 파트너십을 다룬 글입니다. 판단 기준의 제외 항목에 해당합니다.",
       "status": "skipped",
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+    },
+    "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+      "checkedAt": "2026-12-16",
+      "company": "openai",
+      "date": "2026-12-15",
+      "reason": "고객 사례 (Meesho 기업 파트너십)",
+      "status": "skipped",
+      "title": "How Meesho lets AI clear low-risk pull requests"
     },
     "https://openai.com/business/customer-stories/mixi-codex": {
       "checkedAt": "2026-12-15",
@@ -3672,6 +3716,14 @@
       "reason": "모델 출시와 무관한 보안 보고서",
       "status": "skipped",
       "title": "Disrupting a coordinated model-distillation campaign"
+    },
+    "https://openai.com/index/dynamic-weird-machine-programming": {
+      "checkedAt": "2026-12-16",
+      "company": "openai",
+      "date": "2026-12-15",
+      "reason": "모델 출시와 무관한 보안 연구 보고서",
+      "status": "skipped",
+      "title": "Dynamic Weird Machine Programming"
     },
     "https://openai.com/index/enterprise-ai-in-2027": {
       "checkedAt": "2026-12-16",
@@ -4824,6 +4876,46 @@
       "reason": "Compliance API 세부 기능 - 조직 운영 기능으로 너무 세부적",
       "status": "skipped",
       "title": "The Compliance API can delete projects in the new projects experience and their files."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15-215bcc3a": {
+      "checkedAt": "2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "reason": "API 모니터링 기능 세부사항 확장 - 인프라",
+      "status": "skipped",
+      "title": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15-33264e80": {
+      "checkedAt": "2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "reason": "API 샌드박스 보안 정책 변경 - 인프라",
+      "status": "skipped",
+      "title": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15-aad6ce1e": {
+      "checkedAt": "2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "reason": "API 모니터링 기능 세부사항 확장 - 인프라",
+      "status": "skipped",
+      "title": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-505842e2": {
+      "checkedAt": "2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "reason": "API 모니터링 도구의 세부 기능 확장 - 인프라",
+      "status": "skipped",
+      "title": "API tracing now covers the advisor tool’s calls to its model."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-b0a2136d": {
+      "checkedAt": "2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "reason": "API 모니터링 도구의 세부 기능 확장 - 인프라",
+      "status": "skipped",
+      "title": "API tracing now covers compactions in Managed Agents sessions."
     }
   }
 }

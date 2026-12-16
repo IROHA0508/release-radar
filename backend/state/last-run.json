@@ -1,13 +1,62 @@
 {
-  "startedAt": "2026-12-16T02:11:02+09:00",
+  "startedAt": "2026-12-16T14:59:58+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2905,
+  "entries": 2921,
   "candidates": [
     {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "API tracing now covers the advisor tool’s calls to its model.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "relatedId": null
+    },
+    {
+      "title": "API tracing now covers compactions in Managed Agents sessions.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "relatedId": null
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "company": "openai",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "company": "openai",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "company": "google",
+      "date": "2026-12-15",
+      "relatedId": "gemini-decision"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "company": "google",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "company": "google",
+      "date": "2026-12-15",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Making Claude Science easier to use and share",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "company": "anthropic",
       "date": "2026-12-15",
       "relatedId": null
     },
@@ -19,15 +68,57 @@
       "relatedId": null
     },
     {
-      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "company": "google",
       "date": "2026-12-15",
       "relatedId": null
     },
     {
-      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
-      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "title": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "API tracing is now available on Claude Models on Google Cloud (Anthropic managed).",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "Gemini Decision 2 (gemini-decision-2): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
+      "company": "google",
+      "date": "2026-12-15",
+      "relatedId": "gemini-decision"
+    },
+    {
+      "title": "Lyria 4 (lyria-4) generally available (GA): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
+      "company": "google",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "Lyria RealTime shutdown: As announced on",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
       "company": "google",
       "date": "2026-12-15",
       "relatedId": null
@@ -103,6 +194,13 @@
       "relatedId": null
     },
     {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
       "title": "Building a photorealistic browser game with GPT-6.3 Astra",
       "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
       "company": "openai",
@@ -115,6 +213,13 @@
       "company": "openai",
       "date": "2026-12-11",
       "relatedId": "openai-gpt-live-regional-accents-prompting"
+    },
+    {
+      "title": "Google AI Studio: Publish more, see your data, track usage",
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "company": "google",
+      "date": "2026-12-15",
+      "relatedId": null
     },
     {
       "title": "Tuning evaluation metrics to your agent's domain",
@@ -135,62 +240,109 @@
   "updated": [],
   "skipped": [
     {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "reason": "엔터프라이즈 AI 사용 현황과 2027년 비즈니스 전략에 관한 보고서. 새 모델, 기능 출시나 활용 팁이 아닌 일반 비즈니스 인사이트로 제외 기준에 해당."
+      "title": "API tracing now covers the advisor tool’s calls to its model.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "reason": "API 모니터링 도구의 세부 기능 확장 - 인프라"
     },
     {
-      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
-      "reason": "Google Agents CLI의 개발 프레임워크 템플릿 지원. AI 모델을 쓰는 방식과 무관한 개발 도구 업데이트."
+      "title": "API tracing now covers compactions in Managed Agents sessions.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "reason": "API 모니터링 도구의 세부 기능 확장 - 인프라"
     },
     {
-      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
-      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
-      "reason": "Snap의 머신러닝 최적화 고객 사례 연구. AI 모델 출시나 기능과 무관한 비즈니스 사례."
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "reason": "모델 출시와 무관한 보안 연구 보고서"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "reason": "고객 사례 (Meesho 기업 파트너십)"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "reason": "고객 사례 (과학자 사용 사례)"
+    },
+    {
+      "title": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
+      "reason": "API 샌드박스 보안 정책 변경 - 인프라"
+    },
+    {
+      "title": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
+      "reason": "API 모니터링 기능 세부사항 확장 - 인프라"
+    },
+    {
+      "title": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
+      "reason": "API 모니터링 기능 세부사항 확장 - 인프라"
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "reason": "정책·보안 보고서 - 모델 사용과 무관한 보안 사건"
+    },
+    {
+      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
+      "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "reason": "고객 사례 (photorealistic 게임 개발)"
     }
   ],
   "failed": [
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
     {
       "url": "https://claude.com/resources/articles/salesforce-in-claude",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://openai.com/index/meet-skydive",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://claude.com/resources/articles/auto-model-router",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://claude.com/resources/articles/make-widgets",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
+    "lyria-4": [
+      "핵심 수치 '가사 번역 언어: 6개' 원문에서 확인 안 됨 → 제외"
+    ],
+    "claude-science-in-claude": [
+      "핵심 수치 '물리 산란 진폭 계산: 9-loop' 원문에서 확인 안 됨 → 제외",
+      "도식 '요금제별 독립 앱 종료일과 작업 옮기기'의 숫자 ['12', '12', '01'] 원문에서 확인 안 됨 → 도식 제외"
+    ],
     "salesforce-in-claude": [
       "핵심 수치 '커넥터: 2개' 원문에서 확인 안 됨 → 제외"
     ],
-    "claude-enterprise-model-router": [
-      "핵심 수치 '자동 선택 대상 모델: 3개' 원문에서 확인 안 됨 → 제외"
-    ],
-    "claude-phone-widgets": [
-      "핵심 수치 '갱신 일시 중지: 7일' 원문에서 확인 안 됨 → 제외"
+    "google-flow-agent-preview": [
+      "핵심 수치 '사고 모드: 2가지' 원문에서 확인 안 됨 → 제외",
+      "핵심 수치 '내보내기 비율: 3가지' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "claude-phone-widgets": [
+    "lyria-4": [
       "문체 수정: tldr",
+      "문체 수정: changes.4",
       "문체 수정: availability.1",
       "문체 수정: cautions.0"
+    ],
+    "claude-science-in-claude": [
+      "문체 수정: tldr",
+      "문체 수정: changes.2",
+      "문체 수정: changes.3",
+      "문체 수정: tips.1.body"
     ]
   },
   "techLinks": [],
