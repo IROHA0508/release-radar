@@ -2,13 +2,18 @@
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 2,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
+    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": 1,
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account": 1,
+    "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": 1,
     "https://claude.com/resources/articles/make-widgets": 2,
     "https://claude.com/resources/articles/salesforce-in-claude": 2,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
@@ -221,6 +226,46 @@
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
       "status": "failed",
       "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-655bca4a": {
+      "checkedAt": "2026-12-17",
+      "company": "google",
+      "date": "2026-12-15",
+      "reason": "[16]과 같은 발표의 API 문서 변경 로그(중복)",
+      "status": "skipped",
+      "title": "Lyria 4 (lyria-4) generally available (GA): Released"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-bb744c6a": {
+      "checkedAt": "2026-12-17",
+      "company": "google",
+      "date": "2026-12-15",
+      "reason": "[15]와 같은 발표의 API 문서 변경 로그(중복)",
+      "status": "skipped",
+      "title": "Gemini Decision 2 (gemini-decision-2): Released"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-3225f2a3": {
+      "checkedAt": "2026-12-17",
+      "company": "google",
+      "date": "2026-12-16",
+      "reason": "[1]과 같은 발표의 API 문서 변경 로그(중복)",
+      "status": "skipped",
+      "title": "Gemini Live 1 (gemini-live-1) generally available (GA): Released"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-52dd26b2": {
+      "checkedAt": "2026-12-17",
+      "company": "google",
+      "date": "2026-12-16",
+      "reason": "[1]과 같은 발표의 API 문서 변경 로그(중복)",
+      "status": "skipped",
+      "title": "Live Interactions API (WebRTC and WebSocket): Added real-time WebRTC"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-90106bc7": {
+      "checkedAt": "2026-12-17",
+      "company": "google",
+      "date": "2026-12-16",
+      "reason": "[1]과 같은 발표의 API 문서 변경 로그(중복)",
+      "status": "skipped",
+      "title": "Gemini Live Duplex 1 (gemini-live-duplex-1): Released"
     },
     "https://anthropic.com/claude-corps": {
       "checkedAt": "2026-10-03",
@@ -601,6 +646,14 @@
       "date": "2024-06-05",
       "status": "old",
       "title": "Introducing Claude to Canada"
+    },
+    "https://anthropic.com/news/model-hardware-standard-arm": {
+      "checkedAt": "2026-12-17",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "reason": "Arm과의 모델 하드웨어 표준 개발(AI 모델 사용과 무관한 인프라)",
+      "status": "skipped",
+      "title": "Advancing the Model Hardware Standard with Arm"
     },
     "https://anthropic.com/news/model-hardware-standard-research-preview": {
       "checkedAt": "2026-10-21",
@@ -3261,6 +3314,14 @@
       "status": "skipped",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex"
     },
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+      "checkedAt": "2026-12-17",
+      "company": "openai",
+      "date": "2026-12-16",
+      "reason": "고객 사례(Deutsche Telekom 활용 사례)로, 판단 기준의 제외 범주",
+      "status": "skipped",
+      "title": "How Deutsche Telekom turns conversation into connection"
+    },
     "https://openai.com/business/customer-stories/gondola": {
       "checkedAt": "2026-11-13",
       "company": "openai",
@@ -4916,6 +4977,14 @@
       "reason": "API 모니터링 도구의 세부 기능 확장 - 인프라",
       "status": "skipped",
       "title": "API tracing now covers compactions in Managed Agents sessions."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-c92b5667": {
+      "checkedAt": "2026-12-17",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "reason": "[9]와 같은 발표의 세부 가이드 문서(중복)",
+      "status": "skipped",
+      "title": "You can now create an app for signing in with Claude in the Claude Console without requesting access."
     }
   }
 }

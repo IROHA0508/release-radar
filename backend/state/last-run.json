@@ -1,35 +1,112 @@
 {
-  "startedAt": "2026-12-16T14:59:58+09:00",
+  "startedAt": "2026-12-17T06:13:23+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2921,
+  "entries": 2936,
   "candidates": [
     {
-      "title": "API tracing now covers the advisor tool’s calls to its model.",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "company": "openai",
+      "date": "2026-12-16",
+      "relatedId": null
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "company": "google",
+      "date": "2026-12-16",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "company": "google",
+      "date": "2026-12-16",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "How the Claude Code team uses Artifacts",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "relatedId": "claude-securing-coding-agents-guide"
+    },
+    {
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "relatedId": null
+    },
+    {
+      "title": "Advancing Claude for Microsoft 365",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "relatedId": null
+    },
+    {
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "company": "google",
+      "date": "2026-12-16",
+      "relatedId": null
+    },
+    {
+      "title": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
       "company": "anthropic",
       "date": "2026-12-16",
       "relatedId": null
     },
     {
-      "title": "API tracing now covers compactions in Managed Agents sessions.",
+      "title": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
       "company": "anthropic",
       "date": "2026-12-16",
       "relatedId": null
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "company": "openai",
-      "date": "2026-12-15",
+      "title": "We’ve launched support for signing in with Claude in beta.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-16",
       "relatedId": null
     },
     {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "company": "openai",
-      "date": "2026-12-15",
+      "title": "You can now create an app for signing in with Claude in the Claude Console without requesting access.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "relatedId": null
+    },
+    {
+      "title": "We’ve launched the Rust SDK in public beta.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "relatedId": null
+    },
+    {
+      "title": "Gemini Live 1 (gemini-live-1) generally available (GA): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16",
+      "company": "google",
+      "date": "2026-12-16",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Gemini Live Duplex 1 (gemini-live-duplex-1): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16",
+      "company": "google",
+      "date": "2026-12-16",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Live Interactions API (WebRTC and WebSocket): Added real-time WebRTC",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16",
+      "company": "google",
+      "date": "2026-12-16",
       "relatedId": null
     },
     {
@@ -45,13 +122,6 @@
       "company": "google",
       "date": "2026-12-15",
       "relatedId": null
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "company": "google",
-      "date": "2026-12-15",
-      "relatedId": "gemini-app-resume-update"
     },
     {
       "title": "Making Claude Science easier to use and share",
@@ -75,9 +145,16 @@
       "relatedId": null
     },
     {
-      "title": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
-      "company": "anthropic",
+      "title": "Feature · API: v1/organization/webhook_endpoints · API: v1/organization/webhook_event_types",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-15",
+      "company": "openai",
+      "date": "2026-12-15",
+      "relatedId": null
+    },
+    {
+      "title": "Update · API: v1/fine_tuning",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-15",
+      "company": "openai",
       "date": "2026-12-15",
       "relatedId": null
     },
@@ -89,18 +166,11 @@
       "relatedId": null
     },
     {
-      "title": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
-      "company": "anthropic",
+      "title": "Gemini 4 Argon deprecation: gemini-4-argon is",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
+      "company": "google",
       "date": "2026-12-15",
-      "relatedId": null
-    },
-    {
-      "title": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
-      "company": "anthropic",
-      "date": "2026-12-15",
-      "relatedId": null
+      "relatedId": "gemini-4-argon"
     },
     {
       "title": "Gemini Decision 2 (gemini-decision-2): Released",
@@ -159,6 +229,13 @@
       "relatedId": "gemini-app-resume-update"
     },
     {
+      "title": "Feature · API: v1/agents/sessions/{session_id}/events",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-14",
+      "company": "openai",
+      "date": "2026-12-14",
+      "relatedId": null
+    },
+    {
       "title": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-14",
       "company": "anthropic",
@@ -194,17 +271,10 @@
       "relatedId": null
     },
     {
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "company": "anthropic",
-      "date": "2026-12-15",
-      "relatedId": null
-    },
-    {
-      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
-      "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
-      "company": "openai",
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "relatedId": null
     },
     {
@@ -213,6 +283,20 @@
       "company": "openai",
       "date": "2026-12-11",
       "relatedId": "openai-gpt-live-regional-accents-prompting"
+    },
+    {
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "company": "google",
+      "date": "2026-12-16",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "company": "google",
+      "date": "2026-12-16",
+      "relatedId": null
     },
     {
       "title": "Google AI Studio: Publish more, see your data, track usage",
@@ -240,109 +324,91 @@
   "updated": [],
   "skipped": [
     {
-      "title": "API tracing now covers the advisor tool’s calls to its model.",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "reason": "고객 사례(Deutsche Telekom 활용 사례)로, 판단 기준의 제외 범주"
+    },
+    {
+      "title": "You can now create an app for signing in with Claude in the Claude Console without requesting access.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
-      "reason": "API 모니터링 도구의 세부 기능 확장 - 인프라"
+      "reason": "[9]와 같은 발표의 세부 가이드 문서(중복)"
     },
     {
-      "title": "API tracing now covers compactions in Managed Agents sessions.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
-      "reason": "API 모니터링 도구의 세부 기능 확장 - 인프라"
+      "title": "Gemini Live 1 (gemini-live-1) generally available (GA): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16",
+      "reason": "[1]과 같은 발표의 API 문서 변경 로그(중복)"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "reason": "모델 출시와 무관한 보안 연구 보고서"
+      "title": "Gemini Live Duplex 1 (gemini-live-duplex-1): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16",
+      "reason": "[1]과 같은 발표의 API 문서 변경 로그(중복)"
     },
     {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "reason": "고객 사례 (Meesho 기업 파트너십)"
+      "title": "Live Interactions API (WebRTC and WebSocket): Added real-time WebRTC",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16",
+      "reason": "[1]과 같은 발표의 API 문서 변경 로그(중복)"
     },
     {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "reason": "고객 사례 (과학자 사용 사례)"
+      "title": "Gemini Decision 2 (gemini-decision-2): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
+      "reason": "[15]와 같은 발표의 API 문서 변경 로그(중복)"
     },
     {
-      "title": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
-      "reason": "API 샌드박스 보안 정책 변경 - 인프라"
+      "title": "Lyria 4 (lyria-4) generally available (GA): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
+      "reason": "[16]과 같은 발표의 API 문서 변경 로그(중복)"
     },
     {
-      "title": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
-      "reason": "API 모니터링 기능 세부사항 확장 - 인프라"
-    },
-    {
-      "title": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
-      "reason": "API 모니터링 기능 세부사항 확장 - 인프라"
-    },
-    {
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "reason": "정책·보안 보고서 - 모델 사용과 무관한 보안 사건"
-    },
-    {
-      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
-      "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
-      "reason": "고객 사례 (photorealistic 게임 개발)"
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "reason": "Arm과의 모델 하드웨어 표준 개발(AI 모델 사용과 무관한 인프라)"
     }
   ],
   "failed": [
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
-    "lyria-4": [
-      "핵심 수치 '가사 번역 언어: 6개' 원문에서 확인 안 됨 → 제외"
-    ],
-    "claude-science-in-claude": [
-      "핵심 수치 '물리 산란 진폭 계산: 9-loop' 원문에서 확인 안 됨 → 제외",
-      "도식 '요금제별 독립 앱 종료일과 작업 옮기기'의 숫자 ['12', '12', '01'] 원문에서 확인 안 됨 → 도식 제외"
-    ],
-    "salesforce-in-claude": [
-      "핵심 수치 '커넥터: 2개' 원문에서 확인 안 됨 → 제외"
-    ],
-    "google-flow-agent-preview": [
-      "핵심 수치 '사고 모드: 2가지' 원문에서 확인 안 됨 → 제외",
-      "핵심 수치 '내보내기 비율: 3가지' 원문에서 확인 안 됨 → 제외"
+    "claude-code-team-artifacts-ephemeral-living": [
+      "핵심 수치 '아티팩트 유형: 2가지' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "lyria-4": [
-      "문체 수정: tldr",
-      "문체 수정: changes.4",
-      "문체 수정: availability.1",
-      "문체 수정: cautions.0"
+    "gemini-live-1-duplex-1": [
+      "문체 수정: availability.0",
+      "문체 수정: availability.3",
+      "문체 수정: tips.0.body"
     ],
-    "claude-science-in-claude": [
-      "문체 수정: tldr",
-      "문체 수정: changes.2",
+    "claude-sign-in-with-claude-plugins": [
+      "문체 수정: changes.1",
       "문체 수정: changes.3",
-      "문체 수정: tips.1.body"
+      "문체 수정: changes.5",
+      "문체 수정: availability.0"
+    ],
+    "claude-microsoft-365-outlook-ga": [
+      "문체 수정: changes.0",
+      "문체 수정: changes.1"
     ]
   },
   "techLinks": [],
