@@ -1,12 +1,33 @@
 {
-  "startedAt": "2026-12-14T12:55:46+09:00",
+  "startedAt": "2026-12-18T02:17:00+09:00",
   "prices": {
-    "checked": [],
-    "changes": [],
-    "notes": [],
+    "checked": [
+      "openai",
+      "anthropic",
+      "google"
+    ],
+    "changes": [
+      "가격 변경: Gemini 3.5 Live Translate 그 밖의 단가 $0.0368 / 분 (추정) → $0.0053 / 분 (입력), $0.0315 / 분 (출력)",
+      "가격 변경: Gemini 3.5 Transcribe 그 밖의 단가 $0.005 / 분 (추정) → $0.003 / 분 (입력), $0.002 / 분 (출력) (추정)",
+      "가격 변경: Gemini 3.5 Transcribe Live 그 밖의 단가 $0.009 / 분 (추정) → $0.005 / 분 (입력), $0.004 / 분 (출력) (추정)",
+      "가격 변경: Gemini 3.8 Live 그 밖의 단가 $0.005 / 분 → $0.005 / 분 (오디오 입력), $0.018 / 분 (오디오 출력)",
+      "가격 변경: Gemini 3.8 Live Extended Thinking 그 밖의 단가 $0.005 / 분 → $0.005 / 분 (오디오 입력), $0.018 / 분 (오디오 출력)",
+      "가격 변경: Gemini 4 Live 그 밖의 단가 $0.005 / 분 → $0.005 / 분 (오디오 입력), $0.018 / 분 (오디오 출력)",
+      "가격 변경: Gemini 4 Live Translate 그 밖의 단가 $0.0368 / 분 (추정) → $0.0053 / 분 (입력), $0.0315 / 분 (출력)",
+      "가격 변경: Gemini Embedding 2 그 밖의 단가 $0.00012 / 이미지 → $0.00012 / 이미지, $0.00016 / 초(오디오), $0.00079 / 프레임(영상)",
+      "가격 변경: Gemini Live 1 그 밖의 단가 $0.005 / 분 → $0.005 / 분 (오디오 입력), $0.018 / 분 (오디오 출력)",
+      "가격 변경: Gemini Transcribe 1 그 밖의 단가 $0.0032 / 분 (추정) → $0.0019 / 분 (입력), $0.0013 / 분 (출력) (추정)",
+      "가격 변경: Gemini Transcribe Live 1 그 밖의 단가 $0.0064 / 분 (추정) → $0.0038 / 분 (입력), $0.0026 / 분 (출력) (추정)",
+      "지원 종료로 옮김: Gemini 3.1 Flash TTS Preview (2026-12-18 종료, 대체 gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts)",
+      "지원 종료로 옮김: Gemini 2.5 Flash Preview TTS (2026-12-18 종료, 대체 gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts)",
+      "지원 종료로 옮김: Gemini 2.5 Pro Preview TTS (2026-12-18 종료, 대체 gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts)"
+    ],
+    "notes": [
+      "새 모델 후보 omni-moderation-latest: 가격을 원문에서 확인하지 못해 넣지 않음"
+    ],
     "errors": {}
   },
   "guides": null,
   "authError": false,
-  "note": "점검 중 오류: RuntimeError: claude CLI 실패(1): st\"}},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\" | 검증 실패로 되돌림: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+  "note": "점검 중 오류: RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\" | 검증 실패로 되돌림: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
 }

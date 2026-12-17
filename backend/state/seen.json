@@ -2,18 +2,18 @@
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": 1,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": 1,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": 2,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": 2,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 2,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
-    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": 1,
+    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": 2,
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
-    "https://claude.com/resources/articles/connect-plugins-with-claude-account": 1,
-    "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": 1,
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account": 2,
+    "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": 2,
     "https://claude.com/resources/articles/make-widgets": 2,
     "https://claude.com/resources/articles/salesforce-in-claude": 2,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
@@ -2349,6 +2349,14 @@
       "status": "skipped",
       "title": "Agents are sessions, not requests: size GKE node pools for AI agent sessions"
     },
+    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents": {
+      "checkedAt": "2026-12-18",
+      "company": "google",
+      "date": "2026-12-16",
+      "reason": "ADK for Java 2.0은 개발 프레임워크. 제외 기준: AI 모델을 쓰는 방식과 무관한 개발 프레임워크",
+      "status": "skipped",
+      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents"
+    },
     "https://developers.googleblog.com/announcing-adk-for-kotlin-10-building-production-ready-ai-agents-in-kotlin-android-and-beyond": {
       "checkedAt": "2026-10-03",
       "company": "google",
@@ -3401,6 +3409,14 @@
       "reason": "고객 사례(Ollive AI)",
       "status": "skipped",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex"
+    },
+    "https://openai.com/business/customer-stories/perfectted": {
+      "checkedAt": "2026-12-18",
+      "company": "openai",
+      "date": "2026-12-17",
+      "reason": "고객 사례(Customer stories). 제외 기준: 기업 파트너십, 고객 사례",
+      "status": "skipped",
+      "title": "PerfectTed is making AI everyone’s advantage"
     },
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
       "checkedAt": "2026-12-10",
@@ -4977,6 +4993,14 @@
       "reason": "API 모니터링 도구의 세부 기능 확장 - 인프라",
       "status": "skipped",
       "title": "API tracing now covers compactions in Managed Agents sessions."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-c1c8b81b": {
+      "checkedAt": "2026-12-18",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "reason": "Compliance API Activity Feed의 기술적 업데이트. 모델 사용과 직접 관련 없는 인프라 변경",
+      "status": "skipped",
+      "title": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL"
     },
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-c92b5667": {
       "checkedAt": "2026-12-17",
