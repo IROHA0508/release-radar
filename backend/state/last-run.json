@@ -1,12 +1,12 @@
 {
-  "startedAt": "2026-12-18T02:11:07+09:00",
+  "startedAt": "2026-12-18T02:57:42+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2948,
+  "entries": 2944,
   "candidates": [
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
       "company": "openai",
       "date": "2026-12-17",
       "relatedId": null
@@ -55,13 +55,6 @@
     },
     {
       "title": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
-      "company": "anthropic",
-      "date": "2026-12-16",
-      "relatedId": null
-    },
-    {
-      "title": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
       "company": "anthropic",
       "date": "2026-12-16",
@@ -257,13 +250,6 @@
       "relatedId": "gemini-app-resume-update"
     },
     {
-      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
-      "company": "google",
-      "date": "2026-12-16",
-      "relatedId": null
-    },
-    {
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
       "company": "google",
@@ -294,73 +280,34 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "reason": "고객 사례(Customer stories). 제외 기준: 기업 파트너십, 고객 사례"
-    },
-    {
-      "title": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
-      "reason": "Compliance API Activity Feed의 기술적 업데이트. 모델 사용과 직접 관련 없는 인프라 변경"
-    },
-    {
-      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
-      "reason": "ADK for Java 2.0은 개발 프레임워크. 제외 기준: AI 모델을 쓰는 방식과 무관한 개발 프레임워크"
-    }
-  ],
+  "skipped": [],
   "failed": [
     {
+      "url": "https://openai.com/index/global-post-election-report",
+      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":374,\"uuid\":\"ccb4f346-ae96-4068-b97e-2b4af67da9bb\",\"queued_turn_count\":0,\"result_index\":0}\n"
+    },
+    {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":384,\"uuid\":\"23bda182-c521-495c-983b-e8dbb6def4ae\",\"queued_turn_count\":0,\"result_index\":0}\n"
     },
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":317,\"uuid\":\"fcdc7ce9-edc4-45e9-b806-a4d53d511975\",\"queued_turn_count\":0,\"result_index\":0}\n"
     },
     {
       "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":308,\"uuid\":\"0f97ac51-62bb-465c-a35c-ef9063315c8d\",\"queued_turn_count\":0,\"result_index\":0}\n"
     },
     {
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":381,\"uuid\":\"dbfd3bc4-0295-4e7f-8250-9fe8fdc52610\",\"queued_turn_count\":0,\"result_index\":0}\n"
     }
   ],
-  "guardNotes": {
-    "gemini-live-1-duplex-1": [
-      "fit.notFor 'Gemini 앱에서는 Live 1만 적용됩니다. Dup…'의 숫자 ['1만'] 원문에서 확인 안 됨 → 제외"
-    ],
-    "claude-sign-in-with-claude-plugins": [
-      "핵심 수치 '로그인 지원 플러그인: 22개' 원문에서 확인 안 됨 → 제외",
-      "핵심 수치 '출시 예정 플러그인: 2개' 원문에서 확인 안 됨 → 제외",
-      "핵심 수치 '베타 제공 요금제: 5개' 원문에서 확인 안 됨 → 제외"
-    ],
-    "claude-code-team-artifacts": [
-      "핵심 수치 '아티팩트 유형: 2가지' 원문에서 확인 안 됨 → 제외"
-    ]
-  },
+  "guardNotes": {},
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
-  "styleNotes": {
-    "claude-sign-in-with-claude-plugins": [
-      "문체 수정: changes.1",
-      "문체 수정: changes.2",
-      "문체 수정: changes.5"
-    ],
-    "claude-for-microsoft-365-outlook-ga": [
-      "문체 수정: changes.2",
-      "문체 수정: changes.4",
-      "문체 수정: changes.5"
-    ]
-  },
+  "styleNotes": {},
   "techLinks": [],
   "retired": []
 }
