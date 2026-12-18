@@ -2,6 +2,7 @@
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 2,
@@ -18,6 +19,8 @@
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
     "https://openai.com/index/global-post-election-report": 1,
+    "https://openai.com/index/introducing-gpt-live-1-2": 1,
+    "https://openai.com/index/market-beyond-your-means": 1,
     "https://openai.com/index/meet-skydive": 2,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
@@ -1556,6 +1559,14 @@
       "status": "skipped",
       "title": "How Curative is building a national provider network with agents on Claude"
     },
+    "https://claude.com/resources/articles/how-t-mobile-uses-claude": {
+      "checkedAt": "2026-12-19",
+      "company": "anthropic",
+      "date": "2026-12-17",
+      "reason": "T-Mobile의 Claude 활용 고객 사례 - 고객 사례는 판단 기준에서 제외",
+      "status": "skipped",
+      "title": "How T-Mobile uses Claude to reimagine the customer experience"
+    },
     "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud": {
       "checkedAt": "2026-10-28",
       "company": "anthropic",
@@ -1659,6 +1670,14 @@
       "reason": "이 글은 같은 날 발표된 'Claude Whiteboards, Claude Sheets, Claude Data'(claude-whiteboards-sheets-data)와 'Claude Interactive connectors'(claude-interactive-connectors-full-tool)를 한데 묶어 소개하는 종합 글입니다. 두 소식이 이미 사이트에 있어서 새 항목을 만들면 내용이 겹칩니다. 나머지는 고객 인용과 엔터프라이즈 보안 설명이라 따로 덧붙일 내용이 없습니다. Claude Meetings는 출시 예정으로만 언급되고, auto-connect 베타도 기존 소식에 있는지 확인하지 못했습니다.",
       "status": "skipped",
       "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors"
+    },
+    "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
+      "checkedAt": "2026-12-19",
+      "company": "anthropic",
+      "date": "2026-12-18",
+      "reason": "Morgan Stanley 고객 사례 - 고객 사례는 판단 기준에서 제외",
+      "status": "skipped",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration"
     },
     "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace": {
       "checkedAt": "2026-11-05",
@@ -1868,6 +1887,14 @@
       "status": "added",
       "title": "The latest governance, cost efficiency, and platform updates in Gemini"
     },
+    "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise": {
+      "checkedAt": "2026-12-19",
+      "company": "google",
+      "date": "2026-12-18",
+      "reason": "엔터프라이즈 AI 하우투 가이드 모음 - 특정 모델이나 공식 도구 중심이 아닌 일반 가이드",
+      "status": "skipped",
+      "title": "88+ top gen AI how-to guides for enterprise"
+    },
     "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026": {
       "checkedAt": "2026-10-09",
       "company": "google",
@@ -1907,6 +1934,14 @@
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
       "status": "failed",
       "title": "Build and query Looker from Antigravity"
+    },
+    "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work": {
+      "checkedAt": "2026-12-19",
+      "company": "google",
+      "date": "2026-12-18",
+      "reason": "Google Cloud의 Looker(BI 제품) 플러그인을 ChatGPT Work의 Data agent에 연결한다는 제휴·연동 홍보 성격의 글입니다. Gemini, AI Studio, Gemini API 같은 Google AI 제품이나 모델의 새 기능이 아니고, 관리자가 켜 주는 기업용 BI 연동이라 독자가 바로 써 볼 소식으로 보기 어렵습니다. 모델 출시, 가격, 지원 종료 같은 변경도 없습니다.",
+      "status": "skipped",
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work"
     },
     "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre": {
       "checkedAt": "2026-12-05",
@@ -2800,6 +2835,14 @@
       "status": "skipped",
       "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX"
     },
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": {
+      "checkedAt": "2026-12-19",
+      "company": "google",
+      "date": "2026-12-17",
+      "reason": "LiteRT 프레임워크를 통한 Gemma 4 가속화 - 개발 프레임워크 중심",
+      "status": "skipped",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators"
+    },
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": {
       "checkedAt": "2026-12-14",
       "company": "google",
@@ -2815,6 +2858,14 @@
       "id": "google-agent-anomaly-detection-guide",
       "status": "added",
       "title": "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection"
+    },
+    "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns": {
+      "checkedAt": "2026-12-19",
+      "company": "google",
+      "date": "2026-12-18",
+      "reason": "일반적인 AI 아키텍처 패턴 글 - 특정 모델이나 공식 도구의 활용과 무관한 연구",
+      "status": "skipped",
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns"
     },
     "https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services": {
       "checkedAt": "2026-10-29",
@@ -2893,6 +2944,14 @@
       "reason": "Coral NPU 하드웨어 아키텍처에 관한 기술 공지. 모델 출시·업데이트와 무관한 제품·인프라 관련 연구이며, 모델을 더 잘 쓰는 실전 조언이 없음.",
       "status": "skipped",
       "title": "Unifying Edge AI: How Coral NPU’s open standard brings portable, energy-viable intelligence from model to silicon"
+    },
+    "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps": {
+      "checkedAt": "2026-12-19",
+      "company": "google",
+      "date": "2026-12-18",
+      "reason": "TensorFlow Lite에서 LiteRT로 마이그레이션 - 개발 프레임워크 중심으로 판단 기준에서 제외",
+      "status": "skipped",
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps"
     },
     "https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models": {
       "checkedAt": "2026-11-10",
@@ -3879,6 +3938,14 @@
       "status": "skipped",
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
     },
+    "https://openai.com/index/global-post-election-report": {
+      "checkedAt": "2026-12-19",
+      "company": "openai",
+      "date": "2026-12-17",
+      "reason": "2026년 선거 관련 정책·규제 보고서 - 판단 기준에서 제외",
+      "status": "skipped",
+      "title": "Global post-election report"
+    },
     "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security": {
       "checkedAt": "2026-10-27",
       "company": "openai",
@@ -3958,6 +4025,14 @@
       "reason": "인프라 최적화(Performance Factory) 관련 기술 글. 사용자가 직접 써 볼 수 있는 모델, 기능, 활용 팁이 아님",
       "status": "skipped",
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast"
+    },
+    "https://openai.com/index/how-we-built-intelligent-ui": {
+      "checkedAt": "2026-12-19",
+      "company": "openai",
+      "date": "2026-12-18",
+      "reason": "ChatGPT 응답 시스템(서버 컴파일러, 클라이언트 런타임, 네이티브 렌더러)을 만든 과정을 설명하는 엔지니어링 글입니다. 독자가 새로 써 볼 수 있는 기능의 출시 공지가 아닙니다. 제공 범위, 요금제, 사용법도 원문에 없습니다. 모델 출시나 활용 팁도 아니어서 제외합니다.",
+      "status": "skipped",
+      "title": "How we built Intelligent UI in ChatGPT"
     },
     "https://openai.com/index/how-we-detect-frontier-model-misalignment": {
       "checkedAt": "2026-10-30",
@@ -5054,6 +5129,22 @@
       "reason": "[9]와 같은 발표의 세부 가이드 문서(중복)",
       "status": "skipped",
       "title": "You can now create an app for signing in with Claude in the Claude Console without requesting access."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-d5b16d69": {
+      "checkedAt": "2026-12-19",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "reason": "Rust SDK 출시 - 개발 프레임워크로 판단 기준에서 제외",
+      "status": "skipped",
+      "title": "We’ve launched the Rust SDK in public beta."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18-873190d0": {
+      "checkedAt": "2026-12-19",
+      "company": "anthropic",
+      "date": "2026-12-18",
+      "reason": "Claude API 인프라의 TLS 증명서 변경 - 모델이나 기능과 무관한 인프라 변경",
+      "status": "skipped",
+      "title": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys."
     }
   }
 }

@@ -1,9 +1,79 @@
 {
-  "startedAt": "2026-12-18T02:57:42+09:00",
+  "startedAt": "2026-12-19T02:45:38+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2944,
+  "entries": 2960,
   "candidates": [
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "company": "openai",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "company": "openai",
+      "date": "2026-12-18",
+      "relatedId": "openai-gpt-live-regional-accents-prompting"
+    },
+    {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "company": "openai",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "company": "google",
+      "date": "2026-12-18",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "company": "anthropic",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "company": "google",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "company": "google",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
+      "company": "anthropic",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "Gemini Helium (gemini-helium) generally available (GA): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18",
+      "company": "google",
+      "date": "2026-12-18",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Automatic (AUTO) video processing mode: Added \"auto\"",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18",
+      "company": "google",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
     {
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -12,31 +82,24 @@
       "relatedId": null
     },
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "company": "google",
-      "date": "2026-12-16",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "company": "google",
-      "date": "2026-12-16",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Let users sign up and connect to your plugin with their Claude account",
-      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
       "company": "anthropic",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "relatedId": null
     },
     {
-      "title": "Advancing Claude for Microsoft 365",
-      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "title": "How to evaluate new models: four best practices from six teams",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
       "company": "anthropic",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
+      "relatedId": null
+    },
+    {
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "company": "anthropic",
+      "date": "2026-12-17",
       "relatedId": null
     },
     {
@@ -159,20 +222,6 @@
       "relatedId": null
     },
     {
-      "title": "Introducing a model router for Claude Enterprise",
-      "url": "https://claude.com/resources/articles/auto-model-router",
-      "company": "anthropic",
-      "date": "2026-12-14",
-      "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
-    },
-    {
-      "title": "Make your own phone widgets with Claude",
-      "url": "https://claude.com/resources/articles/make-widgets",
-      "company": "anthropic",
-      "date": "2026-12-14",
-      "relatedId": null
-    },
-    {
       "title": "Meet the new Gemini agent, built to stay steps ahead",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "company": "google",
@@ -215,6 +264,13 @@
       "relatedId": null
     },
     {
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "company": "google",
+      "date": "2026-12-08",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
       "title": "Managed Agents Dashboard in Google AI Studio: Launched the",
       "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
       "company": "google",
@@ -241,6 +297,34 @@
       "company": "openai",
       "date": "2026-12-11",
       "relatedId": "openai-gpt-live-regional-accents-prompting"
+    },
+    {
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "company": "google",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "company": "google",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "company": "google",
+      "date": "2026-12-18",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "company": "google",
+      "date": "2026-12-17",
+      "relatedId": null
     },
     {
       "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
@@ -280,27 +364,75 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [],
+  "skipped": [
+    {
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "reason": "Morgan Stanley 고객 사례 - 고객 사례는 판단 기준에서 제외"
+    },
+    {
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "reason": "엔터프라이즈 AI 하우투 가이드 모음 - 특정 모델이나 공식 도구 중심이 아닌 일반 가이드"
+    },
+    {
+      "title": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
+      "reason": "Claude API 인프라의 TLS 증명서 변경 - 모델이나 기능과 무관한 인프라 변경"
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "reason": "2026년 선거 관련 정책·규제 보고서 - 판단 기준에서 제외"
+    },
+    {
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "reason": "T-Mobile의 Claude 활용 고객 사례 - 고객 사례는 판단 기준에서 제외"
+    },
+    {
+      "title": "We’ve launched the Rust SDK in public beta.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "reason": "Rust SDK 출시 - 개발 프레임워크로 판단 기준에서 제외"
+    },
+    {
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "reason": "일반적인 AI 아키텍처 패턴 글 - 특정 모델이나 공식 도구의 활용과 무관한 연구"
+    },
+    {
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "reason": "TensorFlow Lite에서 LiteRT로 마이그레이션 - 개발 프레임워크 중심으로 판단 기준에서 제외"
+    },
+    {
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "reason": "LiteRT 프레임워크를 통한 Gemma 4 가속화 - 개발 프레임워크 중심"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "reason": "ChatGPT 응답 시스템(서버 컴파일러, 클라이언트 런타임, 네이티브 렌더러)을 만든 과정을 설명하는 엔지니어링 글입니다. 독자가 새로 써 볼 수 있는 기능의 출시 공지가 아닙니다. 제공 범위, 요금제, 사용법도 원문에 없습니다. 모델 출시나 활용 팁도 아니어서 제외합니다."
+    },
+    {
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "reason": "Google Cloud의 Looker(BI 제품) 플러그인을 ChatGPT Work의 Data agent에 연결한다는 제휴·연동 홍보 성격의 글입니다. Gemini, AI Studio, Gemini API 같은 Google AI 제품이나 모델의 새 기능이 아니고, 관리자가 켜 주는 기업용 BI 연동이라 독자가 바로 써 볼 소식으로 보기 어렵습니다. 모델 출시, 가격, 지원 종료 같은 변경도 없습니다."
+    }
+  ],
   "failed": [
     {
-      "url": "https://openai.com/index/global-post-election-report",
-      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":374,\"uuid\":\"ccb4f346-ae96-4068-b97e-2b4af67da9bb\",\"queued_turn_count\":0,\"result_index\":0}\n"
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":384,\"uuid\":\"23bda182-c521-495c-983b-e8dbb6def4ae\",\"queued_turn_count\":0,\"result_index\":0}\n"
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":317,\"uuid\":\"fcdc7ce9-edc4-45e9-b806-a4d53d511975\",\"queued_turn_count\":0,\"result_index\":0}\n"
-    },
-    {
-      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":308,\"uuid\":\"0f97ac51-62bb-465c-a35c-ef9063315c8d\",\"queued_turn_count\":0,\"result_index\":0}\n"
-    },
-    {
-      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-      "error": "RuntimeError: claude CLI 실패(1): e\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your 5-hour limit · resets 8:50pm (UTC)\",\"type\":\"result\",\"duration_ms\":381,\"uuid\":\"dbfd3bc4-0295-4e7f-8250-9fe8fdc52610\",\"queued_turn_count\":0,\"result_index\":0}\n"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {},
