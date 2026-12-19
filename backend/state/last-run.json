@@ -1,12 +1,12 @@
 {
-  "startedAt": "2026-12-19T02:45:38+09:00",
+  "startedAt": "2026-12-20T02:11:19+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2960,
+  "entries": 2967,
   "candidates": [
     {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
       "company": "openai",
       "date": "2026-12-18",
       "relatedId": null
@@ -19,8 +19,29 @@
       "relatedId": "openai-gpt-live-regional-accents-prompting"
     },
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "company": "openai",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "company": "openai",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
+      "company": "openai",
+      "date": "2026-12-18",
+      "relatedId": null
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "company": "openai",
       "date": "2026-12-18",
       "relatedId": null
@@ -33,28 +54,14 @@
       "relatedId": "gemini-app-resume-update"
     },
     {
-      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "title": "We’ve launched images from MCP tools in beta for the MCP connector.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
       "company": "anthropic",
       "date": "2026-12-18",
       "relatedId": null
     },
     {
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "company": "google",
-      "date": "2026-12-18",
-      "relatedId": null
-    },
-    {
-      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "company": "google",
-      "date": "2026-12-18",
-      "relatedId": null
-    },
-    {
-      "title": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.",
+      "title": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
       "company": "anthropic",
       "date": "2026-12-18",
@@ -75,13 +82,6 @@
       "relatedId": null
     },
     {
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "company": "openai",
-      "date": "2026-12-17",
-      "relatedId": null
-    },
-    {
       "title": "Talk instead of type with Claude in more apps and languages",
       "url": "https://claude.com/resources/articles/talk-instead-of-type",
       "company": "anthropic",
@@ -91,13 +91,6 @@
     {
       "title": "How to evaluate new models: four best practices from six teams",
       "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
-      "company": "anthropic",
-      "date": "2026-12-17",
-      "relatedId": null
-    },
-    {
-      "title": "How T-Mobile uses Claude to reimagine the customer experience",
-      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
       "company": "anthropic",
       "date": "2026-12-17",
       "relatedId": null
@@ -125,13 +118,6 @@
     },
     {
       "title": "We’ve launched support for signing in with Claude in beta.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
-      "company": "anthropic",
-      "date": "2026-12-16",
-      "relatedId": null
-    },
-    {
-      "title": "We’ve launched the Rust SDK in public beta.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
       "company": "anthropic",
       "date": "2026-12-16",
@@ -299,15 +285,8 @@
       "relatedId": "openai-gpt-live-regional-accents-prompting"
     },
     {
-      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
-      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
-      "company": "google",
-      "date": "2026-12-18",
-      "relatedId": null
-    },
-    {
-      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
       "company": "google",
       "date": "2026-12-18",
       "relatedId": null
@@ -318,13 +297,6 @@
       "company": "google",
       "date": "2026-12-18",
       "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "company": "google",
-      "date": "2026-12-17",
-      "relatedId": null
     },
     {
       "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
@@ -360,65 +332,57 @@
       "company": "google",
       "date": "2026-12-08",
       "relatedId": null
+    },
+    {
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "company": "google",
+      "date": "2026-12-19",
+      "relatedId": null
     }
   ],
   "added": [],
   "updated": [],
   "skipped": [
     {
-      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-      "reason": "Morgan Stanley 고객 사례 - 고객 사례는 판단 기준에서 제외"
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "reason": "연구 측정·추적 보고서로, 모델 출시나 기능 출시가 아님. 안전 보고서에 해당"
     },
     {
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "reason": "엔터프라이즈 AI 하우투 가이드 모음 - 특정 모델이나 공식 도구 중심이 아닌 일반 가이드"
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "reason": "고객 사례 (Abundance Wealth Counselors)"
     },
     {
-      "title": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
-      "reason": "Claude API 인프라의 TLS 증명서 변경 - 모델이나 기능과 무관한 인프라 변경"
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "reason": "고객 사례 (Qodo)"
     },
     {
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "reason": "2026년 선거 관련 정책·규제 보고서 - 판단 기준에서 제외"
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "reason": "모델과 무관한 하드웨어·인프라 소식 (Etched 칩 최적화)"
     },
     {
-      "title": "How T-Mobile uses Claude to reimagine the customer experience",
-      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
-      "reason": "T-Mobile의 Claude 활용 고객 사례 - 고객 사례는 판단 기준에서 제외"
+      "title": "Gemini Helium (gemini-helium) generally available (GA): Released",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18",
+      "reason": "[6]과 같은 Gemini Helium 소식의 API 문서 버전 (중복)"
     },
     {
-      "title": "We’ve launched the Rust SDK in public beta.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
-      "reason": "Rust SDK 출시 - 개발 프레임워크로 판단 기준에서 제외"
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "reason": "[6]과 같은 Gemini Helium 소식의 DeepMind 블로그 버전 (중복)"
     },
     {
-      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
-      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
-      "reason": "일반적인 AI 아키텍처 패턴 글 - 특정 모델이나 공식 도구의 활용과 무관한 연구"
+      "title": "deprecated and will shut down on",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
+      "reason": "[27]과 같은 Lyria RealTime 종료 소식의 API 문서 버전 (중복)"
     },
     {
-      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
-      "reason": "TensorFlow Lite에서 LiteRT로 마이그레이션 - 개발 프레임워크 중심으로 판단 기준에서 제외"
-    },
-    {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "reason": "LiteRT 프레임워크를 통한 Gemma 4 가속화 - 개발 프레임워크 중심"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "reason": "ChatGPT 응답 시스템(서버 컴파일러, 클라이언트 런타임, 네이티브 렌더러)을 만든 과정을 설명하는 엔지니어링 글입니다. 독자가 새로 써 볼 수 있는 기능의 출시 공지가 아닙니다. 제공 범위, 요금제, 사용법도 원문에 없습니다. 모델 출시나 활용 팁도 아니어서 제외합니다."
-    },
-    {
-      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "reason": "Google Cloud의 Looker(BI 제품) 플러그인을 ChatGPT Work의 Data agent에 연결한다는 제휴·연동 홍보 성격의 글입니다. Gemini, AI Studio, Gemini API 같은 Google AI 제품이나 모델의 새 기능이 아니고, 관리자가 켜 주는 기업용 BI 연동이라 독자가 바로 써 볼 소식으로 보기 어렵습니다. 모델 출시, 가격, 지원 종료 같은 변경도 없습니다."
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "reason": "Gemma 4 파인튜닝 연구 글 (특정 업종·기업 마케팅, 모델 출시와 무관한 연구)"
     }
   ],
   "failed": [
@@ -433,9 +397,21 @@
     {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
-  "guardNotes": {},
+  "guardNotes": {
+    "claude-mcp-connector-tool-images": [
+      "핵심 수치 '이미지 지원 헤더: 1개' 원문에서 확인 안 됨 → 제외"
+    ]
+  },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
