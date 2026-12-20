@@ -1,16 +1,9 @@
 {
-  "startedAt": "2026-12-20T02:11:19+09:00",
+  "startedAt": "2026-12-21T02:11:29+09:00",
   "mode": "update",
   "sourceErrors": {},
   "entries": 2967,
   "candidates": [
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "company": "openai",
-      "date": "2026-12-18",
-      "relatedId": null
-    },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -19,29 +12,8 @@
       "relatedId": "openai-gpt-live-regional-accents-prompting"
     },
     {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "company": "openai",
-      "date": "2026-12-18",
-      "relatedId": null
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "company": "openai",
-      "date": "2026-12-18",
-      "relatedId": null
-    },
-    {
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
-      "company": "openai",
-      "date": "2026-12-18",
-      "relatedId": null
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
       "company": "openai",
       "date": "2026-12-18",
       "relatedId": null
@@ -66,13 +38,6 @@
       "company": "anthropic",
       "date": "2026-12-18",
       "relatedId": null
-    },
-    {
-      "title": "Gemini Helium (gemini-helium) generally available (GA): Released",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18",
-      "company": "google",
-      "date": "2026-12-18",
-      "relatedId": "gemini-app-resume-update"
     },
     {
       "title": "Automatic (AUTO) video processing mode: Added \"auto\"",
@@ -250,21 +215,7 @@
       "relatedId": null
     },
     {
-      "title": "Introducing Gemini Helium",
-      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "company": "google",
-      "date": "2026-12-08",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
       "title": "Managed Agents Dashboard in Google AI Studio: Launched the",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
-      "company": "google",
-      "date": "2026-12-08",
-      "relatedId": null
-    },
-    {
-      "title": "deprecated and will shut down on",
       "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
       "company": "google",
       "date": "2026-12-08",
@@ -283,13 +234,6 @@
       "company": "openai",
       "date": "2026-12-11",
       "relatedId": "openai-gpt-live-regional-accents-prompting"
-    },
-    {
-      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-      "company": "google",
-      "date": "2026-12-18",
-      "relatedId": null
     },
     {
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
@@ -343,48 +287,7 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "reason": "연구 측정·추적 보고서로, 모델 출시나 기능 출시가 아님. 안전 보고서에 해당"
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "reason": "고객 사례 (Abundance Wealth Counselors)"
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "reason": "고객 사례 (Qodo)"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "reason": "모델과 무관한 하드웨어·인프라 소식 (Etched 칩 최적화)"
-    },
-    {
-      "title": "Gemini Helium (gemini-helium) generally available (GA): Released",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18",
-      "reason": "[6]과 같은 Gemini Helium 소식의 API 문서 버전 (중복)"
-    },
-    {
-      "title": "Introducing Gemini Helium",
-      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "reason": "[6]과 같은 Gemini Helium 소식의 DeepMind 블로그 버전 (중복)"
-    },
-    {
-      "title": "deprecated and will shut down on",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
-      "reason": "[27]과 같은 Lyria RealTime 종료 소식의 API 문서 버전 (중복)"
-    },
-    {
-      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-      "reason": "Gemma 4 파인튜닝 연구 글 (특정 업종·기업 마케팅, 모델 출시와 무관한 연구)"
-    }
-  ],
+  "skipped": [],
   "failed": [
     {
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -408,14 +311,24 @@
     }
   ],
   "guardNotes": {
+    "chatgpt-for-marketing": [
+      "핵심 수치 '캠페인 구성 시간: 10분 미만' 원문에서 확인 안 됨 → 제외",
+      "핵심 수치 '파트너 플러그인 업무 영역: 6개' 원문에서 확인 안 됨 → 제외"
+    ],
     "claude-mcp-connector-tool-images": [
-      "핵심 수치 '이미지 지원 헤더: 1개' 원문에서 확인 안 됨 → 제외"
+      "핵심 수치 '헤더 조합: 1개만' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
-  "styleNotes": {},
+  "styleNotes": {
+    "gpt-live-1-2": [
+      "문체 수정: tldr",
+      "문체 수정: cautions.0",
+      "문체 수정: tips.2.body"
+    ]
+  },
   "techLinks": [],
   "retired": []
 }
