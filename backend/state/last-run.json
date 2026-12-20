@@ -1,30 +1,9 @@
 {
-  "startedAt": "2026-12-21T02:11:29+09:00",
+  "startedAt": "2026-12-21T02:32:54+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2967,
+  "entries": 2965,
   "candidates": [
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "company": "openai",
-      "date": "2026-12-18",
-      "relatedId": "openai-gpt-live-regional-accents-prompting"
-    },
-    {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "company": "openai",
-      "date": "2026-12-18",
-      "relatedId": null
-    },
-    {
-      "title": "Introducing Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "company": "google",
-      "date": "2026-12-18",
-      "relatedId": "gemini-app-resume-update"
-    },
     {
       "title": "We’ve launched images from MCP tools in beta for the MCP connector.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
@@ -287,46 +266,126 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [],
+  "skipped": [
+    {
+      "title": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
+      "reason": "개발자 API 기능 업데이트(Plugins API). 사용자가 직접 써볼 수 없는 개발자 기능"
+    },
+    {
+      "title": "Automatic (AUTO) video processing mode: Added \"auto\"",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18",
+      "reason": "개발자 API 기능 업데이트(Gemini API). 사용자가 직접 써볼 수 없는 기능"
+    },
+    {
+      "title": "How to evaluate new models: four best practices from six teams",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "reason": "모델 평가 방법론 일반 가이드. 특정 모델이나 공식 도구의 사용법이 아닌 일반 연구 성격"
+    },
+    {
+      "title": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "reason": "API 기능 상태 변경(베타 → 정식). 새로운 기능 출시가 아닌 단순 상태 변경"
+    },
+    {
+      "title": "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "reason": "API 기능 업데이트(Usage and Cost Analytics). 개발자 도구의 세부 기능"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "reason": "음악 생성 모델 출시. 사이트 범위(GPT·Claude·Gemini 대화 모델) 밖의 모델"
+    },
+    {
+      "title": "Feature · API: v1/organization/webhook_endpoints · API: v1/organization/webhook_event_types",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-15",
+      "reason": "OpenAI Admin API 기능 추가(웹훅). 개발자 API 기능"
+    },
+    {
+      "title": "API tracing is now available on Claude Models on Google Cloud (Anthropic managed).",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-15",
+      "reason": "API 기능 추가(API tracing). 개발자 도구의 세부 기능"
+    },
+    {
+      "title": "Feature · API: v1/agents/sessions/{session_id}/events",
+      "url": "https://developers.openai.com/api/docs/changelog#2026-12-14",
+      "reason": "Agents API 기능 추가. 개발자 API 기능"
+    },
+    {
+      "title": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-14",
+      "reason": "Plugins API 베타 종료. API 상태 변경만으로 새로운 기능 출시가 아님"
+    },
+    {
+      "title": "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-10",
+      "reason": "API 기능 업데이트(Usage and Cost Analytics). 개발자 도구의 세부 기능"
+    },
+    {
+      "title": "The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-03",
+      "reason": "Claude Tag API 기능 업데이트. 개발자 API 기능"
+    }
+  ],
   "failed": [
     {
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
-    "chatgpt-for-marketing": [
-      "핵심 수치 '캠페인 구성 시간: 10분 미만' 원문에서 확인 안 됨 → 제외",
-      "핵심 수치 '파트너 플러그인 업무 영역: 6개' 원문에서 확인 안 됨 → 제외"
-    ],
     "claude-mcp-connector-tool-images": [
-      "핵심 수치 '헤더 조합: 1개만' 원문에서 확인 안 됨 → 제외"
+      "핵심 수치 '도구 목록 고정 지원 헤더: 2개' 원문에서 확인 안 됨 → 제외",
+      "핵심 수치 '허용 헤더 수: 1개' 원문에서 확인 안 됨 → 제외"
+    ],
+    "claude-code-team-artifacts-living-ephemeral": [
+      "핵심 수치 '아티팩트 분류: 2가지' 원문에서 확인 안 됨 → 제외",
+      "핵심 수치 '업데이트 게시 주소: URL 1개' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "gpt-live-1-2": [
+    "claude-mcp-connector-tool-images": [
+      "문체 수정: changes.2",
+      "문체 수정: tips.0.body"
+    ],
+    "claude-quick-write-live-translation": [
+      "문체 수정: changes.2",
+      "문체 수정: changes.5",
+      "문체 수정: availability.1",
+      "문체 수정: cautions.1"
+    ],
+    "claude-code-team-artifacts-living-ephemeral": [
       "문체 수정: tldr",
-      "문체 수정: cautions.0",
+      "문체 수정: changes.0",
+      "문체 수정: changes.2",
+      "문체 수정: cautions.1",
+      "문체 수정: cautions.2",
       "문체 수정: tips.2.body"
+    ],
+    "claude-sign-in-with-claude": [
+      "문체 수정: tldr",
+      "문체 수정: changes.5",
+      "문체 수정: tips.1.body"
     ]
   },
   "techLinks": [],
