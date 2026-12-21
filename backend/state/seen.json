@@ -8,6 +8,7 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
+    "https://claude.com/resources/articles/claude-3d-builds": 1,
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
     "https://claude.com/resources/articles/make-widgets": 2,
     "https://claude.com/resources/articles/salesforce-in-claude": 2,
@@ -19,12 +20,16 @@
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
     "https://openai.com/index/global-post-election-report": 1,
+    "https://openai.com/index/introducing-gpt-6-2-cyber": 1,
     "https://openai.com/index/meet-skydive": 2,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-a292adc4": 1,
-    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18-b6ce67f3": 2
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18-b6ce67f3": 2,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-099d4e8b": 1,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-85cd12da": 1,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-aaf9c63a": 1
   },
   "urls": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-10-26-11faf6fa": {
@@ -885,6 +890,14 @@
       "status": "skipped",
       "title": "How Gemini 4 is helping scientists accelerate their research"
     },
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": {
+      "checkedAt": "2026-12-22",
+      "company": "google",
+      "date": "2026-12-15",
+      "reason": "Google Flow의 creative agent 개선 (기존 기능 개선). 새로운 모델이나 기능 출시 아님.",
+      "status": "skipped",
+      "title": "A more helpful creative agent in Google Flow"
+    },
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3": {
       "checkedAt": "2026-12-10",
       "company": "google",
@@ -1044,6 +1057,14 @@
       "id": "gemini-app-resume-update",
       "status": "added",
       "title": "How to use Gemini to update your resume"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": {
+      "checkedAt": "2026-12-22",
+      "company": "google",
+      "date": "2026-12-21",
+      "reason": "2026년 팁과 프롬프트 연간 정리. 구체적 모델이나 기능 출시, 개선과 무관한 행사성 콘텐츠.",
+      "status": "skipped",
+      "title": "70 of our most helpful tips and prompts of 2026"
     },
     "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon": {
       "checkedAt": "2026-10-14",
@@ -3231,6 +3252,22 @@
       "status": "skipped",
       "title": "Feature · API: v1/organization/webhook_endpoints · API: v1/organization/webhook_event_types"
     },
+    "https://developers.openai.com/api/docs/changelog#2026-12-15-22694a70": {
+      "checkedAt": "2026-12-22",
+      "company": "openai",
+      "date": "2026-12-15",
+      "reason": "OpenAI fine-tuning API 종료. 개발 프레임워크·인프라 종료로, AI 모델 사용법과 무관한 범주.",
+      "status": "skipped",
+      "title": "Update · API: v1/fine_tuning"
+    },
+    "https://developers.openai.com/api/docs/changelog#2026-12-21-d2901d49": {
+      "checkedAt": "2026-12-22",
+      "company": "openai",
+      "date": "2026-12-21",
+      "reason": "GPT-6.2 Cyber API 문서. [2]의 모델 출시와 함께 다뤄질 세부사항.",
+      "status": "skipped",
+      "title": "Feature · Model: gpt-6.2-cyber · API: v1/responses"
+    },
     "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps": {
       "checkedAt": "2026-10-03",
       "company": "openai",
@@ -4082,6 +4119,14 @@
       "status": "skipped",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities"
     },
+    "https://openai.com/index/gpt-ada-physics": {
+      "checkedAt": "2026-12-22",
+      "company": "openai",
+      "date": "2026-12-21",
+      "reason": "고객 사례 (물리학자들의 사용 예시). 제외 범주.",
+      "status": "skipped",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems"
+    },
     "https://openai.com/index/greptile-code-review-codex-astra": {
       "checkedAt": "2026-10-27",
       "company": "openai",
@@ -4401,6 +4446,14 @@
       "reason": "광고 플랫폼 기능 확대 공지로, 모델과 무관한 제품·영업 소식에 해당합니다. 사용자가 모델을 더 잘 쓰는 공식 활용 팁이 아닙니다.",
       "status": "skipped",
       "title": "Building advertising for the way people use AI"
+    },
+    "https://openai.com/index/next-generation-game-development": {
+      "checkedAt": "2026-12-22",
+      "company": "openai",
+      "date": "2026-12-21",
+      "reason": "고객 사례 (OpenAI의 게임 개발 예시). 제외 범주.",
+      "status": "skipped",
+      "title": "The next generation of game development"
     },
     "https://openai.com/index/openai-cut-incident-investigation": {
       "checkedAt": "2026-10-27",
@@ -5345,6 +5398,62 @@
       "reason": "개발자 API 기능 업데이트(Plugins API). 사용자가 직접 써볼 수 없는 개발자 기능",
       "status": "skipped",
       "title": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-271d60f0": {
+      "checkedAt": "2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "reason": "모델 버전 간 기술 정보 업데이트. 주요 소식이 아닌 개발자 문서 항목.",
+      "status": "skipped",
+      "title": "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-5a9e920d": {
+      "checkedAt": "2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "reason": "Claude Sonnet 5.6 호환성 정보. [9]의 모델 출시 소식에 포함될 세부사항.",
+      "status": "skipped",
+      "title": "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-93323928": {
+      "checkedAt": "2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "reason": "Claude Opus 5.6 기술 세부사항. [6]의 모델 출시와 함께 다뤄질 항목.",
+      "status": "skipped",
+      "title": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR)."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-cb2ebee0": {
+      "checkedAt": "2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "reason": "Claude Opus 5.6 호환성 정보. [6]의 모델 출시 소식에 포함될 세부사항.",
+      "status": "skipped",
+      "title": "Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-eb6e9616": {
+      "checkedAt": "2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "reason": "Claude Sonnet 5.6 기술 세부사항. [9]의 모델 출시와 함께 다뤄질 항목.",
+      "status": "skipped",
+      "title": "On Claude Sonnet 5.6, thinking is always on and the default effort is medium."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-f484bf39": {
+      "checkedAt": "2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "reason": "Claude Opus 5.6 fast mode (기술 세부사항). [6]의 모델 출시 소식에 포함될 항목.",
+      "status": "skipped",
+      "title": "On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-fa270dfe": {
+      "checkedAt": "2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "reason": "Claude Opus 5.6 fast mode 플랫폼별 정보. [6]의 모델 출시 소식에 포함될 항목.",
+      "status": "skipped",
+      "title": "On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6."
     }
   }
 }
