@@ -1,26 +1,54 @@
 {
-  "startedAt": "2026-12-22T06:09:25+09:00",
+  "startedAt": "2026-12-23T04:27:32+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2987,
+  "entries": 2990,
   "candidates": [
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "company": "openai",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "relatedId": null
     },
     {
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "company": "openai",
-      "date": "2026-12-21",
+      "title": "How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "company": "google",
+      "date": "2026-12-22",
+      "relatedId": "gemini-app-resume-update"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "company": "google",
+      "date": "2026-12-22",
+      "relatedId": null
+    },
+    {
+      "title": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-22",
+      "relatedId": "claude-tag-api"
+    },
+    {
+      "title": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
+      "company": "anthropic",
+      "date": "2026-12-22",
       "relatedId": null
     },
     {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "company": "openai",
+      "date": "2026-12-21",
+      "relatedId": null
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "company": "openai",
       "date": "2026-12-21",
       "relatedId": null
@@ -33,39 +61,11 @@
       "relatedId": null
     },
     {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "company": "google",
-      "date": "2026-12-21",
-      "relatedId": null
-    },
-    {
-      "title": "Feature · Model: gpt-6.2-cyber · API: v1/responses",
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-21",
-      "company": "openai",
-      "date": "2026-12-21",
-      "relatedId": null
-    },
-    {
       "title": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
       "company": "anthropic",
       "date": "2026-12-21",
       "relatedId": "claude-opus-5"
-    },
-    {
-      "title": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR).",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": null
-    },
-    {
-      "title": "Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": "claude-opus-5-5"
     },
     {
       "title": "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads.",
@@ -75,46 +75,11 @@
       "relatedId": "claude-sonnet-5"
     },
     {
-      "title": "On Claude Sonnet 5.6, thinking is always on and the default effort is medium.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": "claude-opus-5-5-task-costs"
-    },
-    {
-      "title": "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": "claude-sonnet-5-5"
-    },
-    {
-      "title": "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": null
-    },
-    {
       "title": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
       "company": "anthropic",
       "date": "2026-12-21",
       "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
-    },
-    {
-      "title": "On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": null
-    },
-    {
-      "title": "On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": null
     },
     {
       "title": "We’ve launched thinking titles in beta on Claude 4 and later models.",
@@ -155,20 +120,6 @@
       "title": "Bringing Salesforce into Claude",
       "url": "https://claude.com/resources/articles/salesforce-in-claude",
       "company": "anthropic",
-      "date": "2026-12-15",
-      "relatedId": null
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "company": "google",
-      "date": "2026-12-15",
-      "relatedId": null
-    },
-    {
-      "title": "Update · API: v1/fine_tuning",
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-15",
-      "company": "openai",
       "date": "2026-12-15",
       "relatedId": null
     },
@@ -243,6 +194,13 @@
       "relatedId": "openai-gpt-live-regional-accents-prompting"
     },
     {
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "company": "google",
+      "date": "2026-12-22",
+      "relatedId": null
+    },
+    {
       "title": "Using decision models with A2UI",
       "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
       "company": "google",
@@ -303,109 +261,62 @@
   "updated": [],
   "skipped": [
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "reason": "고객 사례 (물리학자들의 사용 예시). 제외 범주."
+      "title": "How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "reason": "모델 출시와 무관한 연구 논의"
     },
     {
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "reason": "고객 사례 (OpenAI의 게임 개발 예시). 제외 범주."
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "reason": "고객 사례"
     },
     {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "reason": "2026년 팁과 프롬프트 연간 정리. 구체적 모델이나 기능 출시, 개선과 무관한 행사성 콘텐츠."
-    },
-    {
-      "title": "Feature · Model: gpt-6.2-cyber · API: v1/responses",
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-21",
-      "reason": "GPT-6.2 Cyber API 문서. [2]의 모델 출시와 함께 다뤄질 세부사항."
-    },
-    {
-      "title": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR).",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "Claude Opus 5.6 기술 세부사항. [6]의 모델 출시와 함께 다뤄질 항목."
-    },
-    {
-      "title": "Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "Claude Opus 5.6 호환성 정보. [6]의 모델 출시 소식에 포함될 세부사항."
-    },
-    {
-      "title": "On Claude Sonnet 5.6, thinking is always on and the default effort is medium.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "Claude Sonnet 5.6 기술 세부사항. [9]의 모델 출시와 함께 다뤄질 항목."
-    },
-    {
-      "title": "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "Claude Sonnet 5.6 호환성 정보. [9]의 모델 출시 소식에 포함될 세부사항."
-    },
-    {
-      "title": "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "모델 버전 간 기술 정보 업데이트. 주요 소식이 아닌 개발자 문서 항목."
-    },
-    {
-      "title": "On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "Claude Opus 5.6 fast mode (기술 세부사항). [6]의 모델 출시 소식에 포함될 항목."
-    },
-    {
-      "title": "On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "Claude Opus 5.6 fast mode 플랫폼별 정보. [6]의 모델 출시 소식에 포함될 항목."
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "reason": "Google Flow의 creative agent 개선 (기존 기능 개선). 새로운 모델이나 기능 출시 아님."
-    },
-    {
-      "title": "Update · API: v1/fine_tuning",
-      "url": "https://developers.openai.com/api/docs/changelog#2026-12-15",
-      "reason": "OpenAI fine-tuning API 종료. 개발 프레임워크·인프라 종료로, AI 모델 사용법과 무관한 범주."
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "reason": "인프라·하드웨어 기술 기사"
     }
   ],
   "failed": [
     {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://claude.com/resources/articles/claude-3d-builds",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
-  "guardNotes": {},
+  "guardNotes": {
+    "gpt-6-2-cyber": [
+      "핵심 수치 '출력 토큰: 5배 이상 적음' 원문에서 확인 안 됨 → 제외"
+    ]
+  },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "claude-3d-builds": [
-      "문체 수정: tldr",
-      "문체 수정: changes.1",
-      "문체 수정: changes.3",
-      "문체 수정: tips.2.body"
+    "chatgpt-financial-services-gpt-6-3-astra": [
+      "문체 수정: changes.5",
+      "문체 수정: availability.4",
+      "문체 수정: tips.1.body"
     ],
-    "claude-academy-enrollments-admin-api": [
+    "claude-resumable-messages": [
       "문체 수정: changes.0",
       "문체 수정: changes.2",
-      "문체 수정: cautions.2",
-      "문체 수정: tips.0.body"
+      "문체 수정: cautions.0",
+      "문체 수정: cautions.1"
     ]
   },
   "techLinks": [],
