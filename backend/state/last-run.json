@@ -1,49 +1,21 @@
 {
-  "startedAt": "2026-12-24T04:07:36+09:00",
+  "startedAt": "2026-12-25T02:11:35+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2996,
+  "entries": 2995,
   "candidates": [
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "company": "openai",
+      "date": "2026-12-23",
+      "relatedId": null
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "company": "openai",
       "date": "2026-12-22",
-      "relatedId": null
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "company": "google",
-      "date": "2026-12-22",
-      "relatedId": null
-    },
-    {
-      "title": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
-      "company": "anthropic",
-      "date": "2026-12-22",
-      "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
-    },
-    {
-      "title": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
-      "company": "anthropic",
-      "date": "2026-12-22",
-      "relatedId": "claude-tag-api"
-    },
-    {
-      "title": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
-      "company": "anthropic",
-      "date": "2026-12-22",
-      "relatedId": null
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "company": "openai",
-      "date": "2026-12-21",
       "relatedId": null
     },
     {
@@ -66,20 +38,6 @@
       "company": "anthropic",
       "date": "2026-12-21",
       "relatedId": "claude-sonnet-5"
-    },
-    {
-      "title": "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": null
-    },
-    {
-      "title": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": "claude-enterprise-smart-reports-surveys-budgets"
     },
     {
       "title": "We’ve launched thinking titles in beta on Claude 4 and later models.",
@@ -194,13 +152,6 @@
       "relatedId": "openai-gpt-live-regional-accents-prompting"
     },
     {
-      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "company": "google",
-      "date": "2026-12-22",
-      "relatedId": null
-    },
-    {
       "title": "Using decision models with A2UI",
       "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
       "company": "google",
@@ -261,48 +212,14 @@
   "updated": [],
   "skipped": [
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "reason": "연구·안전 평가 성격의 글로, 실제 사용 가능한 모델·기능 출시가 아님"
-    },
-    {
-      "title": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
-      "reason": "API 기술 변경사항 (null 값 처리), 모델 사용 방식과 무관한 인프라"
-    },
-    {
-      "title": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
-      "reason": "개발자 API 기술 변경, 모델 사용과 무관한 인프라"
-    },
-    {
-      "title": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22",
-      "reason": "API 기술 변경사항, 모델 사용과 무관한 인프라"
-    },
-    {
-      "title": "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "API 기술 변경사항, 모델 사용과 무관한 인프라"
-    },
-    {
-      "title": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "reason": "엔터프라이즈 관리 기능, 모델 사용과 무관한 인프라"
-    },
-    {
-      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "reason": "기업 고객 사례 성격으로, 개별 사용자 활용과 무관한 인프라 사례"
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "reason": "AI 모델 출시나 활용과 무관한 연구·안전 보고서"
     }
   ],
   "failed": [
     {
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
@@ -316,11 +233,18 @@
     {
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
-    "gpt-6-2-cyber": [
-      "핵심 수치 '출력 토큰: 5배 이상 적음' 원문에서 확인 안 됨 → 제외"
+    "chatgpt-for-financial-services-astra": [
+      "핵심 수치 '새 금융 데이터셋: 2개' 원문에서 확인 안 됨 → 제외"
+    ],
+    "claude-3d-builds": [
+      "핵심 수치 '작업 흐름: 3단계' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
@@ -329,7 +253,7 @@
   "styleNotes": {
     "claude-3d-builds": [
       "문체 수정: tldr",
-      "문체 수정: changes.4",
+      "문체 수정: changes.3",
       "문체 수정: tips.1.body"
     ]
   },

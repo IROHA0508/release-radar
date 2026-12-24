@@ -8,7 +8,6 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
-    "https://claude.com/resources/articles/claude-3d-builds": 2,
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
     "https://claude.com/resources/articles/make-widgets": 2,
     "https://claude.com/resources/articles/salesforce-in-claude": 2,
@@ -20,7 +19,6 @@
     "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
-    "https://openai.com/index/chatgpt-financial-services-updates": 2,
     "https://openai.com/index/global-post-election-report": 1,
     "https://openai.com/index/meet-skydive": 2,
     "https://openai.com/index/terminal-x": 1,
@@ -28,9 +26,8 @@
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-a292adc4": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18-b6ce67f3": 2,
-    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-099d4e8b": 2,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-85cd12da": 1,
-    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-aaf9c63a": 2,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-9bbaf14b": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22-789f0cc7": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22-e916d60d": 1
   },
@@ -1374,6 +1371,14 @@
       "id": "claude-building-always-on-agents",
       "status": "added",
       "title": "Building always-on agents"
+    },
+    "https://claude.com/resources/articles/claude-3d-builds": {
+      "checkedAt": "2026-12-25",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Turn ideas into physical objects with Claude 3D Builds"
     },
     "https://claude.com/resources/articles/claude-code-mods": {
       "checkedAt": "2026-10-07",
@@ -3954,6 +3959,14 @@
       "status": "skipped",
       "title": "ChatGPT’s expanding world of work"
     },
+    "https://openai.com/index/chatgpt-financial-services-updates": {
+      "checkedAt": "2026-12-25",
+      "company": "openai",
+      "date": "2026-12-22",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+    },
     "https://openai.com/index/chatgpt-plus-for-veterans": {
       "checkedAt": "2026-11-11",
       "company": "openai",
@@ -4730,6 +4743,14 @@
       "status": "skipped",
       "title": "A step toward defining the Standard Model on a lattice"
     },
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+      "checkedAt": "2026-12-25",
+      "company": "openai",
+      "date": "2026-12-23",
+      "reason": "AI 모델 출시나 활용과 무관한 연구·안전 보고서",
+      "status": "skipped",
+      "title": "A Sonnet for Another Machine"
+    },
     "https://openai.com/index/ted-taylor-restaurant": {
       "checkedAt": "2026-10-21",
       "company": "openai",
@@ -5450,6 +5471,14 @@
       "status": "skipped",
       "title": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have."
     },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-099d4e8b": {
+      "checkedAt": "2026-12-25",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work."
+    },
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-271d60f0": {
       "checkedAt": "2026-12-22",
       "company": "anthropic",
@@ -5481,6 +5510,14 @@
       "reason": "Claude Opus 5.6 기술 세부사항. [6]의 모델 출시와 함께 다뤄질 항목.",
       "status": "skipped",
       "title": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR)."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-aaf9c63a": {
+      "checkedAt": "2026-12-25",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads."
     },
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-c6a84ce0": {
       "checkedAt": "2026-12-24",
