@@ -1,44 +1,9 @@
 {
-  "startedAt": "2026-12-25T02:11:35+09:00",
+  "startedAt": "2026-12-25T03:55:06+09:00",
   "mode": "update",
   "sourceErrors": {},
   "entries": 2995,
   "candidates": [
-    {
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "company": "openai",
-      "date": "2026-12-23",
-      "relatedId": null
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "company": "openai",
-      "date": "2026-12-22",
-      "relatedId": null
-    },
-    {
-      "title": "Turn ideas into physical objects with Claude 3D Builds",
-      "url": "https://claude.com/resources/articles/claude-3d-builds",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": null
-    },
-    {
-      "title": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": "claude-opus-5"
-    },
-    {
-      "title": "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
-      "company": "anthropic",
-      "date": "2026-12-21",
-      "relatedId": "claude-sonnet-5"
-    },
     {
       "title": "We’ve launched thinking titles in beta on Claude 4 and later models.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
@@ -210,51 +175,53 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [
-    {
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "reason": "AI 모델 출시나 활용과 무관한 연구·안전 보고서"
-    }
-  ],
+  "skipped": [],
   "failed": [
     {
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://claude.com/resources/articles/claude-3d-builds",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
       "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
-  "guardNotes": {
-    "chatgpt-for-financial-services-astra": [
-      "핵심 수치 '새 금융 데이터셋: 2개' 원문에서 확인 안 됨 → 제외"
-    ],
-    "claude-3d-builds": [
-      "핵심 수치 '작업 흐름: 3단계' 원문에서 확인 안 됨 → 제외"
-    ]
-  },
+  "guardNotes": {},
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "claude-3d-builds": [
-      "문체 수정: tldr",
-      "문체 수정: changes.3",
+    "claude-thinking-titles": [
+      "문체 수정: availability.0",
+      "문체 수정: tips.0.body",
       "문체 수정: tips.1.body"
+    ],
+    "claude-quick-write-live-translation": [
+      "문체 수정: changes.0",
+      "문체 수정: changes.5",
+      "문체 수정: tips.2.body"
+    ],
+    "google-antigravity-swarm-orchestrator": [
+      "문체 수정: changes.5",
+      "문체 수정: cautions.0",
+      "문체 수정: tips.1.body"
+    ],
+    "claude-sign-in-with-claude": [
+      "문체 수정: availability.2",
+      "문체 수정: cautions.0",
+      "문체 수정: tips.0.body"
     ]
   },
   "techLinks": [],

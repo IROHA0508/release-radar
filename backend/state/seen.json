@@ -1,7 +1,7 @@
 {
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": 1,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": 2,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 2,
@@ -11,8 +11,8 @@
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
     "https://claude.com/resources/articles/make-widgets": 2,
     "https://claude.com/resources/articles/salesforce-in-claude": 2,
-    "https://claude.com/resources/articles/talk-instead-of-type": 1,
-    "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team": 1,
+    "https://claude.com/resources/articles/talk-instead-of-type": 2,
+    "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team": 2,
     "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
@@ -24,10 +24,10 @@
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1,
-    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-a292adc4": 1,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-a292adc4": 2,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18-b6ce67f3": 2,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-85cd12da": 1,
-    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-9bbaf14b": 1,
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-9bbaf14b": 2,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22-789f0cc7": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22-e916d60d": 1
   },
