@@ -1,7 +1,6 @@
 {
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": 2,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 2,
@@ -11,8 +10,6 @@
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
     "https://claude.com/resources/articles/make-widgets": 2,
     "https://claude.com/resources/articles/salesforce-in-claude": 2,
-    "https://claude.com/resources/articles/talk-instead-of-type": 2,
-    "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team": 2,
     "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
@@ -24,10 +21,8 @@
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1,
-    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-a292adc4": 2,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-18-b6ce67f3": 2,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-85cd12da": 1,
-    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-9bbaf14b": 2,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22-789f0cc7": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-22-e916d60d": 1
   },
@@ -809,6 +804,14 @@
       "reason": "사용자 사례/마케팅",
       "status": "skipped",
       "title": "See what 5 builders are making with Gemini 4 Neon"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+      "checkedAt": "2026-12-26",
+      "company": "google",
+      "date": "2026-12-15",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Gemini Decision 2: A frontier decision model"
     },
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": {
       "checkedAt": "2026-12-18",
@@ -1812,6 +1815,14 @@
       "status": "added",
       "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise"
     },
+    "https://claude.com/resources/articles/talk-instead-of-type": {
+      "checkedAt": "2026-12-26",
+      "company": "anthropic",
+      "date": "2026-12-17",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Talk instead of type with Claude in more apps and languages"
+    },
     "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
       "checkedAt": "2026-12-04",
       "company": "anthropic",
@@ -2212,6 +2223,14 @@
       "status": "skipped",
       "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI"
     },
+    "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team": {
+      "checkedAt": "2026-12-26",
+      "company": "google",
+      "date": "2026-12-16",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team"
+    },
     "https://cloud.google.com/blog/topics/healthcare-life-sciences/architecting-scalable-agentic-biotech-workloads": {
       "checkedAt": "2026-10-17",
       "company": "google",
@@ -2363,6 +2382,14 @@
       "id": "gemini-4-carbon",
       "status": "added",
       "title": "Gemini 4 Carbon: our next frontier model"
+    },
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+      "checkedAt": "2026-12-26",
+      "company": "google",
+      "date": "2026-12-15",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Gemini Decision 2: A frontier decision model"
     },
     "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips": {
       "checkedAt": "2026-11-06",
@@ -5407,6 +5434,14 @@
       "status": "skipped",
       "title": "API tracing now covers the advisor tool’s calls to its model."
     },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-a292adc4": {
+      "checkedAt": "2026-12-26",
+      "company": "anthropic",
+      "date": "2026-12-16",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "We’ve launched support for signing in with Claude in beta."
+    },
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-16-b0a2136d": {
       "checkedAt": "2026-12-16",
       "company": "anthropic",
@@ -5510,6 +5545,14 @@
       "reason": "Claude Opus 5.6 기술 세부사항. [6]의 모델 출시와 함께 다뤄질 항목.",
       "status": "skipped",
       "title": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR)."
+    },
+    "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-9bbaf14b": {
+      "checkedAt": "2026-12-26",
+      "company": "anthropic",
+      "date": "2026-12-21",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "We’ve launched thinking titles in beta on Claude 4 and later models."
     },
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-21-aaf9c63a": {
       "checkedAt": "2026-12-25",

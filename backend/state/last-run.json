@@ -1,8 +1,8 @@
 {
-  "startedAt": "2026-12-25T03:55:06+09:00",
+  "startedAt": "2026-12-26T03:49:26+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2995,
+  "entries": 2997,
   "candidates": [
     {
       "title": "We’ve launched thinking titles in beta on Claude 4 and later models.",
@@ -204,24 +204,16 @@
   "guideChanges": [],
   "styleNotes": {
     "claude-thinking-titles": [
-      "문체 수정: availability.0",
+      "문체 수정: availability.2",
       "문체 수정: tips.0.body",
-      "문체 수정: tips.1.body"
-    ],
-    "claude-quick-write-live-translation": [
-      "문체 수정: changes.0",
-      "문체 수정: changes.5",
+      "문체 수정: tips.1.body",
       "문체 수정: tips.2.body"
     ],
-    "google-antigravity-swarm-orchestrator": [
-      "문체 수정: changes.5",
-      "문체 수정: cautions.0",
-      "문체 수정: tips.1.body"
-    ],
     "claude-sign-in-with-claude": [
-      "문체 수정: availability.2",
-      "문체 수정: cautions.0",
-      "문체 수정: tips.0.body"
+      "문체 수정: changes.0",
+      "문체 수정: availability.3",
+      "문체 수정: availability.4",
+      "문체 수정: cautions.2"
     ]
   },
   "techLinks": [],
