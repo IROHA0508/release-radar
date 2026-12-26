@@ -1,15 +1,15 @@
 {
   "attempts": {
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-3d8ee920": 1,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-c73bd7f7": 1,
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": 2,
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
     "https://claude.com/resources/articles/make-widgets": 2,
-    "https://claude.com/resources/articles/salesforce-in-claude": 2,
     "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
@@ -17,7 +17,6 @@
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
     "https://openai.com/index/global-post-election-report": 1,
-    "https://openai.com/index/meet-skydive": 2,
     "https://openai.com/index/terminal-x": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-868ede16": 1,
     "https://platform.claude.com/docs/en/release-notes/overview#2026-12-09-da709658": 1,
@@ -1013,6 +1012,14 @@
       "status": "skipped",
       "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini"
     },
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": {
+      "checkedAt": "2026-12-27",
+      "company": "google",
+      "date": "2026-12-14",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Meet the new Gemini agent, built to stay steps ahead"
+    },
     "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners": {
       "checkedAt": "2026-10-22",
       "company": "google",
@@ -1783,6 +1790,14 @@
       "status": "skipped",
       "title": "New ways to build with Claude on AWS"
     },
+    "https://claude.com/resources/articles/salesforce-in-claude": {
+      "checkedAt": "2026-12-27",
+      "company": "anthropic",
+      "date": "2026-12-15",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Bringing Salesforce into Claude"
+    },
     "https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
       "checkedAt": "2026-11-13",
       "company": "anthropic",
@@ -2238,6 +2253,14 @@
       "reason": "바이오테크 분야의 일반적인 AI 에이전트 아키텍처 설계 패턴으로, 특정 모델(Claude, GPT, Gemini)의 활용 팁이 아닙니다.",
       "status": "skipped",
       "title": "Architecting autonomy: A design pattern for high-compute, governed agents in biotech"
+    },
+    "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud": {
+      "checkedAt": "2026-12-27",
+      "company": "google",
+      "date": "2026-12-19",
+      "reason": "주요 주제가 Google Distributed Cloud(인프라)이고 Google Antigravity는 그 위의 활용 예시. AI 모델 사용과 무관한 인프라·개발 프레임워크 글에 해당",
+      "status": "skipped",
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud"
     },
     "https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini": {
       "checkedAt": "2026-11-20",
@@ -4505,6 +4528,14 @@
       "reason": "모델 출시와 무관한 연구 벤치마크 보고서입니다.",
       "status": "skipped",
       "title": "Measuring how AI agents handle everyday wet-lab science"
+    },
+    "https://openai.com/index/meet-skydive": {
+      "checkedAt": "2026-12-27",
+      "company": "openai",
+      "date": "2026-12-14",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Meet Skydive"
     },
     "https://openai.com/index/merge-builds-with-openai": {
       "checkedAt": "2026-11-06",
