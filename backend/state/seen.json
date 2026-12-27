@@ -1,11 +1,11 @@
 {
   "attempts": {
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 1,
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-3d8ee920": 1,
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-c73bd7f7": 1,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 1,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 2,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-3d8ee920": 2,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-c73bd7f7": 2,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 2,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 1,
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 2,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
@@ -2366,6 +2366,14 @@
       "status": "skipped",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
     },
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+      "checkedAt": "2026-12-28",
+      "company": "google",
+      "date": "2026-12-27",
+      "reason": "모델 출시와 무관한 안전·보안 연구 보고서",
+      "status": "skipped",
+      "title": "Dedicated cryptanalysis safeguards for Gemini"
+    },
     "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely": {
       "checkedAt": "2026-10-14",
       "company": "google",
@@ -3816,6 +3824,14 @@
       "reason": "데모 영상 소개로, 새로운 기능이나 모델 업데이트가 아니며 활용 팁 기준(독자가 바로 따라 할 실전 조언)에 미달",
       "status": "skipped",
       "title": "Explore the Codex Security Plugin"
+    },
+    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex": {
+      "checkedAt": "2026-12-28",
+      "company": "openai",
+      "date": "2026-12-10",
+      "reason": "고객 사례",
+      "status": "skipped",
+      "title": "Firmware Vulnerability Research With Codex"
     },
     "https://openai.com/form/codex-originals": {
       "checkedAt": "2026-10-03",
