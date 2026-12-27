@@ -1,16 +1,9 @@
 {
-  "startedAt": "2026-12-28T02:11:20+09:00",
+  "startedAt": "2026-12-28T03:07:39+09:00",
   "mode": "update",
   "sourceErrors": {},
   "entries": 2997,
   "candidates": [
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "company": "google",
-      "date": "2026-12-27",
-      "relatedId": "gemini-app-resume-update"
-    },
     {
       "title": "Gemini 4 Argon deprecation: gemini-4-argon is",
       "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
@@ -31,13 +24,6 @@
       "company": "google",
       "date": "2026-12-14",
       "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Firmware Vulnerability Research With Codex",
-      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-      "company": "openai",
-      "date": "2026-12-10",
-      "relatedId": null
     },
     {
       "title": "Nano Banana 3 brings precise creative control to your images",
@@ -119,18 +105,7 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "reason": "모델 출시와 무관한 안전·보안 연구 보고서"
-    },
-    {
-      "title": "Firmware Vulnerability Research With Codex",
-      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-      "reason": "고객 사례"
-    }
-  ],
+  "skipped": [],
   "failed": [
     {
       "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
@@ -154,20 +129,14 @@
     }
   ],
   "guardNotes": {
-    "gemini-live-agent": [
-      "핵심 수치 '일일 Gemini Live 이용자: 2배' 원문에서 확인 안 됨 → 제외"
+    "gemini-live-agent-upgrade": [
+      "핵심 수치 '일일 사용자: 2배' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
-  "styleNotes": {
-    "gemini-live-agent": [
-      "문체 수정: changes.1",
-      "문체 수정: cautions.2",
-      "문체 수정: tips.2.body"
-    ]
-  },
+  "styleNotes": {},
   "techLinks": [],
   "retired": []
 }

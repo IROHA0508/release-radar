@@ -1,11 +1,6 @@
 {
   "attempts": {
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": 2,
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-3d8ee920": 2,
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-c73bd7f7": 2,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": 2,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": 2,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
     "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": 1,
@@ -202,6 +197,14 @@
       "status": "skipped",
       "title": "deprecated and will shut down on"
     },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08-f76d3c75": {
+      "checkedAt": "2026-12-28",
+      "company": "google",
+      "date": "2026-12-08",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Managed Agents Dashboard in Google AI Studio: Launched the"
+    },
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-10-2583b29c": {
       "checkedAt": "2026-12-14",
       "company": "google",
@@ -234,6 +237,14 @@
       "status": "failed",
       "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate"
     },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-3d8ee920": {
+      "checkedAt": "2026-12-28",
+      "company": "google",
+      "date": "2026-12-15",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Gemini 4 Argon deprecation: gemini-4-argon is"
+    },
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-655bca4a": {
       "checkedAt": "2026-12-17",
       "company": "google",
@@ -249,6 +260,14 @@
       "reason": "[15]와 같은 발표의 API 문서 변경 로그(중복)",
       "status": "skipped",
       "title": "Gemini Decision 2 (gemini-decision-2): Released"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15-c73bd7f7": {
+      "checkedAt": "2026-12-28",
+      "company": "google",
+      "date": "2026-12-15",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Lyria RealTime shutdown: As announced on"
     },
     "https://ai.google.dev/gemini-api/docs/changelog#2026-12-16-3225f2a3": {
       "checkedAt": "2026-12-17",
@@ -884,6 +903,14 @@
       "status": "skipped",
       "title": "Introducing the Multimodal Knowledge Agent benchmark"
     },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": {
+      "checkedAt": "2026-12-28",
+      "company": "google",
+      "date": "2026-12-08",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Nano Banana 3 brings precise creative control to your images"
+    },
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
       "checkedAt": "2026-12-16",
       "company": "google",
@@ -1019,6 +1046,14 @@
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
       "status": "failed",
       "title": "Meet the new Gemini agent, built to stay steps ahead"
+    },
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent": {
+      "checkedAt": "2026-12-28",
+      "company": "google",
+      "date": "2026-12-14",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "The biggest upgrade to Gemini Live yet"
     },
     "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners": {
       "checkedAt": "2026-10-22",
@@ -2517,6 +2552,14 @@
       "reason": "음악 생성 모델 출시. 사이트 범위(GPT·Claude·Gemini 대화 모델) 밖의 모델",
       "status": "skipped",
       "title": "Lyria 4: Evolving music generation into co-production"
+    },
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
+      "checkedAt": "2026-12-28",
+      "company": "google",
+      "date": "2026-12-08",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Nano Banana 3 brings precise creative control to your images"
     },
     "https://deepmind.google/blog/on-device-ai-scam-detection-mddi": {
       "checkedAt": "2026-10-14",
