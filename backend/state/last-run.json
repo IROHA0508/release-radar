@@ -1,42 +1,14 @@
 {
-  "startedAt": "2026-12-28T03:07:39+09:00",
+  "startedAt": "2026-12-29T07:40:49+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2997,
+  "entries": 2998,
   "candidates": [
     {
-      "title": "Gemini 4 Argon deprecation: gemini-4-argon is",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
+      "title": "Agent templates, stateful managed agents, and base_environment",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22",
       "company": "google",
-      "date": "2026-12-15",
-      "relatedId": "gemini-4-argon"
-    },
-    {
-      "title": "Lyria RealTime shutdown: As announced on",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
-      "company": "google",
-      "date": "2026-12-15",
-      "relatedId": null
-    },
-    {
-      "title": "The biggest upgrade to Gemini Live yet",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-      "company": "google",
-      "date": "2026-12-14",
-      "relatedId": "gemini-app-resume-update"
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "company": "google",
-      "date": "2026-12-08",
-      "relatedId": null
-    },
-    {
-      "title": "Managed Agents Dashboard in Google AI Studio: Launched the",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
-      "company": "google",
-      "date": "2026-12-08",
+      "date": "2026-12-22",
       "relatedId": null
     },
     {
@@ -108,35 +80,45 @@
   "skipped": [],
   "failed": [
     {
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-15",
+      "url": "https://developers.openai.com/blog/webmcp-with-dots",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-08",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
-    "gemini-live-agent-upgrade": [
-      "핵심 수치 '일일 사용자: 2배' 원문에서 확인 안 됨 → 제외"
+    "openai-gpt-live-audio-understanding-evaluation": [
+      "핵심 수치 '걸프 아랍어 방언 유지: 10개 중 10개' 원문에서 확인 안 됨 → 제외",
+      "핵심 수치 '자동 조정 중단 조건: 10라운드' 원문에서 확인 안 됨 → 제외"
+    ],
+    "google-a2ui-decision-models": [
+      "핵심 수치 '입력 토큰: 12배 감소' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
-  "styleNotes": {},
+  "styleNotes": {
+    "openai-gpt-live-audio-understanding-evaluation": [
+      "문체 수정: tldr",
+      "문체 수정: tips.0.body",
+      "문체 수정: tips.2.body"
+    ]
+  },
   "techLinks": [],
   "retired": []
 }
