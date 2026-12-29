@@ -1,6 +1,6 @@
 {
   "attempts": {
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22-81339f92": 1,
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22-81339f92": 2,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
@@ -9,12 +9,12 @@
     "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
     "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity": 1,
-    "https://developers.googleblog.com/using-decision-models-with-a2ui": 1,
+    "https://developers.googleblog.com/using-decision-models-with-a2ui": 2,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
-    "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding": 1,
+    "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding": 2,
     "https://developers.openai.com/blog/webmcp-with-dots": 1,
     "https://openai.com/index/global-post-election-report": 1,
     "https://openai.com/index/terminal-x": 1,
@@ -1123,6 +1123,14 @@
       "reason": "2026년 팁과 프롬프트 연간 정리. 구체적 모델이나 기능 출시, 개선과 무관한 행사성 콘텐츠.",
       "status": "skipped",
       "title": "70 of our most helpful tips and prompts of 2026"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
+      "checkedAt": "2026-12-30",
+      "company": "google",
+      "date": "2026-12-29",
+      "reason": "12월 한 달의 발표를 짧게 모은 월간 요약 글입니다. Gemini Helium, Gemini Titanium, Nano Banana 3, Lyria 4 등은 각각 개별 공식 발표 링크가 있고, 가격·성능 수치와 사용 방법이 이 글에는 없습니다. 개별 발표 글에서 소식으로 다루는 편이 정확해서 이 글은 제외합니다.",
+      "status": "skipped",
+      "title": "The latest AI news we announced in December 2026"
     },
     "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon": {
       "checkedAt": "2026-10-14",
@@ -3633,6 +3641,14 @@
       "date": "2025-12-15",
       "status": "old",
       "title": "Dec 22 Updates for developers building with voice New audio model snapshots and broader access to Custom Voices for production voice apps. Audio"
+    },
+    "https://developers.openai.com/blog/webmcp-with-dots": {
+      "checkedAt": "2026-12-30",
+      "company": "openai",
+      "date": "2026-12-21",
+      "reason": "사이트 운영자가 WebMCP로 자기 사이트의 에이전트를 설계하는 방식을 설명하는 글입니다. 새 모델이나 기능 출시가 아니고, 독자가 dots나 OpenAI 도구를 더 잘 쓰는 방법도 아닙니다. 따라 할 수 있는 절차나 설정 없이 개념 설명과 평가 방법 제안이 중심이어서 제외합니다.",
+      "status": "skipped",
+      "title": "Web-based agent collaboration with dots"
     },
     "https://developers.openai.com/blog/what-makes-a-great-chatgpt-app": {
       "checkedAt": "2026-10-03",

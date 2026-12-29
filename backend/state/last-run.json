@@ -1,9 +1,16 @@
 {
-  "startedAt": "2026-12-29T07:40:49+09:00",
+  "startedAt": "2026-12-30T05:08:05+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2998,
+  "entries": 2999,
   "candidates": [
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "company": "google",
+      "date": "2026-12-29",
+      "relatedId": null
+    },
     {
       "title": "Agent templates, stateful managed agents, and base_environment",
       "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22",
@@ -77,14 +84,21 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [],
+  "skipped": [
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "reason": "12월 한 달의 발표를 짧게 모은 월간 요약 글입니다. Gemini Helium, Gemini Titanium, Nano Banana 3, Lyria 4 등은 각각 개별 공식 발표 링크가 있고, 가격·성능 수치와 사용 방법이 이 글에는 없습니다. 개별 발표 글에서 소식으로 다루는 편이 정확해서 이 글은 제외합니다."
+    },
+    {
+      "title": "Web-based agent collaboration with dots",
+      "url": "https://developers.openai.com/blog/webmcp-with-dots",
+      "reason": "사이트 운영자가 WebMCP로 자기 사이트의 에이전트를 설계하는 방식을 설명하는 글입니다. 새 모델이나 기능 출시가 아니고, 독자가 dots나 OpenAI 도구를 더 잘 쓰는 방법도 아닙니다. 따라 할 수 있는 절차나 설정 없이 개념 설명과 평가 방법 제안이 중심이어서 제외합니다."
+    }
+  ],
   "failed": [
     {
       "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://developers.openai.com/blog/webmcp-with-dots",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
@@ -94,31 +108,21 @@
     {
       "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
     "openai-gpt-live-audio-understanding-evaluation": [
-      "핵심 수치 '걸프 아랍어 방언 유지: 10개 중 10개' 원문에서 확인 안 됨 → 제외",
-      "핵심 수치 '자동 조정 중단 조건: 10라운드' 원문에서 확인 안 됨 → 제외"
+      "핵심 수치 '걸프 아랍어 평가: 10개 중 10개' 원문에서 확인 안 됨 → 제외"
     ],
-    "google-a2ui-decision-models": [
-      "핵심 수치 '입력 토큰: 12배 감소' 원문에서 확인 안 됨 → 제외"
+    "a2ui-decision-models": [
+      "핵심 수치 '입력 토큰: 12배 적음' 원문에서 확인 안 됨 → 제외",
+      "도식 'Jev와 Gemini Decision 2 비교'의 숫자 ['5'] 원문에서 확인 안 됨 → 도식 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
-  "styleNotes": {
-    "openai-gpt-live-audio-understanding-evaluation": [
-      "문체 수정: tldr",
-      "문체 수정: tips.0.body",
-      "문체 수정: tips.2.body"
-    ]
-  },
+  "styleNotes": {},
   "techLinks": [],
   "retired": []
 }
