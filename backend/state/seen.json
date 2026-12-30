@@ -1,6 +1,5 @@
 {
   "attempts": {
-    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22-81339f92": 2,
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": 1,
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": 1,
     "https://claude.com/resources/articles/auto-model-router": 2,
@@ -8,13 +7,12 @@
     "https://claude.com/resources/articles/make-widgets": 2,
     "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
-    "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity": 1,
-    "https://developers.googleblog.com/using-decision-models-with-a2ui": 2,
+    "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a": 1,
+    "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity": 2,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-795bc342": 1,
-    "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding": 2,
     "https://developers.openai.com/blog/webmcp-with-dots": 1,
     "https://openai.com/index/global-post-election-report": 1,
     "https://openai.com/index/terminal-x": 1,
@@ -313,6 +311,14 @@
       "reason": "[6]과 같은 Gemini Helium 소식의 API 문서 버전 (중복)",
       "status": "skipped",
       "title": "Gemini Helium (gemini-helium) generally available (GA): Released"
+    },
+    "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22-81339f92": {
+      "checkedAt": "2026-12-31",
+      "company": "google",
+      "date": "2026-12-22",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Agent templates, stateful managed agents, and base_environment"
     },
     "https://anthropic.com/claude-corps": {
       "checkedAt": "2026-10-03",
@@ -3200,6 +3206,14 @@
       "status": "skipped",
       "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps"
     },
+    "https://developers.googleblog.com/using-decision-models-with-a2ui": {
+      "checkedAt": "2026-12-31",
+      "company": "google",
+      "date": "2026-12-21",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Using decision models with A2UI"
+    },
     "https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models": {
       "checkedAt": "2026-11-10",
       "company": "google",
@@ -3516,6 +3530,14 @@
       "date": null,
       "status": "nodate",
       "title": "Jan 22 Testing Agent Skills Systematically with Evals A practical guide to turning agent skills into something you can test, score, and improve over time. Codex"
+    },
+    "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding": {
+      "checkedAt": "2026-12-31",
+      "company": "openai",
+      "date": "2026-12-11",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding"
     },
     "https://developers.openai.com/blog/maintaining-software-with-the-gpt-6-family": {
       "checkedAt": "2026-10-15",
