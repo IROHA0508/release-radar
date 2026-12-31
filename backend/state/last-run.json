@@ -1,30 +1,9 @@
 {
-  "startedAt": "2026-12-31T06:30:22+09:00",
+  "startedAt": "2027-01-01T02:11:14+09:00",
   "mode": "update",
   "sourceErrors": {},
-  "entries": 2999,
+  "entries": 2997,
   "candidates": [
-    {
-      "title": "Agent templates, stateful managed agents, and base_environment",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22",
-      "company": "google",
-      "date": "2026-12-22",
-      "relatedId": null
-    },
-    {
-      "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
-      "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
-      "company": "openai",
-      "date": "2026-12-11",
-      "relatedId": "openai-gpt-live-regional-accents-prompting"
-    },
-    {
-      "title": "Using decision models with A2UI",
-      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
-      "company": "google",
-      "date": "2026-12-21",
-      "relatedId": null
-    },
     {
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
@@ -73,45 +52,40 @@
   "skipped": [],
   "failed": [
     {
-      "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
       "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     },
     {
       "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
+    },
+    {
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
-    "openai-gpt-live-audio-understanding-tuning": [
-      "핵심 수치 '걸프 아랍어 응답: 10개 중 10개' 원문에서 확인 안 됨 → 제외",
-      "핵심 수치 '자동 튜닝 중단 조건: 10라운드' 원문에서 확인 안 됨 → 제외"
-    ],
-    "a2ui-decision-models": [
-      "핵심 수치 '입력 토큰: 12배 감소' 원문에서 확인 안 됨 → 제외"
+    "google-ai-studio-publish-firestore-analytics": [
+      "핵심 수치 '새로 생긴 기능: 3가지' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
   "authError": false,
   "guideChanges": [],
   "styleNotes": {
-    "openai-gpt-live-audio-understanding-tuning": [
-      "문체 수정: tips.1.body",
-      "문체 수정: tips.3.body"
-    ],
-    "a2ui-decision-models": [
-      "문체 수정: tips.0.body"
+    "google-ai-studio-publish-firestore-analytics": [
+      "문체 수정: changes.2",
+      "문체 수정: changes.3",
+      "문체 수정: availability.2",
+      "문체 수정: tips.2.body"
     ]
   },
   "techLinks": [],
