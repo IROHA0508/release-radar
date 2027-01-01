@@ -1,16 +1,9 @@
 {
-  "startedAt": "2027-01-01T04:58:13+09:00",
+  "startedAt": "2027-01-02T05:00:02+09:00",
   "mode": "update",
   "sourceErrors": {},
   "entries": 2999,
   "candidates": [
-    {
-      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "company": "google",
-      "date": "2026-12-17",
-      "relatedId": "gemini-app-resume-update"
-    },
     {
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
@@ -42,12 +35,14 @@
   ],
   "added": [],
   "updated": [],
-  "skipped": [],
-  "failed": [
+  "skipped": [
     {
-      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
+      "title": "Bringing Health AI to the Edge with MedGemma 2",
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "reason": "MedGemma는 의료 특화 모델로, 일반 목적의 공식 모델(Claude, GPT, Gemini)이 아님. 콘텐츠도 인프라·하드웨어 중심(오프라인 실행, 양자화, 저사양 기기 최적화)과 특정 업종(헬스케어) 마케팅이므로 제외 기준에 해당."
+    }
+  ],
+  "failed": [
     {
       "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
@@ -59,15 +54,11 @@
     {
       "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
       "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
-    },
-    {
-      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
-      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)"
     }
   ],
   "guardNotes": {
     "google-ai-studio-publish-firestore-analytics": [
-      "핵심 수치 '이번 업데이트: 3가지' 원문에서 확인 안 됨 → 제외"
+      "핵심 수치 '새 기능: 3개' 원문에서 확인 안 됨 → 제외"
     ]
   },
   "note": "요약 엔진: Claude Code CLI(구독)",
@@ -75,19 +66,12 @@
   "guideChanges": [],
   "styleNotes": {
     "google-ai-studio-publish-firestore-analytics": [
-      "문체 수정: headline",
-      "문체 수정: changes.1",
-      "문체 수정: cautions.2",
+      "문체 수정: changes.2",
       "문체 수정: tips.2.body"
     ],
-    "google-tuning-evaluation-metrics-agent-domain": [
-      "문체 수정: changes.5",
+    "google-tuning-eval-metrics-agent-domain": [
       "문체 수정: cautions.1",
-      "문체 수정: tips.1.body"
-    ],
-    "google-medgemma-2-e4b-on-device": [
-      "문체 수정: tldr",
-      "문체 수정: changes.5",
+      "문체 수정: availability.1",
       "문체 수정: tips.2.body"
     ]
   },

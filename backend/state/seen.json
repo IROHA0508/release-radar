@@ -8,9 +8,6 @@
     "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": 1,
     "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": 1,
     "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2": 1,
-    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform": 2,
-    "https://developers.googleblog.com/publish-more-apps-google-ai-studio": 2,
-    "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": 2,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-02bd248d": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-204960be": 1,
     "https://developers.openai.com/api/docs/changelog#2026-12-11-603bd073": 1,
@@ -2746,6 +2743,14 @@
       "status": "added",
       "title": "Bringing Google Antigravity to Your Eclipse IDE!"
     },
+    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2": {
+      "checkedAt": "2027-01-02",
+      "company": "google",
+      "date": "2026-12-08",
+      "reason": "MedGemma는 의료 특화 모델로, 일반 목적의 공식 모델(Claude, GPT, Gemini)이 아님. 콘텐츠도 인프라·하드웨어 중심(오프라인 실행, 양자화, 저사양 기기 최적화)과 특정 업종(헬스케어) 마케팅이므로 제외 기준에 해당.",
+      "status": "skipped",
+      "title": "Bringing Health AI to the Edge with MedGemma 2"
+    },
     "https://developers.googleblog.com/bringing-visual-graph-debugging-to-custom-edge-compilers-with-model-explorer": {
       "checkedAt": "2026-10-21",
       "company": "google",
@@ -2901,6 +2906,14 @@
       "reason": "AI 에이전트 평가 방법에 대한 연구 글로 모델 출시나 기능 출시와 무관함",
       "status": "skipped",
       "title": "Longitudinal simulations for evaluating AI health agents"
+    },
+    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform": {
+      "checkedAt": "2027-01-02",
+      "company": "google",
+      "date": "2026-12-16",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform"
     },
     "https://developers.googleblog.com/fast-reliable-a2ui": {
       "checkedAt": "2026-10-28",
@@ -3083,6 +3096,14 @@
       "status": "skipped",
       "title": "Preview, edit, and collaborate on markdown (.md) files natively in Google Docs and Drive"
     },
+    "https://developers.googleblog.com/publish-more-apps-google-ai-studio": {
+      "checkedAt": "2027-01-02",
+      "company": "google",
+      "date": "2026-12-15",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Google AI Studio: Publish more, see your data, track usage"
+    },
     "https://developers.googleblog.com/reproducing-olmo-3-7b-pre-training-in-maxtext-case-study-of-large-scale-training-on-tpus": {
       "checkedAt": "2026-10-03",
       "company": "google",
@@ -3200,6 +3221,14 @@
       "reason": "TPU 하드웨어 최적화 가이드로 인프라·하드웨어 글",
       "status": "skipped",
       "title": "TPU Model Design Considerations and Optimization Guide"
+    },
+    "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": {
+      "checkedAt": "2027-01-02",
+      "company": "google",
+      "date": "2026-12-14",
+      "error": "검증 실패: 데이터 검증 실패:\n - data/prices.json: Gemini 4 Carbon: 같은 모델이 두 번 있음(gemini-4-carbon)",
+      "status": "failed",
+      "title": "Tuning evaluation metrics to your agent's domain"
     },
     "https://developers.googleblog.com/turn-your-rest-apis-into-mcp-tools-with-google-cloud-api-gateway": {
       "checkedAt": "2026-10-03",
